@@ -4,8 +4,12 @@ date: 2026-11-28T12:38:09+01:00
 author: "Jordi Nebot"
 description: ""
 tags: [TRK, arena, limited, draft]
-credit: []
-creditLink: []
+credit: [Micah Epstein, Hector Ortiz]
+creditLink:
+  [
+    https://www.micahepsteinart.com/,
+    https://hector_ortiz.artstation.com/,
+  ]
 coverAiModified: false
 coverAiGenerated: true
 ---
