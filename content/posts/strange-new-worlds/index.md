@@ -6,10 +6,7 @@ description: ""
 tags: [TRK, arena, limited, draft]
 credit: [Micah Epstein, Hector Ortiz]
 creditLink:
-  [
-    https://www.micahepsteinart.com/,
-    https://hector_ortiz.artstation.com/,
-  ]
+  [https://www.micahepsteinart.com/, https://hector_ortiz.artstation.com/]
 coverAiModified: false
 coverAiGenerated: true
 ---
@@ -26,7 +23,7 @@ I'm not quite sure why, but I kept ending up with three-color decks in TRK Draft
 
 Curiously, my best results came at the end, with a Bant deck and the four-color deck, both finishing 5-3. It is tempting to think I have found the formula, but six Drafts are not enough to say that. What has changed is how I approach my picks: instead of settling on my colors too early, I have tried to take the cards that seem strongest and let the draft show me where to go.
 
-The four-color deck made me realize that I might be too cautious with my mana base. This set has plenty of dual lands and planets, and it has worked well for me to play a good number of them so I can cast cards with demanding costs across several colors. The _basic landcyclers_ also help, including {{< cardname name="Humpback Whale" >}}, {{< cardname name="Horta" >}}, and {{< cardname name="Cold-Blooded Crew" >}}, which can find the basic land for whichever color I am missing. I have even included a planet when I only needed one of its colors. The trade-off is that the mana base can be a little slower, but in return I can cast cards like {{< cardname name="The Traveler" >}} and {{< cardname name="Seven of Nine, Unassimilated" >}} more reliably and get more out of them.
+The four-color deck made me realize that I might be too cautious with my mana base. This set has plenty of dual lands and planets, and it has worked well for me to play a good number of them so I can cast cards with demanding costs across several colors. The _basic landcyclers_ also help, including {{< cardname name="Humpback Whales" >}}, {{< cardname name="Horta" >}}, and {{< cardname name="Cold-Blooded Crew" >}}, which can find the basic land for whichever color I am missing. I have even included a planet when I only needed one of its colors. The trade-off is that the mana base can be a little slower, but in return I can cast cards like {{< cardname name="The Traveler" >}} and {{< cardname name="Seven of Nine, Unassimilated" >}} more reliably and get more out of them.
 
 ## Spacecraft and tempo
 
