@@ -6,10 +6,7 @@ description: ""
 tags: [TRK, arena, limited, draft]
 credit: [Micah Epstein, Hector Ortiz]
 creditLink:
-  [
-    https://www.micahepsteinart.com/,
-    https://hector_ortiz.artstation.com/,
-  ]
+  [https://www.micahepsteinart.com/, https://hector_ortiz.artstation.com/]
 coverAiModified: false
 coverAiGenerated: true
 ---
