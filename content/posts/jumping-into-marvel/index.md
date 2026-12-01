@@ -24,11 +24,11 @@ My idea was that _Jump In!_ would help me become familiar with the MSH cards bef
 
 Even so, I played four _Jump In!_ runs. Things couldn't have started much worse: I opened with a painful 0-5 record. Fortunately, I managed to turn things around and eventually finished 6-6 overall—a perfectly respectable 50% win rate.
 
-I especially enjoyed playing an {{< mana "{W}{U}" >}} Azorius Connive deck...
+I especially enjoyed playing an {{< guild "Azorius" >}} Connive deck...
 
 {{< combo "Mysterio's Mirage" "Leader, Super-Genius" >}}
 
-...and a {{< mana "{R}{G}" >}} Gruul Stompy deck that absolutely steamrolled a few opponents!
+...and a {{< guild "Gruul" >}} Stompy deck that absolutely steamrolled a few opponents!
 
 {{< combo "Moon-Boy, Dino Rider" "Devil Dinosaur" "Sauron, Dino Devotee" >}}
 

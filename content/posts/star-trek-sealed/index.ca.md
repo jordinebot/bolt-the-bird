@@ -23,27 +23,27 @@ Durant aquests primers dies he tingut l'oportunitat de jugar un parell de Sealed
 
 ## Primer Sealed: un debut poc engrescador
 
-En el meu primer Sealed, que vaig jugar l'endemà del llançament de la col·lecció, vaig optar inicialment per construir una baralla Selesnya {{< mana "{G}{W}" >}}.
+En el meu primer Sealed, que vaig jugar l'endemà del llançament de la col·lecció, vaig optar inicialment per construir una baralla {{< guild "Selesnya" >}}.
 
 La baralla disposava d'una bona quantitat de _removal_, amb tres còpies de {{< cardname name="Common Goal" >}}, dues de {{< cardname name="70,000 Light-Years from Home" >}} i una de {{< cardname name="Command Decision" >}}. També tenia tres còpies de {{< cardname name="Xenobotanist" >}}, que em permetien accelerar el manà per jugar algunes de les criatures més grans, com {{< cardname name="Species 8472" >}}.
 
 Hi havia algunes petites sinergies interessants, com la possibilitat d'utilitzar {{< cardname name="Type-2 Phaser" >}} per girar una criatura de l'oponent i eliminar-la posteriorment amb {{< cardname name="U.S.S. Excelsior, Cutting Edge" >}}. En general, però, a la baralla li faltaven amenaces especialment contundents.
 
-Vaig guanyar la primera partida, però en vaig perdre les dues següents. Arribats a aquest punt, vaig revisar el meu _pool_ i vaig provar una combinació de colors completament diferent: una baralla Temur {{< mana "{G}{U}{R}" >}}. Vaig mantenir bona part de les cartes verdes i hi vaig incorporar sinergies amb artefactes i naus espacials, així com més maneres de generar avantatge de cartes.
+Vaig guanyar la primera partida, però en vaig perdre les dues següents. Arribats a aquest punt, vaig revisar el meu _pool_ i vaig provar una combinació de colors completament diferent: una baralla {{< guild "Temur" >}}. Vaig mantenir bona part de les cartes verdes i hi vaig incorporar sinergies amb artefactes i naus espacials, així com més maneres de generar avantatge de cartes.
 
 Entre aquestes sinergies hi havia la possibilitat d'utilitzar {{< cardname name="D'Vana Tendi, Optimistic Ensign" >}} per activar dues vegades en un mateix torn el {{< cardname "Warp Core" >}} i accelerar així la càrrega de les naus espacials. El canvi tampoc no va donar els resultats esperats: vaig perdre la quarta partida i vaig acabar el Sealed amb una victòria i tres derrotes. En totes quatre partides em va tocar començar _on the draw_.
 
-## Segon Sealed: de Golgari a Bant
+## Segon Sealed: de {{< guild "Golgari" >}} a {{< guild "Bant" >}}
 
 Un parell de dies més tard vaig tornar a provar sort amb un segon Sealed.
 
-Aquesta vegada vaig començar amb una baralla Golgari {{< mana "{B}{G}" >}}, amb una corba de manà força baixa i algunes sinergies al voltant del cementiri, principalment gràcies a cartes com {{< cardname name="Vash, Freelance Archaeologist" >}} i {{< cardname name="Sela, Tal Shiar Paradox" >}}. També tenia {{< cardname name="Support Mission" >}}, un encanteri que em permetia anar potenciant les criatures a mesura que entraven al camp de batalla.
+Aquesta vegada vaig començar amb una baralla {{< guild "Golgari" >}}, amb una corba de manà força baixa i algunes sinergies al voltant del cementiri, principalment gràcies a cartes com {{< cardname name="Vash, Freelance Archaeologist" >}} i {{< cardname name="Sela, Tal Shiar Paradox" >}}. També tenia {{< cardname name="Support Mission" >}}, un encanteri que em permetia anar potenciant les criatures a mesura que entraven al camp de batalla.
 
-Vaig guanyar la primera partida contra un oponent Orzhov, principalment perquè havia acumulat una bona quantitat de criatures petites a la taula. Tot i la victòria, les sensacions no van ser gaire bones: em va semblar que havia guanyat pels pèls i amb força sort, i que a la baralla li faltava gas. Així doncs, malgrat haver guanyat, vaig tornar a construir-la.
+Vaig guanyar la primera partida contra un oponent {{< guild "Orzhov" >}}, principalment perquè havia acumulat una bona quantitat de criatures petites a la taula. Tot i la victòria, les sensacions no van ser gaire bones: em va semblar que havia guanyat pels pèls i amb força sort, i que a la baralla li faltava gas. Així doncs, malgrat haver guanyat, vaig tornar a construir-la.
 
-### Una Bant amb moltes més possibilitats
+### Una {{< guild "Bant" >}} amb moltes més possibilitats
 
-La segona baralla que vaig construir va ser Bant {{< mana "{G}{W}{U}" >}}, amb una base de manà força interessant gràcies a dues _shocklands_, {{< cardname name="Breeding Pool" >}} i {{< cardname name="Hallowed Fountain" >}}, i una còpia de {{< cardname name="Earth, Sector 001" >}}.
+La segona baralla que vaig construir va ser {{< guild "Bant" >}}, amb una base de manà força interessant gràcies a dues _shocklands_, {{< cardname name="Breeding Pool" >}} i {{< cardname name="Hallowed Fountain" >}}, i una còpia de {{< cardname name="Earth, Sector 001" >}}.
 
 Tenia fins a sis terres amb noms diferents, cosa que em permetia aprofitar molt millor una de les noves mecàniques de la col·lecció: _Strange New Worlds_. Així, cartes com {{< cardname name="Captain Pike, Fullness of Time" >}} o {{< cardname name="The Traveler" >}} podien acabar convertint-se en criatures de força considerable per un cost de manà molt reduït.
 
@@ -61,23 +61,23 @@ Una combinació de cartes que va contribuir a aquesta sensació va ser {{< cardn
 
 {{< combo "Vash, Freelance Archaeologist" "Sylvia Tilly, Joy of Discovery" "Dr. McCoy, Surly Surgeon" >}}
 
-Algunes de les partides del segon Sealed en són un bon exemple. En la primera partida amb la Bant, contra una baralla Jund {{< mana "{B}{R}{G}" >}}, tots dos vam acabar amb força criatures al camp de batalla. L'oponent tenia criatures que anaven creixent gràcies a les seves sinergies amb _Landfall_, mentre que jo tenia, entre altres coses, les amenaces voladores de les naus espacials. Vaig acabar guanyant al cap de dotze torns.
+Algunes de les partides del segon Sealed en són un bon exemple. En la primera partida amb la {{< guild "Bant" >}}, contra una baralla {{< guild "Jund" >}}, tots dos vam acabar amb força criatures al camp de batalla. L'oponent tenia criatures que anaven creixent gràcies a les seves sinergies amb _Landfall_, mentre que jo tenia, entre altres coses, les amenaces voladores de les naus espacials. Vaig acabar guanyant al cap de dotze torns.
 
 {{< figure src="segon-sealed-jund-victoria-12-torns.webp" alt="La taula de la partida contra Jund, amb diverses criatures amb Landfall i naus espacials" caption="Segon Sealed, partida 2: victòria contra Jund després de dotze torns." >}}
 
-Encara més ajustada va ser una partida contra una baralla Sultai {{< mana "{B}{G}{U}" >}}, en què em vaig imposar després d'onze torns i amb una sola vida. En acabar tenia fins a vuit fitxes de criatura 1/1, un {{< cardname name="Excalbian Gamemaster" >}} que havia crescut fins a ser un 7/7 i diverses criatures més al camp de batalla. Tot i això, l'oponent encara hi mantenia una presència considerable.
+Encara més ajustada va ser una partida contra una baralla {{< guild "Sultai" >}}, en què em vaig imposar després d'onze torns i amb una sola vida. En acabar tenia fins a vuit fitxes de criatura 1/1, un {{< cardname name="Excalbian Gamemaster" >}} que havia crescut fins a ser un 7/7 i diverses criatures més al camp de batalla. Tot i això, l'oponent encara hi mantenia una presència considerable.
 
 {{< figure src="segon-sealed-sultai-victoria-11-torns.webp" alt="La taula de la partida contra Sultai, amb Excalbian Gamemaster i nombroses criatures" caption="Segon Sealed, partida 5: victòria contra Sultai amb una vida després d'onze torns." >}}
 
 ### Guanyar amb una sola vida... i perdre amb vint-i-quatre
 
-Curiosament, en una de les dues darreres partides em va passar justament el contrari. Jugava contra una baralla Grixis i, després de tretze torns, em trobava en una situació aparentment molt favorable: tenia moltes criatures al camp de batalla, vint-i-quatre vides i havia deixat l'oponent a només dues.
+Curiosament, en una de les dues darreres partides em va passar justament el contrari. Jugava contra una baralla {{< guild "Grixis" >}} i, després de tretze torns, em trobava en una situació aparentment molt favorable: tenia moltes criatures al camp de batalla, vint-i-quatre vides i havia deixat l'oponent a només dues.
 
 Fins i tot havia aconseguit neutralitzar amb {{< cardname name="Marooned" >}} un {{< cardname name="Data, New Life" >}} que havia arribat a convertir-se en un 16/17. Però l'oponent va anar reutilitzant l'habilitat d'entrada al camp de batalla de {{< cardname name="Ensign Pavel Chekov" >}} mitjançant efectes de _blink_, exiliant cartes de la meva biblioteca fins a deixar-me sense cartes per robar. De poc em van servir les vint-i-quatre vides.
 
 {{< figure src="segon-sealed-grixis-derrota-13-torns.webp" alt="Final de la partida contra Grixis: jo a vint-i-quatre vides i l'oponent a dues" caption="Segon Sealed, partida 6: derrota contra Grixis després de tretze torns, malgrat acabar amb vint-i-quatre vides." >}}
 
-La darrera partida, contra una baralla Rakdos, també va acabar d'una manera inesperada. Després de setze torns, quan tenia la sensació de tenir la taula força controlada, l'oponent va convertir un modest {{< cardname name="Automated Warfare System" >}} en una criatura voladora 7/2 gràcies a {{< cardname name="Type-2 Phaser" >}} i {{< cardname name="Captain's Tutelage" >}}. I així, gairebé del no-res, vaig acabar perdent.
+La darrera partida, contra una baralla {{< guild "Rakdos" >}}, també va acabar d'una manera inesperada. Després de setze torns, quan tenia la sensació de tenir la taula força controlada, l'oponent va convertir un modest {{< cardname name="Automated Warfare System" >}} en una criatura voladora 7/2 gràcies a {{< cardname name="Type-2 Phaser" >}} i {{< cardname name="Captain's Tutelage" >}}. I així, gairebé del no-res, vaig acabar perdent.
 
 {{< figure src="segon-sealed-rakdos-derrota-16-torns.webp" alt="Taula de la darrera partida contra Rakdos, amb l'oponent a deu vides" caption="Segon Sealed, partida 7: derrota contra Rakdos després de setze torns." >}}
 
@@ -89,15 +89,15 @@ Arran d'aquestes sensacions, he tingut curiositat per consultar algunes estadís
 
 | Sealed           | Baralla  | Resultat |   Torns | Mitjana de torns |
 | ---------------- | -------- | -------: | ------: | ---------------: |
-| Primer           | Selesnya |      1-2 |      24 |             8,00 |
-| Primer           | Temur    |      0-1 |       8 |             8,00 |
+| Primer           | {{< guild "Selesnya" >}} |      1-2 |      24 |             8,00 |
+| Primer           | {{< guild "Temur" >}}    |      0-1 |       8 |             8,00 |
 | **Primer total** |          |  **1-3** |  **32** |         **8,00** |
-| Segon            | Golgari  |      1-0 |       8 |             8,00 |
-| Segon            | Bant     |      3-3 |      73 |            12,17 |
+| Segon            | {{< guild "Golgari" >}}  |      1-0 |       8 |             8,00 |
+| Segon            | {{< guild "Bant" >}}     |      3-3 |      73 |            12,17 |
 | **Segon total**  |          |  **4-3** |  **81** |        **11,57** |
 | **Total**        |          |  **5-6** | **113** |        **10,27** |
 
-Les quatre partides del primer Sealed van durar una mitjana de vuit torns. Les del segon van arribar als 11,57 torns de mitjana. Amb la Bant, cinc de les sis partides van durar més de deu torns i dues van arribar als setze.
+Les quatre partides del primer Sealed van durar una mitjana de vuit torns. Les del segon van arribar als 11,57 torns de mitjana. Amb la {{< guild "Bant" >}}, cinc de les sis partides van durar més de deu torns i dues van arribar als setze.
 
 Però, fins a quin punt és representativa aquesta experiència? Si consultem les dades de [17Lands](https://www.17lands.com/format_speed) i [Untapped.gg](https://mtga.untapped.gg/limited/sealed/star-trek/set-guide?eventType=SEALED), podem fer una comparativa amb algunes de les darreres col·leccions:
 

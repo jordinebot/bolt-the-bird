@@ -26,7 +26,7 @@ Com a conseqüència, Domain Zoo ha passat d'ocupar aproximadament un 8% del met
 
 ## Així doncs: ara què?
 
-He vist versions de Domain Zoo jugant {{< cardname "Kroxa, Titan of Death's Hunger" >}} intentant minimitzar els canvis, d'altres que viren cap a opcions més _midrange_ amb {{< cardname "Psychic Frog" >}}, {{< cardname "Quantum Riddler" >}} i/o {{< cardname "Orcish Bowmasters" >}}. Fins i tot hi ha qui ha portat les sobres de Boros Energy (amb diferència la baralla Modern més afectada pel _ban_ de Phlage) cap a Domain Zoo amb força èxit!
+He vist versions de Domain Zoo jugant {{< cardname "Kroxa, Titan of Death's Hunger" >}} intentant minimitzar els canvis, d'altres que viren cap a opcions més _midrange_ amb {{< cardname "Psychic Frog" >}}, {{< cardname "Quantum Riddler" >}} i/o {{< cardname "Orcish Bowmasters" >}}. Fins i tot hi ha qui ha portat les sobres de {{< guild "Boros" >}} Energy (amb diferència la baralla Modern més afectada pel _ban_ de Phlage) cap a Domain Zoo amb força èxit!
 
 {{< combo "Guide of Souls" "Ocelot Pride" "Ajani, Nacatl Pariah" >}}
 

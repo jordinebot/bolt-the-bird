@@ -14,7 +14,7 @@ No és una opció gaire engrescadora, però al cap i a la fi és una oportunitat
 
 {{< draft index="1" set="FDN" colors="UB" result="7-0" winrate="100" >}}
 
-De seguida he vist que el draft em portava principalment cap al blau monocolor, tot i que en algun moment ha semblat que s'obrien possibilitats cap a {{< mana "{W}{U}" >}} Azorius i {{< mana "{U}{B}" >}} Dimir. Al final m'ha sortit una baralla principalment blava amb unes pinzellades de negre. A efectes pràctics, i estratègia de joc, una baralla [_Blue Tempo_](https://draftsim.com/mtg-blue-archetypes/); un arquetip que no acostumo a jugar però que m'agrada molt perquè, quan funciona, és molt satisfactori. La idea principal és ralentitzar el joc del rival amb counters i efectes de _bounce_, mentre l'anem atacant amb criatures. Algunes de les meves cartes més rellevants:
+De seguida he vist que el draft em portava principalment cap al blau monocolor, tot i que en algun moment ha semblat que s'obrien possibilitats cap a {{< guild "Azorius" >}} i {{< guild "Dimir" >}}. Al final m'ha sortit una baralla principalment blava amb unes pinzellades de negre. A efectes pràctics, i estratègia de joc, una baralla [_Blue Tempo_](https://draftsim.com/mtg-blue-archetypes/); un arquetip que no acostumo a jugar però que m'agrada molt perquè, quan funciona, és molt satisfactori. La idea principal és ralentitzar el joc del rival amb counters i efectes de _bounce_, mentre l'anem atacant amb criatures. Algunes de les meves cartes més rellevants:
 
 {{< combo "Essence Scatter|FDN" "Uncharted Voyage" "Bigfin Bouncer" "Tolarian Terror">}}
 

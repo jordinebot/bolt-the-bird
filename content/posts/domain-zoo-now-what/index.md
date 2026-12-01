@@ -27,7 +27,7 @@ As a result, Domain Zoo has dropped from roughly 8% of the meta to below 2%, sig
 
 ## So: now what?
 
-I've seen versions of Domain Zoo running {{< cardname "Kroxa, Titan of Death's Hunger" >}} to minimize the changes, and others pivoting toward more _midrange_ builds with {{< cardname "Psychic Frog" >}}, {{< cardname "Quantum Riddler" >}} and/or {{< cardname "Orcish Bowmasters" >}}. Some players have even funneled Boros Energy leftovers (by far the Modern list that was hit the hardest by the Phlage ban) into Domain Zoo with great success!
+I've seen versions of Domain Zoo running {{< cardname "Kroxa, Titan of Death's Hunger" >}} to minimize the changes, and others pivoting toward more _midrange_ builds with {{< cardname "Psychic Frog" >}}, {{< cardname "Quantum Riddler" >}} and/or {{< cardname "Orcish Bowmasters" >}}. Some players have even funneled {{< guild "Boros" >}} Energy leftovers (by far the Modern list that was hit the hardest by the Phlage ban) into Domain Zoo with great success!
 
 {{< combo "Guide of Souls" "Ocelot Pride" "Ajani, Nacatl Pariah" >}}
 

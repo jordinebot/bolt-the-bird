@@ -10,7 +10,7 @@ aiTranslated: true
 
 In these first few days of August I've already played more drafts than during the entire [July season]({{< relref "/arena/seasons/2026-07" >}}). Mostly {{< set-name "MSH" "Marvel Super Heroes" >}}, although I also played one {{< set-name "EOE" "Edge of Eternities" >}} draft that I found quite fun, despite a rather disappointing result.
 
-I think I'm starting to get a pretty good handle on Marvel's mechanics and the cards you simply can't afford to pass. As the stats suggest, {{< mana "{W}{U}" >}} Azorius seems to be the winning color combination, probably because those colors have the best _removal_ in the set: {{< cardname "Web Up" >}} and {{< cardname "Frozen in Ice" >}}. Still, my best result came with a deck that splashed a touch of {{< mana "{R}" >}} to include {{< cardname "Thor Odinson" >}} and {{< cardname "The Super Hero Civil War" >}}. The latter is one of those cards that can win games all by itself, so I suppose splashing red was justified—and the result certainly backs that up...
+I think I'm starting to get a pretty good handle on Marvel's mechanics and the cards you simply can't afford to pass. As the stats suggest, {{< guild "Azorius" >}} seems to be the winning color combination, probably because those colors have the best _removal_ in the set: {{< cardname "Web Up" >}} and {{< cardname "Frozen in Ice" >}}. Still, my best result came with a deck that splashed a touch of {{< mana "{R}" >}} to include {{< cardname "Thor Odinson" >}} and {{< cardname "The Super Hero Civil War" >}}. The latter is one of those cards that can win games all by itself, so I suppose splashing red was justified—and the result certainly backs that up...
 
 {{< draft index="9" set="MSH" colors="{W}{U}{R}" winrate="100" result="7-0" seventeenlands="7349e596efdf4a989e5d64be21987ca1" >}}
 
@@ -44,7 +44,7 @@ And if we're talking tempo plays, I think {{< cardname "Trickster's Stratagem" >
 
 {{< cardname "Futurist Forge" >}} is a very solid card, even if we don't have any other artifact synergies. You play it early, it replaces itself, and then you basically forget it's there until you need it again a little later.
 
-{{< cardname "Leader, Super-Genius" >}}, of course, shines in {{< mana "{U}{B}" >}} Dimir-based decks with _connive_, but it's good enough to be worth playing even if we don't have any other cards with that mechanic.
+{{< cardname "Leader, Super-Genius" >}}, of course, shines in {{< guild "Dimir" >}}-based decks with _connive_, but it's good enough to be worth playing even if we don't have any other cards with that mechanic.
 
 ### Black
 
@@ -78,11 +78,11 @@ In a format with very little _ramp_, {{< cardname "Undercover Skrull" >}} is qui
 
 {{< cardname "Spider-Woman, Secret Agent" >}} is one of those cards that can look a little expensive, but more than makes up for it with its enters effect. Being able to cast her with _flash_, tap your opponent's best creature and keep it frozen for as long as Spider-Woman stays on the battlefield is a fantastic _tempo_ play. On top of that, the 1/4 body can still hold off plenty of small creatures while we try to close out the game, and it often forces the opponent to spend removal on her instead of on stronger creatures we may play later.
 
-{{< cardname "Captain America, Living Legend" >}} is probably the card that best explains what Azorius wants to do in this format. A 3/4 with vigilance for three mana is already an excellent baseline, but the best part is that creatures we tap during our turn untap the first time we do so. That makes paying _teamwork_ costs much less painful: we can tap creatures to power up a spell and still have them available to attack or defend.
+{{< cardname "Captain America, Living Legend" >}} is probably the card that best explains what {{< guild "Azorius" >}} wants to do in this format. A 3/4 with vigilance for three mana is already an excellent baseline, but the best part is that creatures we tap during our turn untap the first time we do so. That makes paying _teamwork_ costs much less painful: we can tap creatures to power up a spell and still have them available to attack or defend.
 
 {{< cardname "Moon Girl and Devil Dinosaur" >}} needs a little more setup, but when it works it's spectacular. Having an artifact enter draws us a card, and if that is the second card we draw that turn, they suddenly go from a modest 2/2 to a 6/6 with trample. We won't always have the perfect sequence, but in a deck with enough artifacts it's a threat the opponent can't afford to ignore.
 
-I already mentioned {{< cardname "Black Widow, Double Agent" >}} when talking about {{< cardname "Agent 13, Sharon Carter" >}}, and that's because they fit together perfectly. Giving first strike and menace to the creature attacking alone makes it much harder to block, while Black Widow's own deathtouch turns any block involving her into a pretty unpleasant decision. It's a card that makes the Orzhov archetype work without requiring you to build the entire deck around it.
+I already mentioned {{< cardname "Black Widow, Double Agent" >}} when talking about {{< cardname "Agent 13, Sharon Carter" >}}, and that's because they fit together perfectly. Giving first strike and menace to the creature attacking alone makes it much harder to block, while Black Widow's own deathtouch turns any block involving her into a pretty unpleasant decision. It's a card that makes the {{< guild "Orzhov" >}} archetype work without requiring you to build the entire deck around it.
 
 And what can I say about {{< cardname "The Super Hero Civil War" >}}... I've already said it's a card that can win games all by itself, and after playing it I'm even more convinced. Temporarily stealing up to two creatures, attacking with them while taking advantage of the +1/+1 and vigilance from the second chapter, and then, before giving them back, having one of our creatures fight another one is an absurd amount of advantage from a single card. If the mana values line up well, the first chapter alone can completely dismantle the opponent's board. I should also say I've lost more games to this card than I've won with it... but the card is spectacular.
 

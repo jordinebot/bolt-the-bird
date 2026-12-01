@@ -15,7 +15,7 @@ Sigui com sigui, no és un format que jugui habitualment, però com que el Play 
 
 ### {{< set-name "FRA" "Reality Fracture" >}} Sealed 1
 
-En el primer Sealed vaig construir una [baralla Jund](https://www.17lands.com/deck/6b53648b92e7461b9b88027db2fb2a95/0?view=deck), que no em semblava del tot dolenta: tenia removal amb {{< cardname "Last Gasp|FRA" >}}, {{< cardname "Silence the Echo|FRA" >}}, {{< cardname "Wrath of the Bloodmane|FRA" >}}, i altres... Tenia ramp amb {{< cardname "Carnivorous Cultivator|FRA" >}}, {{< cardname "Way of the Paradox|FRA" >}}, {{< cardname "Konstrari Improviser|FRA" >}}... i fins i tot bons pay-offs: {{< cardname "Ghalta the Unstoppable|FRA" >}} i 2 {{< cardname "Craftwork Crusher|FRA" >}}.
+En el primer Sealed vaig construir una [baralla {{< guild "Jund" >}}](https://www.17lands.com/deck/6b53648b92e7461b9b88027db2fb2a95/0?view=deck), que no em semblava del tot dolenta: tenia removal amb {{< cardname "Last Gasp|FRA" >}}, {{< cardname "Silence the Echo|FRA" >}}, {{< cardname "Wrath of the Bloodmane|FRA" >}}, i altres... Tenia ramp amb {{< cardname "Carnivorous Cultivator|FRA" >}}, {{< cardname "Way of the Paradox|FRA" >}}, {{< cardname "Konstrari Improviser|FRA" >}}... i fins i tot bons pay-offs: {{< cardname "Ghalta the Unstoppable|FRA" >}} i 2 {{< cardname "Craftwork Crusher|FRA" >}}.
 
 {{< combo "Last Gasp|FRA" "Way of the Paradox|FRA" "Konstrari Improviser|FRA" "Ghalta the Unstoppable|FRA" "Craftwork Crusher|FRA" >}}
 
@@ -29,15 +29,15 @@ Al final 1-3 i cap a casa!
 
 ### {{< set-name "FRA" "Reality Fracture" >}} Sealed 2
 
-En el segon Sealed em vaig ajudar de Draftsim per a construir la baralla, i com van canviar les coses, tu! Vaig acabar amb una baralla {{< mana "{W}{U}{B}" >}} Esper (una de les meves combinacions de colors preferida).
+En el segon Sealed em vaig ajudar de Draftsim per a construir la baralla, i com van canviar les coses, tu! Vaig acabar amb una baralla {{< guild "Esper" >}} (una de les meves combinacions de colors preferida).
 
 {{< deck id="reality-fracture-sealed2" >}}
 
 Una baralla més Midrange/Control (un arquetip molt propi dels colors) amb poques criatures però totes elles amb valor afegit, bona interacció i condicions de victòria en forma de conjurs i Planeswalkers (molt especialment {{< cardname "Garruk, Veiled Butcher|FRA" >}}) que s'imposen inexorablement quan les partides s'allarguen.
 
-La [primera partida](https://www.17lands.com/history/4e56d27717c049ba9ddfee010ffbc929/0/0), jugant _on the draw_ contra una baralla {{< mana "{U}{B}{G}" >}} Sultai, va ser possiblement de les partides més ajustades que he guanyat mai... arribem al torn 14, crec que tots dos hem jugat molt bé fins ara; jo tinc un {{< cardname "Ajani Resolute|FRA" >}} i dos tokens 4/4 tapejats, el rival mata el meu Ajani amb un {{< cardname "Mind Meanderer|FRA" >}}, em fa 2 de mal a mi amb un {{< cardname "Primal Witchstalker|FRA" >}} i després del combat baixa un {{< cardname "Ghalta the Unstoppable|FRA" >}}. Estem 13 (ell) a 12 (jo) de vida. Em toca, tinc la mà buida i robo terra, així que torno a passar el torn. Bloquejo el Ghalta amb els dos 4/4 i me'n menjo 6. Ell roba dues cartes extra amb el {{< cardname "Way of the Mind Sculptor|FRA" >}} i {{< cardname "Jace|TFRA" >}}. Em passa el torn, estic a 6. Robo un altra terra. Tinc la mà i la taula buides. Ell té 6 d'atac sobre la taula. Passo el torn... i l'oponent explota! No m'havia adonat que s'havia quedar sense cartes a la biblioteca!
+La [primera partida](https://www.17lands.com/history/4e56d27717c049ba9ddfee010ffbc929/0/0), jugant _on the draw_ contra una baralla {{< guild "Sultai" >}}, va ser possiblement de les partides més ajustades que he guanyat mai... arribem al torn 14, crec que tots dos hem jugat molt bé fins ara; jo tinc un {{< cardname "Ajani Resolute|FRA" >}} i dos tokens 4/4 tapejats, el rival mata el meu Ajani amb un {{< cardname "Mind Meanderer|FRA" >}}, em fa 2 de mal a mi amb un {{< cardname "Primal Witchstalker|FRA" >}} i després del combat baixa un {{< cardname "Ghalta the Unstoppable|FRA" >}}. Estem 13 (ell) a 12 (jo) de vida. Em toca, tinc la mà buida i robo terra, així que torno a passar el torn. Bloquejo el Ghalta amb els dos 4/4 i me'n menjo 6. Ell roba dues cartes extra amb el {{< cardname "Way of the Mind Sculptor|FRA" >}} i {{< cardname "Jace|TFRA" >}}. Em passa el torn, estic a 6. Robo un altra terra. Tinc la mà i la taula buides. Ell té 6 d'atac sobre la taula. Passo el torn... i l'oponent explota! No m'havia adonat que s'havia quedar sense cartes a la biblioteca!
 
-La resta de partides les vaig dominar bastant i vaig sortir victoriós i molt content del Sealed amb un 7-2 final! Vaig perdre una partida contra una {{< mana "{R}{G}" >}} Gruul que em va plantar un {{< cardname "Ruric Thar, Magecrusher|FRA" >}} a la taula al qual no vaig poder donar resposta. I una altra contra una {{< mana "{U}{B}" >}} Dimir, que curiosament també es va imposar amb un {{< cardname "Ruric Thar, Biomagus|FRA" >}}.
+La resta de partides les vaig dominar bastant i vaig sortir victoriós i molt content del Sealed amb un 7-2 final! Vaig perdre una partida contra una {{< guild "Gruul" >}} que em va plantar un {{< cardname "Ruric Thar, Magecrusher|FRA" >}} a la taula al qual no vaig poder donar resposta. I una altra contra una {{< guild "Dimir" >}}, que curiosament també es va imposar amb un {{< cardname "Ruric Thar, Biomagus|FRA" >}}.
 
 {{< combo "Ruric Thar, Biomagus|FRA" "Ruric Thar, Magecrusher|FRA" >}}
 

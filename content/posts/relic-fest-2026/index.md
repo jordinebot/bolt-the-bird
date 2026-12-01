@@ -36,7 +36,7 @@ Let the tournament begin!
 
 {{< match round="1" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="Hstagreadox" deck2="Grixis Reanimator" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2235" result="2-0" >}}
 
-My first opponent is on Grixis Reanimator, with creatures like {{< cardname "Emperor of Bones" >}}, {{< cardname "Abhorrent Oculus|DSK" >}} and {{< cardname "Archon of Cruelty" >}}.
+My first opponent is on {{< guild "Grixis" >}} Reanimator, with creatures like {{< cardname "Emperor of Bones" >}}, {{< cardname "Abhorrent Oculus|DSK" >}} and {{< cardname "Archon of Cruelty" >}}.
 
 {{< combo "Emperor of Bones" "Abhorrent Oculus" "Archon of Cruelty" "Faithless Looting" "Persist" >}}
 
@@ -62,7 +62,7 @@ I take the second game, too. Starting the tournament 2-0 feels fantastic, especi
 
 {{< match round="2" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="leobenamor" deck2="Goblins (Snoop Combo)" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3209" result="2-1" >}}
 
-My second opponent is on Jund Goblins, with the combo of {{< cardname "Conspicuous Snoop" >}}, {{< cardname "Kiki-Jiki, Mirror Breaker|CHK" >}} and {{< cardname "Sling-Gang Lieutenant" >}}. I was surprised to see the deck at the tournament, but I knew it because [LVD](https://youtu.be/iKTOE1s7AOg?si=bjYlOEsIfz2evI0H) played it on Arena last week.
+My second opponent is on {{< guild "Jund" >}} Goblins, with the combo of {{< cardname "Conspicuous Snoop" >}}, {{< cardname "Kiki-Jiki, Mirror Breaker|CHK" >}} and {{< cardname "Sling-Gang Lieutenant" >}}. I was surprised to see the deck at the tournament, but I knew it because [LVD](https://youtu.be/iKTOE1s7AOg?si=bjYlOEsIfz2evI0H) played it on Arena last week.
 
 {{< combo "Skirk Prospector" "Munitions Expert" "Conspicuous Snoop" "Kiki-Jiki, Mirror Breaker" "Sling-Gang Lieutenant" >}}
 
@@ -138,7 +138,7 @@ Three rounds, three wins. Things are getting serious!
 
 {{< match round="4" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="Thomas Manso" deck2="Esper Blink" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3726" result="0-2" >}}
 
-In round four I face Thomas, who is playing Esper Blink, one of Domain Zoo's [worst matchups](https://mtgdecks.net/Modern/winrates). He's one of those people whose experience is obvious just from the way he shuffles and handles his cards. Naturally, he has also made it to round four with three wins, so this will be a tough one.
+In round four I face Thomas, who is playing {{< guild "Esper" >}} Blink, one of Domain Zoo's [worst matchups](https://mtgdecks.net/Modern/winrates). He's one of those people whose experience is obvious just from the way he shuffles and handles his cards. Naturally, he has also made it to round four with three wins, so this will be a tough one.
 
 {{< combo "Witch Enchanter // Witch-Blessed Meadow" "Thoughtseize" "Flickerwisp" "Teferi, Time Raveler" "Emperor of Bones" >}}
 
@@ -200,7 +200,7 @@ A very unusual game, where a sideboard card combined with {{< cardname "Phelia, 
 
 {{< match round="6" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="yannickgratacos" deck2="Simic Ritual" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3705" result="2-0" >}}
 
-In round six I play Yannick, who's on Simic Ritual, a deck I faced last year too.
+In round six I play Yannick, who's on {{< guild "Simic" >}} Ritual, a deck I faced last year too.
 
 Back then I lost 1-2, and one of the cards that caused me the most trouble was {{< cardname "Harbinger of the Seas|MH3" >}}, which turns all nonbasic lands into Islands.
 
@@ -232,7 +232,7 @@ That was a quick win!
 
 {{< match round="7" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="Martino Bidese" deck2="Rakdos Midrange" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3695" result="2-1" >}}
 
-I play the final round against a very nice Italian guy named Martino. He's on a Rakdos Midrange list with cards like {{< cardname "Nethergoyf|MH3" >}}, {{< cardname "Fear of Missing Out|DSK" >}} and some of the new cards from Reality Fracture.
+I play the final round against a very nice Italian guy named Martino. He's on a {{< guild "Rakdos" >}} Midrange list with cards like {{< cardname "Nethergoyf|MH3" >}}, {{< cardname "Fear of Missing Out|DSK" >}} and some of the new cards from Reality Fracture.
 
 {{< combo "Nethergoyf" "Fear of Missing Out" "Moonshadow" "Flare of Malice" "Dark Matter Manipulator" >}}
 

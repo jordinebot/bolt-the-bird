@@ -17,13 +17,13 @@ Since it's fun to try other expansions and I'd heard that Avatar was a very fun 
 
 {{< draft index="1" set="TLA" colors="UB" result="3-3" winrate="50" 17lands="93c73e24c7744cf4b011becca49f9547" >}}
 
-I started the Avatar Draft without having read the [pre-release guide](https://magic.wizards.com/en/news/feature/avatar-the-last-airbender-prerelease-guide) and built a {{< mana "{U}{B}" >}} Dimir deck. According to the guide, this combination is called _"Blue-Black Draw Two"_ and should be a Tempo/Control deck. I know this now, looking up information to write the post, and it probably would have helped to know it on Tuesday...
+I started the Avatar Draft without having read the [pre-release guide](https://magic.wizards.com/en/news/feature/avatar-the-last-airbender-prerelease-guide) and built a {{< guild "Dimir" >}} deck. According to the guide, this combination is called _"Blue-Black Draw Two"_ and should be a Tempo/Control deck. I know this now, looking up information to write the post, and it probably would have helped to know it on Tuesday...
 
 My best cards were 3 {{< cardname "Forecasting Fortune Teller" >}}, 1 {{< cardname "Fire Navy Trebuchet" >}} and, especially, 2 {{< cardname "North Pole Patrol" >}} which won me a couple of games, keeping the opponents' most dangerous creatures in check — a {{< cardname "Bumi, Unleashed" >}} in the third game, and a {{< cardname "Giant Koi" >}} in the fourth.
 
 {{< combo "Forecasting Fortune Teller" "Fire Navy Trebuchet" "North Pole Patrol" >}}
 
-In the end, I went 3-3, earning {{< gems 1000 >}} for a Draft I paid with {{< coins 10000 >}}, and I had a pretty good time! With a deck like {{< mana "{W}{U}" >}} Azorius Flyers or {{< mana "{W}{G}" >}} Selesnya Allies — the two that passed me at the 5th pick and, according to [Draftsim](https://draftsim.com/mtg-tla-draft-guide/#Archetypes), the top-tier archetypes of the Draft — maybe I would have had even more fun!
+In the end, I went 3-3, earning {{< gems 1000 >}} for a Draft I paid with {{< coins 10000 >}}, and I had a pretty good time! With a deck like {{< guild "Azorius" >}} Flyers or {{< guild "Selesnya" >}} Allies — the two that passed me at the 5th pick and, according to [Draftsim](https://draftsim.com/mtg-tla-draft-guide/#Archetypes), the top-tier archetypes of the Draft — maybe I would have had even more fun!
 
 {{< draft index="5" set="SOS" colors="URG" result="2-3" winrate="40" 17lands="b30030f69c69458bb20dc5e519f0c30c" >}}
 
@@ -35,11 +35,11 @@ I ended up with a three-color {{< mana "{U}{R}{G}">}} deck without much rhyme or
 
 {{< draft index="6" set="SOS" colors="WBR" result="2-3" winrate="40" 17lands="4f44cadd41b84965987a750ce5a53ac2" >}}
 
-Today I played another SOS Draft, the sixth. The card picks led me toward {{< mana "{W}{B}{R}" >}} Mardu, even though I started playing {{< mana "{W}{R}" >}} Boros. One thing I didn't know until recently is that in a Draft you can change your deck between games, so after a loss in the second game I added some black to include {{< cardname "Silverquill Charm" >}}, {{< cardname "Bitter Triumph|SOA" >}} and {{< cardname "Stirring Honormancer ">}}.
+Today I played another SOS Draft, the sixth. The card picks led me toward {{< guild "Mardu" >}}, even though I started playing {{< guild "Boros" >}}. One thing I didn't know until recently is that in a Draft you can change your deck between games, so after a loss in the second game I added some black to include {{< cardname "Silverquill Charm" >}}, {{< cardname "Bitter Triumph|SOA" >}} and {{< cardname "Stirring Honormancer ">}}.
 
 {{< combo  "Silverquill Charm" "Bitter Triumph|SOA" "Stirring Honormancer" >}}
 
-Looking back I'm not sure it was a good idea, but it was exciting. In the second-to-last game I held on for 15 turns against an opponent playing {{< mana "{W}{U}{R}" >}} Jeskai, despite their {{< cardname "Restoration Seminar" >}}. The last game was also quite close right up to the final moment. I had one life point left, a {{< cardname "Moment of Reckoning" >}} left me with nothing on the board except lands, and my opponent was at 8 life with 4 creatures. I had a glimmer of hope thanks to a {{< cardname "Lorehold, the Historian" >}} to which I was able to give vigilance and lifelink... but it wasn't enough.
+Looking back I'm not sure it was a good idea, but it was exciting. In the second-to-last game I held on for 15 turns against an opponent playing {{< guild "Jeskai" >}}, despite their {{< cardname "Restoration Seminar" >}}. The last game was also quite close right up to the final moment. I had one life point left, a {{< cardname "Moment of Reckoning" >}} left me with nothing on the board except lands, and my opponent was at 8 life with 4 creatures. I had a glimmer of hope thanks to a {{< cardname "Lorehold, the Historian" >}} to which I was able to give vigilance and lifelink... but it wasn't enough.
 
 {{< combo "Dig Site Inventory" "Practiced Offense" "Lorehold, the Historian" >}}
 

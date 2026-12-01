@@ -19,7 +19,7 @@ I won my first match because my opponent conceded at the beginning of their four
 
 They were all long games (13, 17 and 11 turns), with crowded battlefields where neither player had profitable attacks. Little by little, each game slipped away because of a threat I simply couldn't answer.
 
-In the second match my opponent was playing {{< mana "{U}{R}" >}} Izzet Artifacts. Once the board stalled, they slowly chipped away at my life total thanks to two {{< cardname "HYDRA Assault Robot" >}}s.
+In the second match my opponent was playing {{< guild "Izzet" >}} Artifacts. Once the board stalled, they slowly chipped away at my life total thanks to two {{< cardname "HYDRA Assault Robot" >}}s.
 
 {{< combo "Futurist Forge" "The Vision" "HYDRA Assault Robot" >}}
 
@@ -27,7 +27,7 @@ The third match was against {{< mana "{B}" >}} _Villains_, where an unanswered {
 
 {{< card "Arnim Zola, Bio-Fanatic" >}}
 
-The final match, against a {{< mana "{W}{G}" >}} Selesnya deck, played out a little differently, but I think it actually went even worse. My opponent gained a lot of life while deploying increasingly larger creatures. I managed to keep them under control for a while with removal such as {{< cardname "Spider-Woman, Secret Agent" >}} and {{< cardname "Web Up" >}}, but eventually their board became too much to handle.
+The final match, against a {{< guild "Selesnya" >}} deck, played out a little differently, but I think it actually went even worse. My opponent gained a lot of life while deploying increasingly larger creatures. I managed to keep them under control for a while with removal such as {{< cardname "Spider-Woman, Secret Agent" >}} and {{< cardname "Web Up" >}}, but eventually their board became too much to handle.
 
 {{< combo "Iron Man Armor" "She-Hulk, Jade Defender" "The Thing, Ben Grimm" >}}
 

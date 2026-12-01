@@ -10,15 +10,15 @@ coverAiModified: true
 
 Aquesta setmana hi havia Flashback Draft de {{< set-name "FIN" "Final Fantasy" >}} a l'Arena, i com que havia llegit que FIN és una de les millors expansions per jugar Draft dels darrers anys, vaig voler-ho provar.
 
-Segons la [guia](https://draftsim.com/mtg-fin-draft-guide/), les millors combinacions de colors són {{< mana "{U}{R}" >}} Izzet _Big Spells_ i {{< mana "{B}{G}" >}} Golgari _Graveyard_ (Midrange).
+Segons la [guia](https://draftsim.com/mtg-fin-draft-guide/), les millors combinacions de colors són {{< guild "Izzet" >}} _Big Spells_ i {{< guild "Golgari" >}} _Graveyard_ (Midrange).
 
 {{< draft index="1" set="FIN" colors="{W}{B}" winrate="57" result="4-3" seventeenlands="761aaa7dd33342c3b7a72b9cecfaf14a" >}}
 
-En el primer Draft, amb Draftsmith activat vaig muntar una baralla {{< mana "{W}{B}" >}} Orzhov amb molta predominància de blanc. Tècnicament, Orzhov ha de ser una baralla centrada en els sacrificis, però la meva girava més al voltant dels equips i la mecànica [_Job Select_](https://draftsim.com/mtg-job-select/).
+En el primer Draft, amb Draftsmith activat vaig muntar una baralla {{< guild "Orzhov" >}} amb molta predominància de blanc. Tècnicament, {{< guild "Orzhov" >}} ha de ser una baralla centrada en els sacrificis, però la meva girava més al voltant dels equips i la mecànica [_Job Select_](https://draftsim.com/mtg-job-select/).
 
 {{< combo "Dragoon's Lance" "White Mage's Staff" "Black Mage's Rod" "Adelbert Steiner" >}}
 
-Vaig començar el primer Draft molt bé, amb un parcial de 3-0 contra dues baralles {{< mana "{W}{U}" >}} Azorius d'artefactes i una {{< mana "{B}{R}">}} Rakdos de {{< cardname "Wizard|TFIN" >}} tokens tot i robar primer a les tres partides.
+Vaig començar el primer Draft molt bé, amb un parcial de 3-0 contra dues baralles {{< guild "Azorius" >}} d'artefactes i una {{< guild "Rakdos" >}} de {{< cardname "Wizard|TFIN" >}} tokens tot i robar primer a les tres partides.
 
 Malauradament la meva baralla era molt vulnerable als _boardwipes_ (cartes que destrueixen totes les criatures) i ens dues ocasions, partides que pintaven molt bé se'm van escapar de les mans per culpa de {{< cardname "Fire Magic" >}} i {{< cardname "Ultima" >}}.
 
@@ -26,7 +26,7 @@ Al final, un 4-3 i una primera experiència prou positiva amb Final Fantasy.
 
 {{< draft index="2" set="FIN" colors="{B}{R}" winrate="25" result="1-3" seventeenlands="04f8ea30040641c8914d67935ca4a732" >}}
 
-El segon Draft va ser un despropòsit. No vaig activar el Draftsmith que et recomana les millors tries, simplement tenia l'overlay de valoració de les cartes. Segurament fou una barreja de malasort i, principalment, desconeixement de les cartes, però la meva baralla {{< mana "{B}{R}" >}} Rakdos no va funcionar gens bé. Vaig anar totes les partides a remolc, intentant defensar i eliminar les majors amenaces dels oponents sense tenir cap oportunitat de guanyar.
+El segon Draft va ser un despropòsit. No vaig activar el Draftsmith que et recomana les millors tries, simplement tenia l'overlay de valoració de les cartes. Segurament fou una barreja de malasort i, principalment, desconeixement de les cartes, però la meva baralla {{< guild "Rakdos" >}} no va funcionar gens bé. Vaig anar totes les partides a remolc, intentant defensar i eliminar les majors amenaces dels oponents sense tenir cap oportunitat de guanyar.
 
 {{< combo "Queen Brahne" "Black Waltz No. 3" "Zodiark, Umbral God">}}
 
@@ -36,7 +36,7 @@ El meu pitjor resultat i experiència, fins ara, en un Draft...
 
 {{< draft index="3" set="FIN" colors="{U}{R}" winrate="50" result="3-3" seventeenlands="43bbf62a03ef4514a75282cf07020ea0" >}}
 
-El tercer Draft el vaig jugar el mateix dia que el segon, en un intent de reconciliar-me amb FIN, un altre cop amb Draftsmith activat. Vaig muntar una baralla {{< mana "{U}{R}" >}} Izzet amb criatures que creixien en jugar _spells_ amb valor de manà 4 o més, com {{< cardname "Blazing Bomb" >}} i {{< cardname "Sahagin" >}} i un {{< cardname "The Regalia" >}} que va ser determinant cada vegada que va entrar al camp de batalla.
+El tercer Draft el vaig jugar el mateix dia que el segon, en un intent de reconciliar-me amb FIN, un altre cop amb Draftsmith activat. Vaig muntar una baralla {{< guild "Izzet" >}} amb criatures que creixien en jugar _spells_ amb valor de manà 4 o més, com {{< cardname "Blazing Bomb" >}} i {{< cardname "Sahagin" >}} i un {{< cardname "The Regalia" >}} que va ser determinant cada vegada que va entrar al camp de batalla.
 
 {{< combo "Blazing Bomb" "Sahagin" "The Emperor of Palamecia" "The Regalia" >}}
 

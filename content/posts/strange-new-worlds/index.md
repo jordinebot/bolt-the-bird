@@ -17,11 +17,11 @@ My results have gradually improved. The first three Drafts ended 2-3, 3-3, and 2
 
 The 17Lands screenshots also let me look at game length. My 37 games lasted a total of 323 turns, an average of 8.73 turns per game. The average varied quite a bit between Drafts, from 7.5 turns in the second to 10 in the third.
 
-## Bant, again and again
+## {{< guild "Bant" >}}, again and again
 
-I'm not quite sure why, but I kept ending up with three-color decks in TRK Draft. Bant {{< mana "{G}{W}{U}" >}} was the most common combination, appearing in three of my six Drafts. I also tried Esper {{< mana "{W}{U}{B}" >}}, Temur {{< mana "{G}{U}{R}" >}}, Orzhov {{< mana "{W}{B}" >}}, and, in my fifth Draft, a four-color deck: Grixis {{< mana "{U}{B}{R}" >}} with a small green _splash_.
+I'm not quite sure why, but I kept ending up with three-color decks in TRK Draft. {{< guild "Bant" >}} was the most common combination, appearing in three of my six Drafts. I also tried {{< guild "Esper" >}}, {{< guild "Temur" >}}, {{< guild "Orzhov" >}}, and, in my fifth Draft, a four-color deck: {{< guild "Grixis" >}} with a small green _splash_.
 
-Curiously, my best results came at the end, with a Bant deck and the four-color deck, both finishing 5-3. It is tempting to think I have found the formula, but six Drafts are not enough to say that. What has changed is how I approach my picks: instead of settling on my colors too early, I have tried to take the cards that seem strongest and let the draft show me where to go.
+Curiously, my best results came at the end, with a {{< guild "Bant" >}} deck and the four-color deck, both finishing 5-3. It is tempting to think I have found the formula, but six Drafts are not enough to say that. What has changed is how I approach my picks: instead of settling on my colors too early, I have tried to take the cards that seem strongest and let the draft show me where to go.
 
 The four-color deck made me realize that I might be too cautious with my mana base. This set has plenty of dual lands and planets, and it has worked well for me to play a good number of them so I can cast cards with demanding costs across several colors. The _basic landcyclers_ also help, including {{< cardname name="Humpback Whales" >}}, {{< cardname name="Horta" >}}, and {{< cardname name="Cold-Blooded Crew" >}}, which can find the basic land for whichever color I am missing. I have even included a planet when I only needed one of its colors. The trade-off is that the mana base can be a little slower, but in return I can cast cards like {{< cardname name="The Traveler" >}} and {{< cardname name="Seven of Nine, Unassimilated" >}} more reliably and get more out of them.
 
@@ -39,7 +39,7 @@ When these pieces come together, I can take over a game while still holding a fu
 
 ## Is it worth staying open?
 
-My impression after these first six Drafts is that I have done better when I did not lock myself into two colors in the early picks. My two best decks came from a more open approach: prioritize powerful cards, make use of the available dual lands and planets, and then build a mana base that can support them. The four-color deck is the clearest example, but not the only one: the Bant deck from my most recent Draft also went 5-3.
+My impression after these first six Drafts is that I have done better when I did not lock myself into two colors in the early picks. My two best decks came from a more open approach: prioritize powerful cards, make use of the available dual lands and planets, and then build a mana base that can support them. The four-color deck is the clearest example, but not the only one: the {{< guild "Bant" >}} deck from my most recent Draft also went 5-3.
 
 That does not mean every four-color deck is good or that you should add every planet you see. A slow mana base can cost you turns, and Spacecraft can also pile on too many costs. So far, though, a little more ambition during deckbuilding has worked better for me than forcing a color combination too early.
 

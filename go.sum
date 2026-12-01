@@ -100,6 +100,8 @@ github.com/jordinebot/hugo-leyline v0.0.0-20261119144913-6a7cb0890039 h1:ZYB2e0/
 github.com/jordinebot/hugo-leyline v0.0.0-20261119144913-6a7cb0890039/go.mod h1:754EZ/E9O9ERAT5eXwVMIboSydZLKc+rb64XSv6QYcg=
 github.com/jordinebot/hugo-leyline v0.0.0-20261122211013-7906ea034188 h1:8LEuD7O/RiigouDelQSHt61jHTAbC9jta4yKpxt5X54=
 github.com/jordinebot/hugo-leyline v0.0.0-20261122211013-7906ea034188/go.mod h1:754EZ/E9O9ERAT5eXwVMIboSydZLKc+rb64XSv6QYcg=
+github.com/jordinebot/hugo-leyline v0.0.0-20261201085233-f31f30d8ef0f h1:/oQQSKZ6q/41H8USoB0Q9hxI92r7cmZeLOl1fRXA+4k=
+github.com/jordinebot/hugo-leyline v0.0.0-20261201085233-f31f30d8ef0f/go.mod h1:754EZ/E9O9ERAT5eXwVMIboSydZLKc+rb64XSv6QYcg=
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20260511202804-f09a4231e4d6 h1:ssG0SMkTdhypxUW9tNvy1vHE46pPlVGrhZ/gasd1BHg=
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20260511202804-f09a4231e4d6/go.mod h1:S7/H4mcsv3kTDqC/uooGv0mvct9pkP/ItA9gyPIhPls=
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20260512164626-247231f8dc25 h1:CGw5gW35chKPnRezvgtLk4Z+mKpTndztW4ptfJCE5+0=
@@ -178,3 +180,5 @@ github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261104165226-72fd3c53ce5b h1:
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261104165226-72fd3c53ce5b/go.mod h1:S7/H4mcsv3kTDqC/uooGv0mvct9pkP/ItA9gyPIhPls=
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261111111909-4c3246bb6c8a h1:HmdvyHT06XN5qNvDTvQhEv7kNJdh3L3aLrhzo/X9ltU=
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261111111909-4c3246bb6c8a/go.mod h1:S7/H4mcsv3kTDqC/uooGv0mvct9pkP/ItA9gyPIhPls=
+github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261201085206-e96f783ae9fe h1:MG3dYghmWnL31QYIuZ9VNsn1ojYF0YjBOwOqgm04Huc=
+github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261201085206-e96f783ae9fe/go.mod h1:S7/H4mcsv3kTDqC/uooGv0mvct9pkP/ItA9gyPIhPls=

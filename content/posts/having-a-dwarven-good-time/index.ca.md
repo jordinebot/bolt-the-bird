@@ -8,11 +8,11 @@ credit: [Dmitry Burmak]
 
 Quan vaig saber que hi hauria una expansió de El Hobbit vaig estar molt content. Vaig rellegir el llibre, que feia bastants anys des de l'última vegada i ja no recordava molts dels petits detalls, perquè tenia ganes de poder apreciar totes les cartes; no només les dels personatges principals, sinó també les sagues o instants que acostumen a recordar accions o fets secundaris. Bé, per ser justos, he de confessar que aquest cop no el vaig llegir sinó que el vaig escoltar en àudio-llibre (Per cert, si ho feu, us recomano la narració de [Miguel Ángel Jenner](https://es.wikipedia.org/wiki/Miguel_%C3%81ngel*Jenner). Jo vaig escoltar la versió de Javier Gutiérrez que està molt bé excepte per un detall: pel meu gust les veuetes que posa als nans son ridícules). Però la veritat és que quan van començar a sortir spoilers el _hype_ es va desinflar una mica... no sabria explicar ben bé perquè...
 
-De totes maneres, ja he començat a jugar Drafts de {{< set-name "HOB" "The Hobbit" >}}, de moment [un parell](https://www.17lands.com/history/events?expansion=HOB&start=2026-08-11&end=2026-08-14), i el meu apreci per les cartes torna a anar a l'alça. Crec que no serà una expansió que aporti gaires _staples_ a formats com Standard o Modern, però si que em sembla que per a Limited és un set molt rodó i ben acabat! Els dos primers Drafts que he jugat han acabat en el mateix lloc: una base {{< mana "{R}{W}" >}} Boros plena de nans i equipaments. La primera baralla va acabar sent Mardu, la segona Boros pur, però la idea era pràcticament la mateixa.
+De totes maneres, ja he començat a jugar Drafts de {{< set-name "HOB" "The Hobbit" >}}, de moment [un parell](https://www.17lands.com/history/events?expansion=HOB&start=2026-08-11&end=2026-08-14), i el meu apreci per les cartes torna a anar a l'alça. Crec que no serà una expansió que aporti gaires _staples_ a formats com Standard o Modern, però si que em sembla que per a Limited és un set molt rodó i ben acabat! Els dos primers Drafts que he jugat han acabat en el mateix lloc: una base {{< guild "Boros" >}} plena de nans i equipaments. La primera baralla va acabar sent {{< guild "Mardu" >}}, la segona {{< guild "Boros" >}} pur, però la idea era pràcticament la mateixa.
 
 La mecànica que més he jugat fins ara és [_Storied_](https://mtg.wiki/page/Storied). Si en algun moment de la partida controles 3 o més criatures llegendàries, sagues i/o artefactes, es considera que tens una _enduring story_ i totes les cartes que tenen _storied_ se'n beneficien. Un cop activada aquesta habilitat, ja no la perds per a la resta de la partida, encara que deixis de controlar els permanents, i cartes com {{< cardname "Bifur, Melodic Rider" >}} (que [Untapped.gg](https://mtga.untapped.gg/limited/draft/the-hobbit/pick-order) cataloga simplement com {{< tier "C-" >}} a la seva _tier list_) poden convertir aquesta acumulació de petites sinergies en una amenaça seriosa.
 
-## Primer Draft: Mardu Dwarves.
+## Primer Draft: {{< guild "Mardu" >}} Dwarves.
 
 {{< draft index="1" set="HOB" colors="{W}{B}{R}" winrate="62.5" result="5-3" seventeenlands="3d1cd44b7e1740aca568cb92487f9aec" >}}
 
@@ -26,13 +26,13 @@ Tres derrotes consecutives van convertir aquell 5-0 en un 5-3 final. És una d'a
 
 <!-- TODO opcional: destacar una jugada o una carta MVP del primer draft. -->
 
-## Segon Draft: Boros Dwarves.
+## Segon Draft: {{< guild "Boros" >}} Dwarves.
 
 L'endemà vaig tornar-hi i, gairebé sense proposar-m'ho, vaig acabar fent una versió encara més concentrada de la mateixa baralla.
 
 {{< draft index="2" set="HOB" colors="{R}{W}" winrate="66.7" result="6-3" seventeenlands="b2fb66c100c741ef84736babca748100" >}}
 
-Aquest cop no hi havia splash: {{< mana "{R}{W}" >}} Boros pur, 8 {{< cardname "Plains|HOB" >}}, 8 {{< cardname "Mountain|HOB" >}} i {{< cardname "Iron Hills" >}}. El pla era encara més evident: omplir la baralla de nans, llegendes i equipaments, activar _Storied_ i pressionar.
+Aquest cop no hi havia splash: {{< guild "Boros" >}} pur, 8 {{< cardname "Plains|HOB" >}}, 8 {{< cardname "Mountain|HOB" >}} i {{< cardname "Iron Hills" >}}. El pla era encara més evident: omplir la baralla de nans, llegendes i equipaments, activar _Storied_ i pressionar.
 
 Hi havia força cares conegudes del primer Draft: {{< cardname "Dori, Bearer of Friends" >}}, {{< cardname "Nori, Teller of Tales" >}}, {{< cardname "Dwalin, Weaponmaster" >}}, {{< cardname "Bifur, Melodic Rider" >}} i {{< cardname "Dwarven Shortsword" >}}.
 

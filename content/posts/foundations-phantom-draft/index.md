@@ -15,7 +15,7 @@ It's not a particularly exciting event, but at the end of the day it's an opport
 
 {{< draft index="1" set="FDN" colors="UB" result="7-0" winrate="100" >}}
 
-I quickly realized that the draft was pushing me mostly towards mono-blue, although at some points it looked like both {{< mana "{W}{U}" >}} Azorius and {{< mana "{U}{B}" >}} Dimir might be open. In the end I ended up with a primarily blue deck splashing a bit of black. In practical terms, and in terms of gameplay strategy, it was a [_Blue Tempo_](https://draftsim.com/mtg-blue-archetypes/) deck; an archetype I don't usually play, but one that I enjoy a lot because when it works, it's incredibly satisfying. The main idea is to slow the opponent down with counters and bounce effects while chipping away at their life total with creatures. Some of my most important cards were:
+I quickly realized that the draft was pushing me mostly towards mono-blue, although at some points it looked like both {{< guild "Azorius" >}} and {{< guild "Dimir" >}} might be open. In the end I ended up with a primarily blue deck splashing a bit of black. In practical terms, and in terms of gameplay strategy, it was a [_Blue Tempo_](https://draftsim.com/mtg-blue-archetypes/) deck; an archetype I don't usually play, but one that I enjoy a lot because when it works, it's incredibly satisfying. The main idea is to slow the opponent down with counters and bounce effects while chipping away at their life total with creatures. Some of my most important cards were:
 
 {{< combo "Essence Scatter|FDN" "Uncharted Voyage" "Bigfin Bouncer" "Tolarian Terror">}}
 

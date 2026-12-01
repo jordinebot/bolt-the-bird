@@ -16,13 +16,13 @@ Com que fa gràcia provar altres expansions i havia sentit a dir que Avatar era 
 
 {{< draft index="1" set="TLA" colors="UB" result="3-3" winrate="50" 17lands="93c73e24c7744cf4b011becca49f9547" >}}
 
-Vaig començar el Draft d'Avatar sense haver la [guia de _pre-release_](https://magic.wizards.com/en/news/feature/avatar-the-last-airbender-prerelease-guide) i vaig muntar una baralla {{< mana "{U}{B}" >}} Dimir. Segons la guia, aquesta combionació l'anomenen _"Blue-Black Draw Two"_ i hauria de ser una baralla de Tempo/Control. Això ho sé ara, que busco informació per escriure el post, i segurament m'hauria anar millor saber-ho dimarts...
+Vaig començar el Draft d'Avatar sense haver la [guia de _pre-release_](https://magic.wizards.com/en/news/feature/avatar-the-last-airbender-prerelease-guide) i vaig muntar una baralla {{< guild "Dimir" >}}. Segons la guia, aquesta combionació l'anomenen _"Blue-Black Draw Two"_ i hauria de ser una baralla de Tempo/Control. Això ho sé ara, que busco informació per escriure el post, i segurament m'hauria anar millor saber-ho dimarts...
 
 Les meves millors cartes eren 3 {{< cardname "Forecasting Fortune Teller" >}}, 1 {{< cardname "Fire Navy Trebuchet" >}} i, sobretot, 2 {{< cardname "North Pole Patrol" >}} que em van guanyar un parell de partides, mantenint a ratlla les criatures més perilloses dels rivals, un {{< cardname "Bumi, Unleashed" >}} a la tercera partida, i un {{< cardname "Giant Koi" >}} a la quarta.
 
 {{< combo "Forecasting Fortune Teller" "Fire Navy Trebuchet" "North Pole Patrol" >}}
 
-Al final, vaig fer un 3-3 obtenint {{< gems 1000 >}} per un Draft que vaig pagar amb {{< coins 10000 >}} i m'ho vaig passar prou bé! Amb una baralla com {{< mana "{W}{U}" >}} Azorius Flyers o {{< mana "{W}{G}" >}} Selesnya Allies, que son les dues que em van passar per sobre al 5è torn i, segons [Draftsim](https://draftsim.com/mtg-tla-draft-guide/#Archetypes), les _top-tier_ del Draft; potser encara m'ho hauria passat millor!
+Al final, vaig fer un 3-3 obtenint {{< gems 1000 >}} per un Draft que vaig pagar amb {{< coins 10000 >}} i m'ho vaig passar prou bé! Amb una baralla com {{< guild "Azorius" >}} Flyers o {{< guild "Selesnya" >}} Allies, que son les dues que em van passar per sobre al 5è torn i, segons [Draftsim](https://draftsim.com/mtg-tla-draft-guide/#Archetypes), les _top-tier_ del Draft; potser encara m'ho hauria passat millor!
 
 {{< draft index="5" set="SOS" colors="URG" result="2-3" winrate="40" 17lands="b30030f69c69458bb20dc5e519f0c30c" >}}
 
@@ -34,11 +34,11 @@ Al final vaig acabar amb una baralla de tres colors {{< mana "{U}{R}{G}">}} sens
 
 {{< draft index="6" set="SOS" colors="WBR" result="2-3" winrate="40" 17lands="4f44cadd41b84965987a750ce5a53ac2" >}}
 
-Avui he jugat un altre Draft de SOS, el sisè. La tria de cartes m'ha portat cap a {{< mana "{W}{B}{R}" >}} Mardu, tot i que he començat a jugar amb {{< mana "{W}{R}" >}} Boros. Precisament, una cosa que no sabia no fa gaire és que en un Draft pots canviar la baralla entre les partides, així que després d'una derrota a la segona partida he afegit una mica de negre per introduir {{< cardname "Silverquill Charm" >}}, {{< cardname "Bitter Triumph|SOA" >}} i {{< cardname "Stirring Honormancer ">}}.
+Avui he jugat un altre Draft de SOS, el sisè. La tria de cartes m'ha portat cap a {{< guild "Mardu" >}}, tot i que he començat a jugar amb {{< guild "Boros" >}}. Precisament, una cosa que no sabia no fa gaire és que en un Draft pots canviar la baralla entre les partides, així que després d'una derrota a la segona partida he afegit una mica de negre per introduir {{< cardname "Silverquill Charm" >}}, {{< cardname "Bitter Triumph|SOA" >}} i {{< cardname "Stirring Honormancer ">}}.
 
 {{< combo  "Silverquill Charm" "Bitter Triumph|SOA" "Stirring Honormancer" >}}
 
-Mirat amb perspectiva no sé si ha sigut una bona idea, però ha sigut emocionant. En la penúltima partida he resistit molt bé durant 15 torns amb un rival que jugava {{< mana "{W}{U}{R}" >}} Jeskai, tot i el seu {{< cardname "Restoration Seminar" >}}. I la última partida també ha sigut força igualada, i fins a l'últim moment en què em quedava un punt de vida, i un {{< cardname "Moment of Reckoning" >}} m'havia deixat sense res a la taula excepte terres i el rival a 8 de vida amb 4 criatures he tingut un bri l'esperança gràcies a un {{< cardname "Lorehold, the Historian" >}} al qual he pogut donar vigilància i lifelink... però no ha sigut suficient.
+Mirat amb perspectiva no sé si ha sigut una bona idea, però ha sigut emocionant. En la penúltima partida he resistit molt bé durant 15 torns amb un rival que jugava {{< guild "Jeskai" >}}, tot i el seu {{< cardname "Restoration Seminar" >}}. I la última partida també ha sigut força igualada, i fins a l'últim moment en què em quedava un punt de vida, i un {{< cardname "Moment of Reckoning" >}} m'havia deixat sense res a la taula excepte terres i el rival a 8 de vida amb 4 criatures he tingut un bri l'esperança gràcies a un {{< cardname "Lorehold, the Historian" >}} al qual he pogut donar vigilància i lifelink... però no ha sigut suficient.
 
 {{< combo "Dig Site Inventory" "Practiced Offense" "Lorehold, the Historian" >}}
 

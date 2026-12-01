@@ -15,7 +15,7 @@ Vaig començar molt esgrescat amb un {{< cardname "King T'Challa" >}} en la prim
 
 Vaig guanyar la primera partida perquè l'oponent va concedir a l'inici del seu quart torn en veure que fallaria el _land drop_ per segona vegada; però a partir d'aquí vaig perdre les tres partides consecutives i totes amb un patró similar. Partides llargues (13, 17 i 11 torns), amb taules encallades amb moltes criatures sense bons atacs per cap dels dos jugadors, i que s'escapen de les mans mica en mica per algun factor al que no tenia resposta.
 
-En la segona partida el rival jugava {{< mana "{U}{R}" >}} Izzet Artifacts i, quan la taula va quedar encallada, em va guanyar gràcies als _pings_ de dos {{< cardname "HYDRA Assault Robot" >}}
+En la segona partida el rival jugava {{< guild "Izzet" >}} Artifacts i, quan la taula va quedar encallada, em va guanyar gràcies als _pings_ de dos {{< cardname "HYDRA Assault Robot" >}}
 
 {{< combo "Futurist Forge" "The Vision" "HYDRA Assault Robot" >}}
 
@@ -23,7 +23,7 @@ La tercera partida va ser contra {{< mana "{B}">}} _Villains_ i en aquest cas va
 
 {{< card "Arnim Zola, Bio-Fanatic" >}}
 
-La última partida, contra una baralla {{< mana "{W}{G}" >}} Selesnya, fou la única una mica diferent, però crec que encara em va anar pitjor. El rival va guanyar força vides i va anar jugant algunes criatures grosses que, tot i que vaig poder mantenir a ratlla una estona amb el meu removal com {{< cardname "Spider-Woman, Secret Agent" >}} i {{< cardname "Web Up" >}} al final es van acabar imposant.
+La última partida, contra una baralla {{< guild "Selesnya" >}}, fou la única una mica diferent, però crec que encara em va anar pitjor. El rival va guanyar força vides i va anar jugant algunes criatures grosses que, tot i que vaig poder mantenir a ratlla una estona amb el meu removal com {{< cardname "Spider-Woman, Secret Agent" >}} i {{< cardname "Web Up" >}} al final es van acabar imposant.
 
 {{< combo "Iron Man Armor" "She-Hulk, Jade Defender" "The Thing, Ben Grimm" >}}
 

@@ -11,15 +11,15 @@ aiTranslated: true
 
 This week, a Flashback Draft of {{< set-name "FIN" "Final Fantasy" >}} was available on Arena, and since I'd read that FIN is one of the best Draft formats of recent years, I decided to give it a try.
 
-According to the [Draftsim guide](https://draftsim.com/mtg-fin-draft-guide/), the strongest color pairs are {{< mana "{U}{R}" >}} Izzet _Big Spells_ and {{< mana "{B}{G}" >}} Golgari _Graveyard_ (Midrange).
+According to the [Draftsim guide](https://draftsim.com/mtg-fin-draft-guide/), the strongest color pairs are {{< guild "Izzet" >}} _Big Spells_ and {{< guild "Golgari" >}} _Graveyard_ (Midrange).
 
 {{< draft index="1" set="FIN" colors="{W}{B}" winrate="57" result="4-3" seventeenlands="761aaa7dd33342c3b7a72b9cecfaf14a" >}}
 
-For my first Draft, with Draftsmith enabled, I built an {{< mana "{W}{B}" >}} Orzhov deck with a strong white focus. Technically, Orzhov is supposed to be a sacrifice-oriented archetype, but my deck revolved more around Equipment and the [_Job Select_](https://draftsim.com/mtg-job-select/) mechanic.
+For my first Draft, with Draftsmith enabled, I built an {{< guild "Orzhov" >}} deck with a strong white focus. Technically, {{< guild "Orzhov" >}} is supposed to be a sacrifice-oriented archetype, but my deck revolved more around Equipment and the [_Job Select_](https://draftsim.com/mtg-job-select/) mechanic.
 
 {{< combo "Dragoon's Lance" "White Mage's Staff" "Black Mage's Rod" "Adelbert Steiner" >}}
 
-I started the draft very well, going 3–0 against two {{< mana "{W}{U}" >}} Azorius artifacts decks and one {{< mana "{B}{R}" >}} Rakdos {{< cardname "Wizard|TFIN" >}} Tokens deck, despite being on the draw in all three matches.
+I started the draft very well, going 3–0 against two {{< guild "Azorius" >}} artifacts decks and one {{< guild "Rakdos" >}} {{< cardname "Wizard|TFIN" >}} Tokens deck, despite being on the draw in all three matches.
 
 Unfortunately, my deck was extremely vulnerable to board wipes (cards that destroy all creatures), and on two occasions games that looked firmly under control slipped away because of {{< cardname "Fire Magic" >}} and {{< cardname "Ultima" >}}.
 
@@ -29,7 +29,7 @@ In the end, I finished 4–3 and came away with a fairly positive first impressi
 
 The second Draft was a complete disaster.
 
-I didn't enable Draftsmith's pick recommendations and only used the card-rating overlay. It was probably a combination of bad luck and, more importantly, unfamiliarity with the set, but my {{< mana "{B}{R}" >}} Rakdos deck simply didn't work. In every match I found myself on the back foot, trying to defend and remove my opponents' biggest threats without ever having a realistic path to victory.
+I didn't enable Draftsmith's pick recommendations and only used the card-rating overlay. It was probably a combination of bad luck and, more importantly, unfamiliarity with the set, but my {{< guild "Rakdos" >}} deck simply didn't work. In every match I found myself on the back foot, trying to defend and remove my opponents' biggest threats without ever having a realistic path to victory.
 
 {{< combo "Queen Brahne" "Black Waltz No. 3" "Zodiark, Umbral God">}}
 
@@ -41,7 +41,7 @@ So far, it has been my worst result and my least enjoyable Draft experience.
 
 I played the third Draft on the same day as the second one, hoping to reconcile myself with FIN, once again with Draftsmith enabled.
 
-This time I built a {{< mana "{U}{R}" >}} Izzet deck featuring creatures that grew whenever I cast spells with mana value 4 or greater, such as {{< cardname "Blazing Bomb" >}} and {{< cardname "Sahagin" >}}, alongside a {{< cardname "The Regalia" >}} that proved decisive every time it hit the battlefield.
+This time I built a {{< guild "Izzet" >}} deck featuring creatures that grew whenever I cast spells with mana value 4 or greater, such as {{< cardname "Blazing Bomb" >}} and {{< cardname "Sahagin" >}}, alongside a {{< cardname "The Regalia" >}} that proved decisive every time it hit the battlefield.
 
 {{< combo "Blazing Bomb" "Sahagin" "The Emperor of Palamecia" "The Regalia" >}}
 

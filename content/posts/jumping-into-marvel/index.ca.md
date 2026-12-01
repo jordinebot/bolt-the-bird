@@ -19,11 +19,11 @@ Abans de començar a jugar els meus propis Drafts, per això, he volgut gastar l
 
 La meva idea era que el _Jump In!_ em permetria començar-me a familiaritzar amb les cartes de MSH abans d'entrar directament a jugar Drafts, i parcialment ha sigut així, però m'he adonat que aquest format inclou també cartes de {{< set-name "MSC" "Marvel Super Heroes Commander" >}} que no formen part dels Play Boosters usats pels Premier Drafts. Així doncs, la utilitat real com a preparació pels Drafts és justeta... Es pot consultar la llista de sobres i els seus continguts a [MTGABuddy](https://mtgabuddy.com/en/jump-in-packet-list/jump-into-marvel-super-heroes)
 
-He jugat 4 _Jump In!_. La cosa ha començat fatal, amb un parcial en contra de 0-5; però per sort després he anat remuntant i he acabat amb un marcador de 6-6, un 50% de victòries. M'ho he passat especialment bé amb una baralla {{< mana "{W}{U}">}} Azorius Connive...
+He jugat 4 _Jump In!_. La cosa ha començat fatal, amb un parcial en contra de 0-5; però per sort després he anat remuntant i he acabat amb un marcador de 6-6, un 50% de victòries. M'ho he passat especialment bé amb una baralla {{< guild "Azorius" >}} Connive...
 
 {{< combo "Mysterio's Mirage" "Leader, Super-Genius" >}}
 
-... i una {{< mana "{R}{G}" >}} Gruul Stompy amb la qual he arrassat bastant!
+... i una {{< guild "Gruul" >}} Stompy amb la qual he arrassat bastant!
 
 {{< combo "Moon-Boy, Dino Rider" "Devil Dinosaur" "Sauron, Dino Devotee" >}}
 

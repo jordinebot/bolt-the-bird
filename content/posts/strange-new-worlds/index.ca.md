@@ -20,11 +20,11 @@ Els resultats han anat de menys a més. Els tres primers drafts van acabar amb u
 
 Les captures de 17Lands també permeten mirar la durada de les partides. Les 37 partides han sumat 323 torns, és a dir, una mitjana de 8,73 torns per partida. La mitjana varia força entre drafts: des dels 7,5 torns del segon fins als 10 del tercer.
 
-## Bant, una vegada i una altra
+## {{< guild "Bant" >}}, una vegada i una altra
 
-No sé ben bé perquè, en els drafts de TRK he acabat sovint amb baralles tricolor. Bant {{< mana "{G}{W}{U}" >}} ha estat la combinació més habitual: tres dels sis drafts. També he provat Esper {{< mana "{W}{U}{B}" >}}, Temur {{< mana "{G}{U}{R}" >}}, Orzhov {{< mana "{W}{B}" >}} i, en el cinquè draft, una baralla de quatre colors: Grixis {{< mana "{U}{B}{R}" >}} amb un petit _splash_ de verd.
+No sé ben bé perquè, en els drafts de TRK he acabat sovint amb baralles tricolor. {{< guild "Bant" >}} ha estat la combinació més habitual: tres dels sis drafts. També he provat {{< guild "Esper" >}}, {{< guild "Temur" >}}, {{< guild "Orzhov" >}} i, en el cinquè draft, una baralla de quatre colors: {{< guild "Grixis" >}} amb un petit _splash_ de verd.
 
-Curiosament, els millors resultats han arribat al final, amb una Bant i aquesta baralla de quatre colors, totes dues amb un 5-3. És temptador concloure que he trobat la fórmula, però sis drafts no són prou per afirmar-ho. El que sí que m'ha canviat és la manera de fer les tries: en lloc de decidir massa aviat quins seran els meus colors, he intentat agafar les cartes que em semblaven millors i deixar que el draft em mostrés cap a on anar.
+Curiosament, els millors resultats han arribat al final, amb una {{< guild "Bant" >}} i aquesta baralla de quatre colors, totes dues amb un 5-3. És temptador concloure que he trobat la fórmula, però sis drafts no són prou per afirmar-ho. El que sí que m'ha canviat és la manera de fer les tries: en lloc de decidir massa aviat quins seran els meus colors, he intentat agafar les cartes que em semblaven millors i deixar que el draft em mostrés cap a on anar.
 
 La baralla de quatre colors em va fer veure que potser soc massa conservador amb la base de manà. En aquesta col·lecció hi ha moltes terres dobles i planetes, i m'ha funcionat bé jugar-ne una bona quantitat per poder aprofitar cartes exigents en més d'un color. També ajuden els _basic landcyclers_, com {{< cardname name="Humpback Whales" >}}, {{< cardname name="Horta" >}} i {{< cardname name="Cold-Blooded Crew" >}}, que poden anar a buscar la terra bàsica del color que em falta. Fins i tot he inclòs algun planeta del qual només n'aprofitava un dels colors. El cost és que de vegades la base és una mica més lenta, però el guany és poder jugar cartes com {{< cardname name="The Traveler" >}} o {{< cardname name="Seven of Nine, Unassimilated" >}} i treure'ls més suc!
 
@@ -42,7 +42,7 @@ Quan aquestes peces encaixen, puc arribar a dominar la partida mentre encara tin
 
 ## Val la pena mantenir-se obert?
 
-La meva impressió després d'aquests primers sis drafts és que m'ha anat millor quan no m'he encasellat en dos colors a les primeres tries. Les dues millors baralles van sorgir d'una aproximació més oberta: prioritzar cartes potents, aprofitar les terres dobles i els planetes disponibles i, després, construir una base de manà que les pugui sostenir. La baralla de quatre colors és el cas més clar, però no l'únic: també la Bant del darrer draft va acabar 5-3.
+La meva impressió després d'aquests primers sis drafts és que m'ha anat millor quan no m'he encasellat en dos colors a les primeres tries. Les dues millors baralles van sorgir d'una aproximació més oberta: prioritzar cartes potents, aprofitar les terres dobles i els planetes disponibles i, després, construir una base de manà que les pugui sostenir. La baralla de quatre colors és el cas més clar, però no l'únic: també la {{< guild "Bant" >}} del darrer draft va acabar 5-3.
 
 Això no vol dir que qualsevol baralla de quatre colors sigui bona ni que calgui afegir tots els planetes que trobem. El risc de perdre torns per una base lenta hi és, i les naus espacials també poden acumular massa costos. De moment, però, m'ha compensat una mica més d'ambició en la construcció que no pas forçar una combinació de colors massa aviat.
 

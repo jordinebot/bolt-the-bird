@@ -9,11 +9,11 @@ aiTranslated: true
 
 When I found out there was going to be a The Hobbit expansion, I was really happy. I reread the book (it had been quite a few years since the last time, and I no longer remembered many of the little details) because I wanted to be able to appreciate all the cards; not just those featuring the main characters, but also the Sagas and instants that often reference smaller actions or events. Well, to be fair, I have to confess that this time I didn't actually read it: I listened to the audiobook instead. (By the way, if you do the same, I recommend the narration by [Miguel Ángel Jenner](https://es.wikipedia.org/wiki/Miguel_%C3%81ngel*Jenner). I listened to Javier Gutiérrez's version, which is very good except for one detail: to my ears, the little voices he gives the dwarves sound ridiculous.) But the truth is that once the spoilers started coming out, my _hype_ deflated a little... I couldn't really say why...
 
-Anyway, I've already started playing Drafts of {{< set-name "HOB" "The Hobbit" >}}—[a couple of them](https://www.17lands.com/history/events?expansion=HOB&start=2026-08-11&end=2026-08-14) so far—and my appreciation for the cards is on the rise again. I don't think this will be a set that adds many _staples_ to formats like Standard or Modern, but for Limited it feels like a very polished, well-rounded set! Both of my first two Drafts ended up in the same place: a {{< mana "{R}{W}" >}} Boros base full of dwarves and Equipment. The first deck ended up Mardu, the second was straight Boros, but the idea was basically the same.
+Anyway, I've already started playing Drafts of {{< set-name "HOB" "The Hobbit" >}}—[a couple of them](https://www.17lands.com/history/events?expansion=HOB&start=2026-08-11&end=2026-08-14) so far—and my appreciation for the cards is on the rise again. I don't think this will be a set that adds many _staples_ to formats like Standard or Modern, but for Limited it feels like a very polished, well-rounded set! Both of my first two Drafts ended up in the same place: a {{< guild "Boros" >}} base full of dwarves and Equipment. The first deck ended up {{< guild "Mardu" >}}, the second was straight {{< guild "Boros" >}}, but the idea was basically the same.
 
 The mechanic I've played with the most so far is [_Storied_](https://mtg.wiki/page/Storied). If at any point during the game you control three or more legendary creatures, Sagas and/or artifacts, you are considered to have an _enduring story_, and all your cards with _storied_ benefit from it. Once this ability is active, you keep it for the rest of the game even if you stop controlling those permanents, and cards like {{< cardname "Bifur, Melodic Rider" >}} (which [Untapped.gg](https://mtga.untapped.gg/limited/draft/the-hobbit/pick-order) rates as just a {{< tier "C-" >}} on its _tier list_) can turn that accumulation of small synergies into a serious threat.
 
-## First Draft: Mardu Dwarves.
+## First Draft: {{< guild "Mardu" >}} Dwarves.
 
 {{< draft index="1" set="HOB" colors="{W}{B}{R}" winrate="62.5" result="5-3" seventeenlands="3d1cd44b7e1740aca568cb92487f9aec" >}}
 
@@ -27,13 +27,13 @@ Three consecutive losses turned that 5-0 into a final 5-3. It's one of those seq
 
 <!-- Optional TODO: highlight a play or MVP card from the first draft. -->
 
-## Second Draft: Boros Dwarves.
+## Second Draft: {{< guild "Boros" >}} Dwarves.
 
 The next day I went back for another one and, almost without meaning to, ended up drafting an even more focused version of the same deck.
 
 {{< draft index="2" set="HOB" colors="{R}{W}" winrate="66.7" result="6-3" seventeenlands="b2fb66c100c741ef84736babca748100" >}}
 
-This time there was no splash: straight {{< mana "{R}{W}" >}} Boros, with 8 {{< cardname "Plains|HOB" >}}, 8 {{< cardname "Mountain|HOB" >}} and {{< cardname "Iron Hills" >}}. The plan was even clearer: fill the deck with dwarves, legends and Equipment, turn on _Storied_, and apply pressure.
+This time there was no splash: straight {{< guild "Boros" >}}, with 8 {{< cardname "Plains|HOB" >}}, 8 {{< cardname "Mountain|HOB" >}} and {{< cardname "Iron Hills" >}}. The plan was even clearer: fill the deck with dwarves, legends and Equipment, turn on _Storied_, and apply pressure.
 
 There were plenty of familiar faces from the first Draft: {{< cardname "Dori, Bearer of Friends" >}}, {{< cardname "Nori, Teller of Tales" >}}, {{< cardname "Dwalin, Weaponmaster" >}}, {{< cardname "Bifur, Melodic Rider" >}} and {{< cardname "Dwarven Shortsword" >}}.
 

@@ -53,7 +53,7 @@ He starts. I have another explosive opening and put two dinosaurs onto the battl
 
 {{< match round="2" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" player2="Guillem" deck2="Esper Goryo's Vengeance" deck2Url="https://mtgdecks.net/Modern/esper-reanimator" result="0-2" >}}
 
-I play against Guillem, a Catalan player, on [Esper Goryo's Vengeance](https://mtgdecks.net/Modern/esper-reanimator). Just from the way he handles the cards I can tell right away that he is a strong, experienced opponent.
+I play against Guillem, a Catalan player, on [{{< guild "Esper" >}} Goryo's Vengeance](https://mtgdecks.net/Modern/esper-reanimator). Just from the way he handles the cards I can tell right away that he is a strong, experienced opponent.
 
 {{< combo "Goryo's Vengeance|BOK" "Psychic Frog" "Atraxa, Grand Unifier" >}}
 
@@ -67,7 +67,7 @@ At least my sideboard plan is clear: {{< cardname "Tormod's Crypt|dmr" >}}. I am
 
 {{< match round="3" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Simic Ritual" deck2Url="https://mtgdecks.net/Modern/simic-ritual" result="1-2" >}}
 
-My opponent is playing [Simic Ritual](https://mtgdecks.net/Modern/simic-ritual), a sort of Tempo deck I guess...
+My opponent is playing [{{< guild "Simic" >}} Ritual](https://mtgdecks.net/Modern/simic-ritual), a sort of Tempo deck I guess...
 
 {{< combo "Shardless Agent" "Abhorrent Oculus" "Birthing Ritual" >}}
 
@@ -85,7 +85,7 @@ I am on the play again and I think that if I get a hand like in game one, I have
 
 {{< match round="4" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" player2="Ioic" deck2="Rakdos Burn" deck2Url="https://mtgdecks.net/Modern/rakdos-burn" result="0-2" >}}
 
-Last round before lunch. My opponent, Ioic, is playing [Rakdos Burn](https://mtgdecks.net/Modern/rakdos-burn). At this point in the tournament, the [Swiss system](https://en.wikipedia.org/wiki/Swiss-system_tournament) is doing its job, and the pairings I am getting are against opponents on a losing streak similar to mine.
+Last round before lunch. My opponent, Ioic, is playing [{{< guild "Rakdos" >}} Burn](https://mtgdecks.net/Modern/rakdos-burn). At this point in the tournament, the [Swiss system](https://en.wikipedia.org/wiki/Swiss-system_tournament) is doing its job, and the pairings I am getting are against opponents on a losing streak similar to mine.
 
 {{< combo "Bump in the Night" "Boltwave" "Ragavan, Nimble Pilferer" >}}
 
@@ -99,7 +99,7 @@ I am on the play with a decent hand, but the dinosaurs are nowhere to be seen th
 
 {{< match round="5" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Izzet Affinity" deck2Url="https://mtgdecks.net/Modern/affinity" result="2-1" >}}
 
-After a quick veggie sandwich with chicken and mayonnaise, I face a red-haired guy whose name I do not remember. He is playing [Izzet Affinity](https://mtgdecks.net/Modern/affinity), a deck I am somewhat familiar with because its mechanics are very similar to the Pauper version I play.
+After a quick veggie sandwich with chicken and mayonnaise, I face a red-haired guy whose name I do not remember. He is playing [{{< guild "Izzet" >}} Affinity](https://mtgdecks.net/Modern/affinity), a deck I am somewhat familiar with because its mechanics are very similar to the Pauper version I play.
 
 {{< combo "Galvanic Blast" "Mox Opal" "Kappa Cannoneer" >}}
 
@@ -117,7 +117,7 @@ I start with a decent hand. On turn three I manage to land a 14/14 Imperiosaur. 
 
 {{< match round="6" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" player2="Mathieu" deck2="Esper Midrange/Control" deck2Url="https://mtgdecks.net/Modern/esper-control" result="1-2" >}}
 
-I play against Mathieu, who is on [Esper Midrange/Control](https://mtgdecks.net/Modern/esper-control). At first I suspect it might be the Goryo's and Atraxa version, but fortunately neither of them shows up at any point.
+I play against Mathieu, who is on [{{< guild "Esper" >}} Midrange/Control](https://mtgdecks.net/Modern/esper-control). At first I suspect it might be the Goryo's and Atraxa version, but fortunately neither of them shows up at any point.
 
 {{< combo "Quantum Riddler" "Orcish Bowmasters" "Tamiyo, Inquisitive Student">}}
 
@@ -131,7 +131,7 @@ I bring in {{< cardname "Pithing Needle|2x2" >}} for {{< cardname "Tamiyo, Inqui
 
 #### Game 3
 
-Very similar to game two. Pest Control, Bowmasters, and a few Fatal Pushes leave me with no options. Esper Control is probably my worst matchup. Special mention to {{< cardname "Quantum Riddler|eoe" >}}, a new [EOE](https://mtg.fandom.com/wiki/Edge_of_Eternities) card that fits beautifully into these Esper Control decks!
+Very similar to game two. Pest Control, Bowmasters, and a few Fatal Pushes leave me with no options. {{< guild "Esper" >}} Control is probably my worst matchup. Special mention to {{< cardname "Quantum Riddler|eoe" >}}, a new [EOE](https://mtg.fandom.com/wiki/Edge_of_Eternities) card that fits beautifully into these {{< guild "Esper" >}} Control decks!
 
 {{< match round="7" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Mono-Blue Merfolk" deck2Url="https://mtgdecks.net/Modern/merfolk" result="1-2" >}}
 
@@ -153,7 +153,7 @@ He starts and comes out strong, playing several [lords](https://scryfall.com/sea
 
 {{< match round="8" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Esper Blink" deck2Url="https://mtgdecks.net/Modern/esper-phelia" result="0-2" >}}
 
-Final round against a young guy playing [Esper Blink](https://mtgdecks.net/Modern/esper-phelia). A tough matchup to end the tournament...
+Final round against a young guy playing [{{< guild "Esper" >}} Blink](https://mtgdecks.net/Modern/esper-phelia). A tough matchup to end the tournament...
 
 {{< combo "Ephemerate" "Overlord of the Balemurk" "Phelia, Exuberant Shepherd" >}}
 

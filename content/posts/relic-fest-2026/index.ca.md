@@ -35,7 +35,7 @@ Comença el torneig!
 
 {{< match round="1" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="Hstagreadox" deck2="Grixis Reanimator" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2235" result="2-0" >}}
 
-El meu primer rival juga una versió de Grixis Reanimator, una baralla amb criatures com {{< cardname "Emperor of Bones" >}}, {{< cardname "Abhorrent Oculus|DSK" >}} i {{< cardname "Archon of Cruelty" >}}.
+El meu primer rival juga una versió de {{< guild "Grixis" >}} Reanimator, una baralla amb criatures com {{< cardname "Emperor of Bones" >}}, {{< cardname "Abhorrent Oculus|DSK" >}} i {{< cardname "Archon of Cruelty" >}}.
 
 {{< combo "Emperor of Bones" "Abhorrent Oculus" "Archon of Cruelty" "Faithless Looting" "Persist" >}}
 
@@ -61,7 +61,7 @@ Finalment, aconsegueixo la segona victòria. Començar el torneig amb un 2-0 és
 
 {{< match round="2" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="leobenamor" deck2="Goblins (Snoop Combo)" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3209" result="2-1" >}}
 
-El segon rival juga una baralla Jund Goblins, amb el combo de {{< cardname "Conspicuous Snoop" >}}, {{< cardname "Kiki-Jiki, Mirror Breaker|CHK" >}} i {{< cardname "Sling-Gang Lieutenant" >}}. És una baralla que em va sorprendre força trobar-me al torneig però que coneixia perquè [LVD](https://youtu.be/iKTOE1s7AOg?si=bjYlOEsIfz2evI0H) la va jugar la setmana passada a Arena.
+El segon rival juga una baralla {{< guild "Jund" >}} Goblins, amb el combo de {{< cardname "Conspicuous Snoop" >}}, {{< cardname "Kiki-Jiki, Mirror Breaker|CHK" >}} i {{< cardname "Sling-Gang Lieutenant" >}}. És una baralla que em va sorprendre força trobar-me al torneig però que coneixia perquè [LVD](https://youtu.be/iKTOE1s7AOg?si=bjYlOEsIfz2evI0H) la va jugar la setmana passada a Arena.
 
 {{< combo "Skirk Prospector" "Munitions Expert" "Conspicuous Snoop" "Kiki-Jiki, Mirror Breaker" "Sling-Gang Lieutenant" >}}
 
@@ -137,7 +137,7 @@ En fi... Tres rondes, tres victòries. La cosa es comença a posar seriosa!
 
 {{< match round="4" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="Thomas Manso" deck2="Esper Blink" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3726" result="0-2" >}}
 
-A la quarta ronda m'enfronto a en Thomas, que juga Esper Blink (un dels [pitjors _matchups_](https://mtgdecks.net/Modern/winrates) de Domain Zoo). En Thomas és una d'aquelles persones que només de veure com remena la baralla i manipula les cartes ja t'adones que té molta experiència. Naturalment, ell també arriba a la quarta ronda amb tres victòries, de manera que, per tot plegat, guanyar serà complicat.
+A la quarta ronda m'enfronto a en Thomas, que juga {{< guild "Esper" >}} Blink (un dels [pitjors _matchups_](https://mtgdecks.net/Modern/winrates) de Domain Zoo). En Thomas és una d'aquelles persones que només de veure com remena la baralla i manipula les cartes ja t'adones que té molta experiència. Naturalment, ell també arriba a la quarta ronda amb tres victòries, de manera que, per tot plegat, guanyar serà complicat.
 
 {{< combo "Witch Enchanter // Witch-Blessed Meadow" "Thoughtseize" "Flickerwisp" "Teferi, Time Raveler" "Emperor of Bones" >}}
 
@@ -199,7 +199,7 @@ Una partida molt curiosa, en què una carta del sideboard, combinada amb {{< car
 
 {{< match round="6" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="yannickgratacos" deck2="Simic Ritual" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3705" result="2-0" >}}
 
-A la sisena ronda jugo contra en Yannick. Porta Simic Ritual, una baralla contra la qual ja vaig jugar l'any passat.
+A la sisena ronda jugo contra en Yannick. Porta {{< guild "Simic" >}} Ritual, una baralla contra la qual ja vaig jugar l'any passat.
 
 De fet, en aquella ocasió vaig perdre 1-2 i una de les cartes que més em va complicar la vida va ser {{< cardname "Harbinger of the Seas|MH3" >}}, que converteix totes les terres no bàsiques en illes.
 
@@ -231,7 +231,7 @@ Aquesta sí que ha estat una victòria ràpida!
 
 {{< match round="7" player1="Jordi" deck1="Domain Zoo" deck1Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/2359" player2="Martino Bidese" deck2="Rakdos Midrange" deck2Url="https://getpaird.io/tournaments/modern-main-event-8gvZ3V/lists/3695" result="2-1" >}}
 
-L'última ronda la jugo contra un xicot italià molt simpàtic anomenat Martino. Porta una versió de Rakdos Midrange amb cartes com {{< cardname "Nethergoyf|MH3" >}}, {{< cardname "Fear of Missing Out|DSK" >}} i algunes de les novetats de Reality Fracture.
+L'última ronda la jugo contra un xicot italià molt simpàtic anomenat Martino. Porta una versió de {{< guild "Rakdos" >}} Midrange amb cartes com {{< cardname "Nethergoyf|MH3" >}}, {{< cardname "Fear of Missing Out|DSK" >}} i algunes de les novetats de Reality Fracture.
 
 {{< combo "Nethergoyf" "Fear of Missing Out" "Moonshadow" "Flare of Malice" "Dark Matter Manipulator" >}}
 

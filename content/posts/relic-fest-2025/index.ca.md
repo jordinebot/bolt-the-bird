@@ -52,7 +52,7 @@ Comença ell. Jo torno a tenir una sortida explosiva i planto dos dinosaures (20
 
 {{< match round="2" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" player2="Guillem" deck2="Esper Goryo's Vengeance" deck2Url="https://mtgdecks.net/Modern/esper-reanimator" result="0-2" >}}
 
-Jugo contra en Guillem, un català, amb [Esper Goryo's Vengeance](https://mtgdecks.net/Modern/esper-reanimator). Només per la manera que té de moure les cartes ja m'adono que és un rival fort i amb experiència.
+Jugo contra en Guillem, un català, amb [{{< guild "Esper" >}} Goryo's Vengeance](https://mtgdecks.net/Modern/esper-reanimator). Només per la manera que té de moure les cartes ja m'adono que és un rival fort i amb experiència.
 
 {{< combo "Goryo's Vengeance|BOK" "Psychic Frog" "Atraxa, Grand Unifier" >}}
 
@@ -66,7 +66,7 @@ Com a mínim tinc clar el sideboard: {{< cardname "Tormod's Crypt|dmr" >}}. Come
 
 {{< match round="3" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Simic Ritual" deck2Url="https://mtgdecks.net/Modern/simic-ritual" result="1-2" >}}
 
-El meu rival juga [Simic Ritual](https://mtgdecks.net/Modern/simic-ritual), una espècie de Merfolks Tempo...
+El meu rival juga [{{< guild "Simic" >}} Ritual](https://mtgdecks.net/Modern/simic-ritual), una espècie de Merfolks Tempo...
 
 {{< combo "Shardless Agent" "Abhorrent Oculus" "Birthing Ritual" >}}
 
@@ -84,7 +84,7 @@ Torno a començar jo i penso que si em torna a sortir una mà com a la primera p
 
 {{< match round="4" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" player2="Ioic" deck2="Rakdos Burn" deck2Url="https://mtgdecks.net/Modern/rakdos-burn" result="0-2" >}}
 
-Última ronda abans de dinar. El meu rival, Ioic (nom curiós), juga [Rakdos Burn](https://mtgdecks.net/Modern/rakdos-burn). A aquestes alçades del torneig, el [sistema suís](https://ca.wikipedia.org/wiki/Sistema_su%C3%ADs) va fent la seva tasca i els emparellaments que tinc son amb rivals que porten una ratxa de derrotes similars a la meva.
+Última ronda abans de dinar. El meu rival, Ioic (nom curiós), juga [{{< guild "Rakdos" >}} Burn](https://mtgdecks.net/Modern/rakdos-burn). A aquestes alçades del torneig, el [sistema suís](https://ca.wikipedia.org/wiki/Sistema_su%C3%ADs) va fent la seva tasca i els emparellaments que tinc son amb rivals que porten una ratxa de derrotes similars a la meva.
 
 {{< combo "Bump in the Night" "Boltwave" "Ragavan, Nimble Pilferer" >}}
 
@@ -98,7 +98,7 @@ Surto jo amb una mà decent, però els dinosaures no es deixen veure en tot l'en
 
 {{< match round="5" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Izzet Affinity" deck2Url="https://mtgdecks.net/Modern/affinity" result="2-1" >}}
 
-Després d'un ràpid entrepà vegetal amb pollastre i mahonesa, m'enfronto un xicot pèlroig del que no recordo el nom. Ell juga [Izzet Affinity](https://mtgdecks.net/Modern/affinity), una baralla amb la que estic una mica familiaritzat perquè la mecànica és molt similar a la versió Pauper que jugo jo.
+Després d'un ràpid entrepà vegetal amb pollastre i mahonesa, m'enfronto un xicot pèlroig del que no recordo el nom. Ell juga [{{< guild "Izzet" >}} Affinity](https://mtgdecks.net/Modern/affinity), una baralla amb la que estic una mica familiaritzat perquè la mecànica és molt similar a la versió Pauper que jugo jo.
 
 {{< combo "Galvanic Blast" "Mox Opal" "Kappa Cannoneer" >}}
 
@@ -116,7 +116,7 @@ Començo jo amb una mà decent. Al tercer torn aconsegueixo baixar un Imperiosau
 
 {{< match round="6" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" player2="Mathieu" deck2="Esper Midrange/Control" deck2Url="https://mtgdecks.net/Modern/esper-control" result="1-2" >}}
 
-Jugo contra en Mathieu que duu una [Esper Midrange/Control](https://mtgdecks.net/Modern/esper-control). Inicialment sospito que podria ser amb Goryo's i Atraxa, però no apareixen en cap moment, per sort.
+Jugo contra en Mathieu que duu una [{{< guild "Esper" >}} Midrange/Control](https://mtgdecks.net/Modern/esper-control). Inicialment sospito que podria ser amb Goryo's i Atraxa, però no apareixen en cap moment, per sort.
 
 {{< combo "Quantum Riddler" "Orcish Bowmasters" "Tamiyo, Inquisitive Student" >}}
 
@@ -130,7 +130,7 @@ Poso {{< cardname "Pithing Needle|2x2" >}} per la {{< cardname "Tamiyo, Inquisit
 
 #### Partida 3
 
-Partida molt similar a la segona. Pest Control, Bowmasters i algun Fatal Push em deixen sense opcions. Probablement Esper Control és el meu pitjor emparellament. Menció especial per a {{< cardname "Quantum Riddler|eoe" >}}, una carta nova de [EOE](https://mtg.fandom.com/wiki/Edge_of_Eternities), que encaixa de meravella en aquestes Esper Control!
+Partida molt similar a la segona. Pest Control, Bowmasters i algun Fatal Push em deixen sense opcions. Probablement {{< guild "Esper" >}} Control és el meu pitjor emparellament. Menció especial per a {{< cardname "Quantum Riddler|eoe" >}}, una carta nova de [EOE](https://mtg.fandom.com/wiki/Edge_of_Eternities), que encaixa de meravella en aquestes {{< guild "Esper" >}} Control!
 
 {{< match round="7" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Mono-Blue Merfolk" deck2Url="https://mtgdecks.net/Modern/merfolk" result="1-2" >}}
 
@@ -152,7 +152,7 @@ Comença ell i surt fort, baixant diversos [lords](https://scryfall.com/search?q
 
 {{< match round="8" player1="Jordi" deck1="Budget Dino Whack" deck1Url="https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern" deck2="Esper Blink" deck2Url="https://mtgdecks.net/Modern/esper-phelia" result="0-2" >}}
 
-Última ronda contra un noi jove que juga [Esper Blink](https://mtgdecks.net/Modern/esper-phelia). Un emparellament difícil per tancar el torneig...
+Última ronda contra un noi jove que juga [{{< guild "Esper" >}} Blink](https://mtgdecks.net/Modern/esper-phelia). Un emparellament difícil per tancar el torneig...
 
 {{< combo "Ephemerate" "Overlord of the Balemurk" "Phelia, Exuberant Shepherd" >}}
 

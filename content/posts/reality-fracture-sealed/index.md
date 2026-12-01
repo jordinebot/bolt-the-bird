@@ -15,7 +15,7 @@ In any case, it is not a format I play regularly, but since the Play Bundle incl
 
 ### {{< set-name "FRA" "Reality Fracture" >}} Sealed 1
 
-In my first Sealed I built a [Jund deck](https://www.17lands.com/deck/6b53648b92e7461b9b88027db2fb2a95/0?view=deck), which did not seem all that bad to me: it had removal with {{< cardname "Last Gasp|FRA" >}}, {{< cardname "Silence the Echo|FRA" >}}, {{< cardname "Wrath of the Bloodmane|FRA" >}}, and more... It had ramp with {{< cardname "Carnivorous Cultivator|FRA" >}}, {{< cardname "Way of the Paradox|FRA" >}}, {{< cardname "Konstrari Improviser|FRA" >}}... and even some good payoffs: {{< cardname "Ghalta the Unstoppable|FRA" >}} and 2 {{< cardname "Craftwork Crusher|FRA" >}}.
+In my first Sealed I built a [{{< guild "Jund" >}} deck](https://www.17lands.com/deck/6b53648b92e7461b9b88027db2fb2a95/0?view=deck), which did not seem all that bad to me: it had removal with {{< cardname "Last Gasp|FRA" >}}, {{< cardname "Silence the Echo|FRA" >}}, {{< cardname "Wrath of the Bloodmane|FRA" >}}, and more... It had ramp with {{< cardname "Carnivorous Cultivator|FRA" >}}, {{< cardname "Way of the Paradox|FRA" >}}, {{< cardname "Konstrari Improviser|FRA" >}}... and even some good payoffs: {{< cardname "Ghalta the Unstoppable|FRA" >}} and 2 {{< cardname "Craftwork Crusher|FRA" >}}.
 
 {{< combo "Last Gasp|FRA" "Way of the Paradox|FRA" "Konstrari Improviser|FRA" "Ghalta the Unstoppable|FRA" "Craftwork Crusher|FRA" >}}
 
@@ -29,15 +29,15 @@ In the end, 1-3 and time to go home!
 
 ### {{< set-name "FRA" "Reality Fracture" >}} Sealed 2
 
-For my second Sealed I used Draftsim to help me build the deck, and what a difference it made! I ended up with an {{< mana "{W}{U}{B}" >}} Esper deck (one of my favorite color combinations).
+For my second Sealed I used Draftsim to help me build the deck, and what a difference it made! I ended up with an {{< guild "Esper" >}} deck (one of my favorite color combinations).
 
 {{< deck id="reality-fracture-sealed2" >}}
 
 A more Midrange/Control deck (an archetype very much at home in these colors), with few creatures but all of them providing extra value, good interaction, and win conditions in the form of spells and Planeswalkers (especially {{< cardname "Garruk, Veiled Butcher|FRA" >}}) that inexorably take over as games go long.
 
-The [first game](https://www.17lands.com/history/4e56d27717c049ba9ddfee010ffbc929/0/0), playing _on the draw_ against a {{< mana "{U}{B}{G}" >}} Sultai deck, was possibly one of the closest games I have ever won... We get to turn 14, and I think we have both played very well up to this point; I have an {{< cardname "Ajani Resolute|FRA" >}} and two tapped 4/4 tokens, my opponent kills my Ajani with a {{< cardname "Mind Meanderer|FRA" >}}, deals 2 damage to me with a {{< cardname "Primal Witchstalker|FRA" >}}, and after combat plays a {{< cardname "Ghalta the Unstoppable|FRA" >}}. Life totals are 13 (them) to 12 (me). My turn, my hand is empty and I draw a land, so I pass again. I block Ghalta with both 4/4s and take 6. They draw two extra cards with {{< cardname "Way of the Mind Sculptor|FRA" >}} and {{< cardname "Jace|TFRA" >}}. They pass the turn back to me; I am at 6. I draw another land. My hand and board are completely empty. They have 6 power on the battlefield. I pass the turn... and my opponent explodes! I had not realized they had run out of cards in their library!
+The [first game](https://www.17lands.com/history/4e56d27717c049ba9ddfee010ffbc929/0/0), playing _on the draw_ against a {{< guild "Sultai" >}} deck, was possibly one of the closest games I have ever won... We get to turn 14, and I think we have both played very well up to this point; I have an {{< cardname "Ajani Resolute|FRA" >}} and two tapped 4/4 tokens, my opponent kills my Ajani with a {{< cardname "Mind Meanderer|FRA" >}}, deals 2 damage to me with a {{< cardname "Primal Witchstalker|FRA" >}}, and after combat plays a {{< cardname "Ghalta the Unstoppable|FRA" >}}. Life totals are 13 (them) to 12 (me). My turn, my hand is empty and I draw a land, so I pass again. I block Ghalta with both 4/4s and take 6. They draw two extra cards with {{< cardname "Way of the Mind Sculptor|FRA" >}} and {{< cardname "Jace|TFRA" >}}. They pass the turn back to me; I am at 6. I draw another land. My hand and board are completely empty. They have 6 power on the battlefield. I pass the turn... and my opponent explodes! I had not realized they had run out of cards in their library!
 
-I dominated the rest of the games quite comfortably and came away victorious and very happy with the Sealed, finishing 7-2! I lost one game against a {{< mana "{R}{G}" >}} Gruul deck that put a {{< cardname "Ruric Thar, Magecrusher|FRA" >}} onto the battlefield and I had no answer for it. And another against a {{< mana "{U}{B}" >}} Dimir deck, which curiously also won with a {{< cardname "Ruric Thar, Biomagus|FRA" >}}.
+I dominated the rest of the games quite comfortably and came away victorious and very happy with the Sealed, finishing 7-2! I lost one game against a {{< guild "Gruul" >}} deck that put a {{< cardname "Ruric Thar, Magecrusher|FRA" >}} onto the battlefield and I had no answer for it. And another against a {{< guild "Dimir" >}} deck, which curiously also won with a {{< cardname "Ruric Thar, Biomagus|FRA" >}}.
 
 {{< combo "Ruric Thar, Biomagus|FRA" "Ruric Thar, Magecrusher|FRA" >}}
 
