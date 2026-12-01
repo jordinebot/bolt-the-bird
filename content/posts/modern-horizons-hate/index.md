@@ -1,6 +1,7 @@
 ---
 title: "Modern Horizons: The Price of Reinventing Modern"
-date: 2026-12-01
+author: "Jordi Nebot"
+date: 2026-12-01T13:22:21+01:00
 description: "From Hogaak to Nadu and Boros Energy: what Modern Horizons has brought to Magic, why it is so controversial, and what we know about a possible MH4."
 tags: ["modern", "Modern Horizons", "MH1", "MH2", "MH3", "MH4"]
 credit: [Gossip Goblin]
