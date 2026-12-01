@@ -2,9 +2,9 @@
 title: "Modern Horizons: The Price of Reinventing Modern"
 date: 2026-12-01
 description: "From Hogaak to Nadu and Boros Energy: what Modern Horizons has brought to Magic, why it is so controversial, and what we know about a possible MH4."
-tags: ["Modern", "Modern Horizons", "MH1", "MH2", "MH3", "MH4"]
-credit: []
-creditLink: []
+tags: ["modern", "Modern Horizons", "MH1", "MH2", "MH3", "MH4"]
+credit: [Gossip Goblin]
+creditLink: [https://www.zacks.gallery/]
 coverAiGenerated: true
 aiTranslated: true
 ---

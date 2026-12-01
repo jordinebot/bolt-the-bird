@@ -2,9 +2,9 @@
 title: "Modern Horizons: el preu de reinventar Modern"
 date: 2026-12-01
 description: "De Hogaak a Nadu i Boros Energy: què han aportat els Modern Horizons a Magic, per què generen tanta controvèrsia i què sabem d'un possible MH4."
-tags: ["Modern", "Modern Horizons", "MH1", "MH2", "MH3", "MH4"]
-credit: []
-creditLink: []
+tags: ["modern", "Modern Horizons", "MH1", "MH2", "MH3", "MH4"]
+credit: [Gossip Goblin]
+creditLink: [https://www.zacks.gallery/]
 coverAiGenerated: true
 ---
 
