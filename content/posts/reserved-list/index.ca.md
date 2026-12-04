@@ -11,7 +11,7 @@ coverAiGenerated: true
 aiTranslated: false
 ---
 
-Quan vaig començar a jugar a Magic, la primera baralla que em vaig construir jo mateix era blava i blanca (avui dia en diríem {{< guild "Azorius" >}}). Tenia {{< cardname name="Serra Angel|3ED" >}} com a úniques criatures, quatre {{< cardname name="Counterspell|3ED" >}}, quatre {{< cardname name="Swords to Plowshares|3ED" >}}, quatre {{< cardname name="Wrath of God|3ED" >}}, un {{< cardname name="Armageddon|3ED" >}}, una {{< cardname "Balance|3ED" >}} i quatre {{< cardname name="Tundra|3ED" >}}.
+Quan vaig començar a jugar a Magic, la primera baralla que em vaig construir jo mateix era blanca i blava (avui dia en diríem {{< guild "Azorius" >}}). Tenia {{< cardname name="Serra Angel|3ED" >}} com a úniques criatures, quatre {{< cardname name="Counterspell|3ED" >}}, quatre {{< cardname name="Swords to Plowshares|3ED" >}}, quatre {{< cardname name="Wrath of God|3ED" >}}, un {{< cardname name="Armageddon|3ED" >}}, una {{< cardname "Balance|3ED" >}} i quatre {{< cardname name="Tundra|3ED" >}}.
 
 Quan es va començar a parlar de la Reserved List, jo devia tenir 15 anys. Vaig canviar les quatre {{< cardname name="Tundra|3ED" >}} sense pensar gaire què implicaria que aquelles cartes no es tornessin a reimprimir mai més. Avui, és clar, em sap greu haver-les canviat.
 
