@@ -2,7 +2,6 @@
 title: "The Reserved List: a promise thirty years in the making"
 date: 2026-12-04T00:00:00+01:00
 author: "Jordi Nebot"
-draft: true
 description: "A timeline of Magic’s Reserved List: why it was created in 1996, how it changed through 2002, and what it prohibits today."
 tags: [history, collecting]
 credit: []

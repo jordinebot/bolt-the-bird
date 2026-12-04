@@ -2,7 +2,6 @@
 title: "La Reserved List: una promesa de fa trenta anys"
 date: 2026-12-04T00:00:00+01:00
 author: "Jordi Nebot"
-draft: true
 description: "Cronologia de la Reserved List de Magic: per què es va crear el 1996, com va canviar fins al 2002 i què prohibeix avui."
 tags: [historia, col·leccionisme]
 credit: []
