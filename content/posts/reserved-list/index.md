@@ -21,16 +21,16 @@ Today, the policy doesn’t allow cards to be added to the list or removed from 
 
 ## Key dates
 
-| Date              | What happened                                                                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1995**          | {{< set-name "4ED" "Fourth Edition" >}} and {{< set-name "CHR" "Chronicles" >}} reprinted older cards; some collectors protested the loss in value of their originals.                                                  |
-| **March 4, 1996** | Wizards published its first reprint policy and the Reserved List.                                                                                                                                                       |
-| **1996–1999**     | The policy added cards from new expansions according to their rarity and reprint plans.                                                                                                                                 |
-| **1999**          | Wizards stopped adding cards from {{< set-name "MMQ" "Mercadian Masques" >}} and later expansions to the list.                                                                                                          |
-| **July 19, 2002** | A major revision removed some cards, added others, and closed the list to future additions and removals.                                                                                                                |
-| **2010–2011**     | Wizards closed the exception that allowed tournament-legal premium versions; the new restriction took effect in 2011.                                                                                                   |
-| **2022**          | _30th Anniversary Edition_ brought back iconic cards in a commemorative product that wasn’t tournament legal.                                                                                                           |
-| **2026**          | {{< cardname name="Emeritus of Ideation" set="SOS" collector_number="45" >}} made it possible to cast a copy of {{< cardname name="Ancestral Recall" set="LEA" >}} using the _prepare_ mechanic, as part of a new card. |
+| Date              | What happened                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1995**          | {{< set-name "4ED" "Fourth Edition" >}} and {{< set-name "CHR" "Chronicles" >}} reprinted older cards; some collectors protested the loss in value of their originals. |
+| **March 4, 1996** | Wizards published its first reprint policy and the Reserved List.                                                                                                      |
+| **1996–1999**     | The policy added cards from new expansions according to their rarity and reprint plans.                                                                                |
+| **1999**          | Wizards stopped adding cards from {{< set-name "MMQ" "Mercadian Masques" >}} and later expansions to the list.                                                         |
+| **July 19, 2002** | A major revision removed some cards, added others, and closed the list to future additions and removals.                                                               |
+| **2010–2011**     | Wizards closed the exception that allowed tournament-legal premium versions; the new restriction took effect in 2011.                                                  |
+| **2022**          | _30th Anniversary Edition_ brought back iconic cards in a commemorative product that wasn’t tournament legal.                                                          |
+| **2026**          | _Emeritus of Ideation_ made it possible to cast a copy of _Ancestral Recall_ using the _prepare_ mechanic, as part of a new card.                                      |
 
 ## 1995–1996: the promise begins
 

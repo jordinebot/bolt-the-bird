@@ -21,16 +21,16 @@ Avui la política no permet afegir-hi cartes ni retirar-ne les que encara hi con
 
 ## Les dates clau
 
-| Data                     | Què va passar                                                                                                                                                                                                     |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1995**                 | {{< set-name "4ED" "Fourth Edition" >}} i {{< set-name "CHR" "Chronicles" >}} reimprimeixen cartes antigues; alguns col·leccionistes protesten per la pèrdua de valor dels originals.                             |
-| **4 de març de 1996**    | Wizards publica la primera política de reimpressions i la Reserved List.                                                                                                                                          |
-| **1996–1999**            | La política incorpora cartes de noves expansions segons la raresa i els plans de reimpressió.                                                                                                                     |
-| **1999**                 | Wizards deixa d'afegir a la llista cartes de {{< set-name "MMQ" "Mercadian Masques" >}} i expansions posteriors.                                                                                                  |
-| **19 de juliol de 2002** | Revisió important: s'eliminen algunes cartes, se n'afegeixen d'altres i es tanca la llista a futures incorporacions i retirades.                                                                                  |
-| **2010–2011**            | Wizards tanca l'excepció que permetia versions premium legals per a tornejos; la nova restricció comença el 2011.                                                                                                 |
-| **2022**                 | _30th Anniversary Edition_ recupera cartes emblemàtiques en un producte commemoratiu no legal per a tornejos.                                                                                                     |
-| **2026**                 | {{< cardname name="Emeritus of Ideation" set="SOS" collector_number="45" >}} fa possible llançar una còpia d'{{< cardname name="Ancestral Recall" set="LEA" >}} amb la mecànica _prepare_, dins d'una carta nova. |
+| Data                     | Què va passar                                                                                                                                                                         |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1995**                 | {{< set-name "4ED" "Fourth Edition" >}} i {{< set-name "CHR" "Chronicles" >}} reimprimeixen cartes antigues; alguns col·leccionistes protesten per la pèrdua de valor dels originals. |
+| **4 de març de 1996**    | Wizards publica la primera política de reimpressions i la Reserved List.                                                                                                              |
+| **1996–1999**            | La política incorpora cartes de noves expansions segons la raresa i els plans de reimpressió.                                                                                         |
+| **1999**                 | Wizards deixa d'afegir a la llista cartes de {{< set-name "MMQ" "Mercadian Masques" >}} i expansions posteriors.                                                                      |
+| **19 de juliol de 2002** | Revisió important: s'eliminen algunes cartes, se n'afegeixen d'altres i es tanca la llista a futures incorporacions i retirades.                                                      |
+| **2010–2011**            | Wizards tanca l'excepció que permetia versions premium legals per a tornejos; la nova restricció comença el 2011.                                                                     |
+| **2022**                 | _30th Anniversary Edition_ recupera cartes emblemàtiques en un producte commemoratiu no legal per a tornejos.                                                                         |
+| **2026**                 | _Emeritus of Ideation_ fa possible llançar una còpia d'_Ancestral Recall_ amb la mecànica _prepare_, dins d'una carta nova.                                                           |
 
 ## 1995–1996: l'origen de la promesa
 
