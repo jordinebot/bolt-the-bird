@@ -8,7 +8,7 @@ tags: [historia, col·leccionisme]
 credit: []
 creditLink: []
 coverAiModified: false
-coverAiGenerated: false
+coverAiGenerated: true
 aiTranslated: false
 ---
 

@@ -8,7 +8,7 @@ tags: [history, collecting]
 credit: []
 creditLink: []
 coverAiModified: false
-coverAiGenerated: false
+coverAiGenerated: true
 aiTranslated: true
 ---
 
