@@ -2,7 +2,7 @@
 title: "La Reserved List: una promesa de fa trenta anys"
 date: 2026-12-04T00:00:00+01:00
 draft: true
-description: "La política de reimpressions de Wizards va néixer el 1996 per protegir la confiança dels col·leccionistes. Trenta anys després, encara condiciona Magic."
+description: "Cronologia de la Reserved List de Magic: per què es va crear el 1996, com va canviar fins al 2002 i què prohibeix avui."
 tags: [historia, col·leccionisme]
 credit: []
 creditLink: []
@@ -11,36 +11,101 @@ coverAiGenerated: false
 aiTranslated: false
 ---
 
-Hi ha cartes de Magic que no es poden tornar a imprimir. No perquè siguin massa poderoses, ni perquè estiguin prohibides en tots els formats, sinó perquè Wizards of the Coast va prometre que no ho faria. La Reserved List és aquesta promesa: una decisió comercial de fa trenta anys que encara avui limita què pot fer el joc amb part del seu passat.
+La Reserved List és la llista de cartes de Magic que Wizards of the Coast es compromet a no tornar a imprimir en una forma funcionalment idèntica. Va néixer per protegir la confiança dels col·leccionistes després d'una reacció negativa a les reimpressions de 1995. Al llarg dels anys, Wizards la va ampliar, revisar, reduir i, finalment, tancar.
 
-## Una promesa nascuda d'una reimpressió
+Avui la política no permet afegir-hi cartes ni retirar-ne les que encara hi consten. No és una llista de cartes prohibides per jugar: és un compromís sobre les reimpressions físiques legals per a tornejos.
 
-El 1995, *Fourth Edition* i *Chronicles* van posar de nou en circulació cartes d'expansions antigues. Per als jugadors que s'havien incorporat tard, era una oportunitat de trobar cartes que ja eren difícils d'aconseguir. Però alguns col·leccionistes van veure com perdia valor allò que havien comprat com a peça escassa. Mark Rosewater ho va descriure més tard com un conflicte entre l'alegria dels qui ara podien jugar amb aquelles cartes i la decepció dels qui ja les tenien, en una [revisió retrospectiva de la història de Magic](https://magic.wizards.com/en/news/making-magic/twenty-things-were-going-kill-magic-2013-08-05).
+## Les dates clau
 
-El 4 de març de 1996, Wizards va publicar la primera versió de la seva [política de reimpressions](https://groups.google.com/g/rec.games.trading-cards.magic.rules/c/5WE9bFkwNTI). La idea era preservar la confiança en Magic com a objecte col·leccionable. La llista inicial cobria cartes de les primeres edicions i expansions, segons l'edició, la raresa i si ja havien estat reimpreses. Per a les expansions futures, la política també reservava una proporció de les rares, amb excepcions per a cartes que podien passar a una edició bàsica.
+| Data | Què va passar |
+| --- | --- |
+| **1995** | *Fourth Edition* i *Chronicles* reimprimeixen cartes antigues; alguns col·leccionistes protesten per la pèrdua de valor dels originals. |
+| **4 de març de 1996** | Wizards publica la primera política de reimpressions i la Reserved List. |
+| **1996–1999** | La política incorpora cartes de noves expansions segons la raresa i els plans de reimpressió. |
+| **1999** | Wizards deixa d'afegir a la llista cartes de *Mercadian Masques* i expansions posteriors. |
+| **19 de juliol de 2002** | Revisió important: s'eliminen algunes cartes, se n'afegeixen d'altres i es tanca la llista a futures incorporacions i retirades. |
+| **2010–2011** | Wizards tanca l'excepció que permetia versions premium legals per a tornejos; la nova restricció comença el 2011. |
+| **2022** | *30th Anniversary Edition* recupera cartes emblemàtiques en un producte commemoratiu no legal per a tornejos. |
+| **2026** | *Emeritus of Ideation* fa possible llançar una còpia d'*Ancestral Recall* amb la mecànica *prepare*, dins d'una carta nova. |
 
-No era una selecció de les millors cartes del joc. {{< cardname name="Black Lotus" set="LEA" >}} i rares amb poca rellevància competitiva podien quedar protegides per la mateixa regla. El criteri era la història d'impressió i la política de cada moment, no la potència.
+## 1995–1996: l'origen de la promesa
 
-## La llista va canviar abans de quedar tancada
+El 1995, Wizards va publicar *Fourth Edition* i *Chronicles*. Aquest darrer producte recuperava cartes d'expansions antigues com *Arabian Nights*, *Antiquities*, *Legends* i *The Dark*. Per als jugadors que s'havien incorporat tard, les reimpressions feien més accessibles cartes que ja eren difícils de trobar. Per a alguns propietaris dels originals, en canvi, l'augment de l'oferta va anar acompanyat d'una caiguda del valor de les seves col·leccions.
 
-Durant els primers anys, la Reserved List va créixer i es va modificar. La política revisada del 1999 va posar fi a noves incorporacions a partir de {{< set-name "MMQ" "Mercadian Masques" >}}: cap carta d'aquella expansió ni de les posteriors no havia d'entrar a la llista. Era un reconeixement que el mecanisme restringia massa les reimpressions futures.
+Mark Rosewater va recordar més tard aquesta reacció: els jugadors que ara podien aconseguir les cartes estaven contents; molts dels qui ja les tenien, no. En aquell context, Wizards va voler preservar la confiança en Magic com a joc col·leccionable.
 
-El juliol del 2002, Wizards va tornar a revisar-la. Randy Buehler va obrir el debat amb la comunitat a [*Reexamining Reprints*](https://web.archive.org/web/20200824223128/https://magic.wizards.com/en/articles/archive/latest-developments/reexamining-reprints-2002-03-01) i va informar que el 91% de les respostes a la seva consulta volien canvis. A [*The New Reprint Policy*](https://web.archive.org/web/20200824223128/https://magic.wizards.com/en/articles/archive/new-reprint-policy-2002-07-19), va explicar els canvis que finalment entraven en vigor. Era una consulta voluntària, no una mostra representativa de tots els jugadors. La reforma va retirar les comunes i infreqüents d'Alpha i Beta, va corregir casos que ja havien estat reimpresos i va afegir rares pendents de conjunts anteriors, incloses rares d'*Ice Age* i de blocs posteriors fins a {{< set-name "UDS" "Urza's Destiny" >}}. A partir d'aleshores, Wizards va declarar tancada la llista: no s'hi afegirien ni se'n traurien més cartes.
+El **4 de març de 1996** va publicar la primera versió de la [política de reimpressions](https://groups.google.com/g/rec.games.trading-cards.magic.rules/c/5WE9bFkwNTI), que incloïa les cartes reservades. El document original descrivia quines cartes de les primeres edicions i expansions no es tornarien a imprimir, atenent a l'edició, la raresa i les reimpressions que ja s'havien fet.
 
-Per això, la resposta a «quina va ser l'última carta afegida?» necessita un matís. L'última ampliació documentada és la revisió del 19 de juliol de 2002, que va incorporar cartes de diversos conjunts alhora. L'expansió més recent representada a la llista és *Urza's Destiny*, publicada el 1999; no hi ha una única carta que es pugui assenyalar com l'última incorporació.
+La política també establia un sistema per a les expansions futures: com a mínim el 75% de les cartes de raresa més alta de cada expansió quedaria protegit de futures reimpressions. La resta podia quedar disponible per a possibles reimpressions, incloses les que es feien en edicions bàsiques. Això explica per què la llista no es va crear simplement triant les cartes més famoses o poderoses.
 
-## Què prohibeix avui?
+{{< cardname name="Black Lotus" set="LEA" >}} és reservada, però la potència no era el criteri. També hi ha cartes reservades amb poca rellevància competitiva, mentre que cartes molt jugades com {{< cardname name="Force of Will" set="ALL" >}} no hi són: es va imprimir com a infreqüent a *Alliances*. La Reserved List depèn de la història d'impressió i de les regles que Wizards va anar aplicant, no d'una classificació de potència.
 
-La [política oficial vigent de Wizards](https://magic.wizards.com/en/news/announcements/official-reprint-policy) diu que les cartes reservades no es tornaran a imprimir en una forma funcionalment idèntica. La definició compara tipus i subtipus de carta, habilitats, cost de manà, força i resistència. Canviar només la il·lustració o el marc no basta.
+## 1996–1999: la llista continua canviant
 
-La política s'aplica a les cartes físiques legals en tornejos; no s'aplica a les versions digitals. Wizards també es reserva la possibilitat d'imprimir versions especials que no estan pensades per al joc regular, com ara cartes de mida gran. El 2010 va eliminar l'excepció que havia permès imprimir versions premium legals per a tornejos: des del 2011, ni les versions foil ni les normals poden reaparèixer en aquesta forma. Això és diferent de prohibir una carta per jugar: la Reserved List no és una llista de ban.
+Durant aquests anys, Wizards va continuar aplicant les regles de la política a expansions posteriors. La composició de la llista depenia de la raresa de cada carta, de si ja s'havia reimprès i de quines cartes es podien reservar per a futures edicions bàsiques. Per això, cartes rares d'expansions d'aquests anys van acabar a la llista, mentre que d'altres no.
 
-La frontera tampoc impedeix dissenyar cartes amb efectes semblants. Les *shocklands*, per exemple, recorden les terres dobles originals però tenen un funcionament diferent. La política, doncs, no congela totes les idees que s'hi assemblen; impedeix reimprimir les cartes que defineix com a funcionalment idèntiques.
+El primer gran límit arriba amb {{< set-name "MMQ" "Mercadian Masques" >}}. Amb la política revisada el **1999**, Wizards estableix que cap carta d'aquell conjunt ni dels posteriors no serà reservada. La llista deixa de créixer amb noves expansions, però encara hi haurà una revisió de les cartes antigues tres anys més tard.
 
-## Una promesa discutida
+## 19 de juliol de 2002: la llista es tanca
 
-Els arguments a favor de mantenir la llista parteixen de la confiança: una empresa hauria de respectar el compromís que va fer als seus clients, fins i tot si avui canviaria aquella decisió. Alguns col·leccionistes també valoren que les primeres cartes mantinguin una escassetat i una història pròpies.
+A principis de 2002, Randy Buehler va obrir una conversa sobre la política amb la comunitat a [*Reexamining Reprints*](https://web.archive.org/web/20200824223128/https://magic.wizards.com/en/articles/archive/latest-developments/reexamining-reprints-2002-03-01). Va informar que el 91% de les respostes a una consulta voluntària volien revisar-la. Aquesta xifra descriu les persones que van respondre, no una mostra representativa de tots els jugadors.
 
-Les crítiques se centren en el cost per als jugadors. Algunes cartes reservades són peces importants de formats com Legacy i Vintage; com que no se'n pot augmentar l'oferta amb reimpressions legals, accedir-hi pot dependre molt del preu del mercat secundari. Mark Rosewater va admetre el 2006, a [*Life Lessons, Part II*](https://magic.wizards.com/en/news/making-magic/life-lessons-part-ii-2006-03-06-0), que Wizards no creia que la llista estigués aconseguint el seu objectiu original —les reimpressions no sempre enfonsen el valor de les versions antigues—, però va defensar que l'empresa havia de complir la seva paraula. Aquesta tensió continua sent el centre del debat: facilitar el joc o protegir una promesa feta als col·leccionistes.
+El **19 de juliol de 2002**, Buehler va publicar [*The New Reprint Policy*](https://web.archive.org/web/20200824223128/https://magic.wizards.com/en/articles/archive/new-reprint-policy-2002-07-19), que va fer canvis en diverses direccions:
 
-Trenta anys després, la Reserved List no és només un catàleg de cartes intocables. És el rastre d'una decisió presa quan Magic encara aprenia a equilibrar joc i col·leccionisme, i un recordatori que les promeses d'una empresa poden sobreviure als equips que les van fer.
+- **Es van retirar cartes.** Les comunes i infreqüents d'Alpha i Beta van deixar d'estar protegides, cosa que va permetre reimprimir-ne algunes, com {{< cardname name="Demonic Tutor" set="LEA" >}}. També es va corregir el cas de *Feroz's Ban*, d'*Homelands*, que encara apareixia a la llista tot i haver-se reimprès a *Fifth Edition*.
+- **Es van afegir cartes.** Es van incorporar rares d'*Ice Age* que s'havien omès anteriorment i rares seleccionades de *Tempest*, *Stronghold*, *Exodus*, *Urza's Saga*, *Urza's Legacy* i *Urza's Destiny*. No es va afegir automàticament tota rara encara no reimpresa d'aquests conjunts.
+- **Es va tancar la llista.** Wizards va eliminar el mecanisme que en determinava les futures incorporacions i va confirmar que no s'hi afegirien cartes de *Mercadian Masques* en endavant. La nova política va establir també que les cartes que continuaven a la llista no en sortirien.
+
+Aquesta és la distinció important quan es pregunta quina va ser «l'última carta afegida». L'última ampliació documentada es va fer el juliol de 2002 i va afegir cartes de diversos conjunts alhora. No hi ha una única carta que es pugui identificar com l'última incorporació. El conjunt més recent representat a la llista és *Urza's Destiny*, publicat el 1999. La [llista oficial de Wizards](https://magic.wizards.com/en/news/announcements/official-reprint-policy) hi enumera 14 cartes d'aquest set:
+
+*Academy Rector*, *Carnival of Souls*, *Covetous Dragon*, *Donate*, *Masticore*, *Metalworker*, *Opalescence*, *Phyrexian Negator*, *Powder Keg*, *Rofellos, Llanowar Emissary*, *Replenish*, *Treachery*, *Yavimaya Hollow* i *Yawgmoth's Bargain*.
+
+La mateixa llista oficial conté **572 entrades** si es compten les dues il·lustracions d'*Alpha* de *Plateau* per separat; comptant noms de cartes únics, el total és 571.
+
+## 2010–2011: també s'acaben les reimpressions foil
+
+Durant un temps, la política permetia versions premium —com les foil— de cartes reservades, encara que la resta de reimpressions físiques legals per a tornejos estiguessin prohibides. Diversos productes i promos van fer ús d'aquesta excepció.
+
+El **2010**, Wizards va anunciar que la tancaria. Les versions premium ja anunciades per a aquell any podien publicar-se, però des del **2011** les cartes reservades no podien tornar a aparèixer en versió premium ni no premium legal per a tornejos. La [política oficial vigent](https://magic.wizards.com/en/news/announcements/official-reprint-policy) recull aquesta restricció.
+
+## Què prohibeix la política actual?
+
+Wizards considera funcionalment idèntiques dues cartes que comparteixen sis característiques: tipus de carta, subtipus, habilitats, cost de manà, força i resistència. Per tant, canviar només el nom, la il·lustració o el marc no és suficient si la carta continua sent funcionalment idèntica.
+
+| Cas | Què diu la política |
+| --- | --- |
+| Reimpressió física legal per a tornejos | No es pot fer en forma funcionalment idèntica, sigui foil o no. |
+| Versió digital | La política no s'hi aplica. |
+| Versió física que no és legal per a tornejos | La política oficial exclou les cartes no destinades al joc regular i preveu reimpressions especials. |
+| Carta amb un disseny o funcionament diferent | Pot ser possible; cal valorar si és funcionalment idèntica. |
+
+Això no és el mateix que una llista de cartes prohibides o restringides. Una carta reservada pot ser legal en un format concret. Tampoc no impedeix que Wizards dissenyi cartes amb efectes que recordin cartes antigues: les *shocklands*, per exemple, s'assemblen a les terres dobles originals, però tenen un funcionament diferent.
+
+## 2012: Legacy i el problema de la disponibilitat
+
+La Reserved List afecta també les decisions de Wizards sobre els formats. El 2012, Aaron Forsythe va explicar que Legacy continuava condicionat per problemes de disponibilitat que provenien de la Reserved List. Com que Wizards no podia reimprimir algunes de les cartes clau del format, va impulsar Modern com un format no rotatiu que sí que permetia reimprimir les seves cartes. Ho va exposar a [*Modern Masters Explained*](https://magic.wizards.com/en/news/making-magic/modern-masters-explained-2012-10-22).
+
+Així, l'efecte de la llista va més enllà del preu de les cartes antigues: també influeix en quins formats pot fer créixer la companyia mitjançant reimpressions.
+
+## 2022: *30th Anniversary Edition*
+
+Per celebrar els trenta anys de Magic, Wizards va publicar *30th Anniversary Edition*, amb reproduccions de cartes emblemàtiques de *Beta*, incloses cartes reservades. Wizards va especificar que les cartes tenien un revers diferent i **no eren legals en cap torneig sancionat**. El producte era commemoratiu i col·leccionable, i per això no era una reimpressió legal per a tornejos de les cartes originals.
+
+El cas va reobrir la discussió sobre què vol dir «reimprimir» una carta quan la reproducció física existeix, però no és legal per jugar. La [presentació oficial del producte](https://magic.wizards.com/en/news/announcements/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04) deixa clara la distinció que va fer Wizards.
+
+## 2026: *Ancestral Recall* dins d'una carta nova
+
+*Emeritus of Ideation*, de {{< set-name "SOS" "Secrets of Strixhaven" >}}, incorpora *Ancestral Recall* com a encanteri de la mecànica *prepare*. La criatura pot crear una còpia de l'encanteri que es pot llançar pagant-ne el cost.
+
+Això no és una reimpressió independent d'*Ancestral Recall*. La carta reservada no reapareix com a carta física legal per a tornejos: el seu encanteri queda vinculat a una criatura nova i a una mecànica específica. Les [notes oficials de llançament](https://magic.wizards.com/en/news/feature/secrets-of-strixhaven-release-notes) descriuen com funciona l'habilitat.
+
+## Per què es manté una política tan discutida?
+
+El debat contraposa dos arguments principals:
+
+- **Mantenir la promesa.** Wizards va dir que determinades cartes no es reimprimirien. Alguns col·leccionistes hi han confiat, i preservar aquesta confiança pot ser important per a un joc que també és un objecte col·leccionable.
+- **Facilitar l'accés al joc.** La manca de reimpressions pot fer que cartes importants per a Legacy, Vintage o altres formats siguin molt cares i difícils d'aconseguir. També limita les opcions de Wizards a l'hora d'augmentar-ne la disponibilitat.
+
+El 2006, Mark Rosewater va reconèixer que Wizards no creia que la Reserved List assolís l'objectiu original de protegir el valor de les cartes: en alguns casos, les reimpressions fins i tot podien augmentar l'interès pels originals. Tot i així, defensava que l'empresa havia de complir la paraula donada. La seva explicació apareix a [*Life Lessons, Part II*](https://magic.wizards.com/en/news/making-magic/life-lessons-part-ii-2006-03-06-0).
+
+Trenta anys després de la seva creació, la Reserved List continua sent una política oficial de no reimpressió, no una regla del joc. La seva història mostra com ha canviat l'equilibri que Wizards intenta trobar entre l'accés dels jugadors a les cartes i la confiança dels col·leccionistes en les promeses de l'empresa.
