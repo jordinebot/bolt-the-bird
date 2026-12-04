@@ -11,6 +11,10 @@ coverAiGenerated: false
 aiTranslated: false
 ---
 
+Quan vaig començar a jugar a Magic, la primera baralla que em vaig construir jo mateix era blava i blanca —el que avui en diríem Azorius—. Tenia {{< cardname name="Serra Angel" >}} com a úniques criatures, quatre {{< cardname name="Counterspell" >}}, quatre {{< cardname name="Swords to Plowshares" >}}, quatre {{< cardname name="Wrath of God" >}}, dos {{< cardname name="Armageddon" >}} i quatre {{< cardname name="Tundra" >}}.
+
+Quan es va començar a parlar de la Reserved List, jo devia tenir setze anys. Vaig canviar les quatre Tundras sense pensar gaire què volia dir que aquelles cartes no es tornarien a reimprimir mai més. Avui em sap greu haver-les canviat.
+
 La Reserved List és la llista de cartes de Magic que Wizards of the Coast es compromet a no tornar a imprimir en una forma funcionalment idèntica. Va néixer per protegir la confiança dels col·leccionistes després d'una reacció negativa a les reimpressions de 1995. Al llarg dels anys, Wizards la va ampliar, revisar, reduir i, finalment, tancar.
 
 Avui la política no permet afegir-hi cartes ni retirar-ne les que encara hi consten. No és una llista de cartes prohibides per jugar: és un compromís sobre les reimpressions físiques legals per a tornejos.
