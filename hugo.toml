@@ -68,6 +68,10 @@ title = "Bolt the Bird!"
       url  = "/arena/"
       weight = 30
     [[languages.en.menus.main]]
+      name = "Mastery"
+      url  = "/arena/mastery/"
+      weight = 35
+    [[languages.en.menus.main]]
       name = "About"
       url  = "/about/"
       weight = 40
@@ -119,6 +123,10 @@ title = "Bolt the Bird!"
       name = "Arena"
       url  = "/ca/arena/"
       weight = 30
+    [[languages.ca.menus.main]]
+      name = "Mastery"
+      url  = "/ca/arena/mastery/"
+      weight = 35
     [[languages.ca.menus.main]]
       name = "Quant a"
       url  = "/ca/about/"

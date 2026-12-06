@@ -14,7 +14,16 @@
     {{ range site.Menus.main }}
       {{ $menuURL := .URL | relURL }}
       {{ $currentURL := $.RelPermalink }}
-      {{ $current := or (eq $currentURL $menuURL) (and (ne $menuURL site.Home.RelPermalink) (strings.HasPrefix $currentURL $menuURL)) }}
+      {{ $current := eq $currentURL $menuURL }}
+      {{ if and (not $current) (ne $menuURL site.Home.RelPermalink) (strings.HasPrefix $currentURL $menuURL) }}
+        {{ $current = true }}
+        {{ range site.Menus.main }}
+          {{ $candidateURL := .URL | relURL }}
+          {{ if and (ne $candidateURL $menuURL) (ne $candidateURL site.Home.RelPermalink) (strings.HasPrefix $currentURL $candidateURL) (gt (len $candidateURL) (len $menuURL)) }}
+            {{ $current = false }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
       <a class="archive-sidebar__link{{ if $current }} is-current{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a>
     {{ end }}
   </nav>
