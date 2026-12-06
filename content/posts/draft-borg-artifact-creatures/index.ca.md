@@ -22,4 +22,12 @@ El segon sobre va continuar confirmant el pla. Vaig trobar una segona còpia de 
 
 {{< deck id="trk-borg-artifact-creatures" title="Baralla del Draft" >}}
 
+A la segona partida, tres cartes del nucli Borg ja compartien taula: {{< cardname "Cybernetic Specialist|TRK" >}}, {{< cardname "Automated Warfare System|TRK" >}} i {{< cardname "Primary Unimatrix Adjunct|TRK" >}}.
+
+{{< figure src="borg_game2.webp" alt="Tauler de la segona partida amb Cybernetic Specialist, Automated Warfare System i Primary Unimatrix Adjunct en joc." caption="Partida 2: tres de les peces del nucli Borg ja són a taula." >}}
+
+A la quarta partida, el nucli es va convertir en una ofensiva de quatre criatures artefacte Borg.
+
+{{< figure src="borg_game4.webp" alt="Tauler de la quarta partida amb Collective Drone, Organic Avulsion Unit, Assault Drone i Primary Unimatrix Adjunct atacant." caption="Partida 4: quatre criatures artefacte Borg a la fase d’atac." >}}
+
 El recorregut va ser força més senzill d’explicar que de viure: quatre victòries seguides per començar, i després tres derrotes seguides. Aquell 4-0 feia pensar que potser la baralla arribaria molt lluny; al final, el resultat es va quedar en **4-3**. Tot i el final una mica abrupte, em va agradar molt com el draft va anar trobant una identitat des del primer pick. P1P1 no sempre et resol el draft, però aquest cop sí que em va donar una brúixola.
