@@ -2,7 +2,7 @@
 title: "Torno a l'Arena"
 date: 2026-05-16T16:06:27+02:00
 author: "Jordi Nebot"
-description: ""
+description: "Després d’un any lluny de MTG Arena, torno al joc per millorar en Magic i aprendre a jugar Draft, amb l’ajuda d’eines com Draftsmith i 17Lands."
 tags: [arena]
 credit: [Magali Villeneuve]
 creditLink: [https://www.inprnt.com/gallery/magvilleneuve/serra-the-benevolent/]

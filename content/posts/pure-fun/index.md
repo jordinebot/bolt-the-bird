@@ -11,6 +11,7 @@ creditLink:
   ]
 coverAiModified: true
 aiTranslated: true
+description: "A Secrets of Strixhaven Draft built around Jeskai, Opus, and Converge reminds me why Limited is so much fun."
 ---
 
 I'm finding myself agreeing more and more with the idea that _Limited_ is the most fun way to play Magic. I just finished another SOS draft—my first one this week and my seventh overall—and I had an absolute blast!

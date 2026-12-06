@@ -10,6 +10,7 @@ creditLink:
     https://www.artstation.com/justingerardillustration/albums/14864455,
   ]
 coverAiModified: true
+description: "Un Draft de Secrets of Strixhaven amb una baralla Jeskai centrada en Opus i Converge em recorda per què Limited és tan divertit."
 ---
 
 Començo a estar cada cop més d'acord amb aquella afirmació que jugar _Limited_ és la manera més divertida de jugar Magic. Acabo de fer un altre draft de SOS, el primer d'aquesta setmana i setè en total, i he disfrutat com un camell!

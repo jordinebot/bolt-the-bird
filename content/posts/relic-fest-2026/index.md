@@ -6,6 +6,7 @@ tags: [relicfest, tournament, modern]
 credit: [Donato Giancola]
 creditLink: [https://donatoarts.com/]
 aiTranslated: true
+description: "I return to Relic Fest in Toulouse for the Modern Main Event with Domain Zoo, recounting the weekend and tournament results."
 ---
 
 Last year I went to [Relic Fest](https://getpaird.io/relicfest?lang=en) in Toulouse and played my first Modern tournament after many years away from competitive Magic. I brought a [Budget Dino Whack](https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern) deck and had pretty modest expectations: learn, have fun and, with a bit of luck, win a game or two. I went 1-7 and finished 134th out of 144 players, but I had a great time and was eager to come back.

@@ -4,6 +4,7 @@ date: 2026-08-15T16:36:48+02:00
 author: "Jordi Nebot"
 tags: [arena, limited, draft, HOB]
 credit: [Dmitry Burmak]
+description: "Els primers Drafts de The Hobbit em porten a jugar nans, equipaments i la mecànica Storied en baralles Boros i Mardu."
 ---
 
 Quan vaig saber que hi hauria una expansió de El Hobbit vaig estar molt content. Vaig rellegir el llibre, que feia bastants anys des de l'última vegada i ja no recordava molts dels petits detalls, perquè tenia ganes de poder apreciar totes les cartes; no només les dels personatges principals, sinó també les sagues o instants que acostumen a recordar accions o fets secundaris. Bé, per ser justos, he de confessar que aquest cop no el vaig llegir sinó que el vaig escoltar en àudio-llibre (Per cert, si ho feu, us recomano la narració de [Miguel Ángel Jenner](https://es.wikipedia.org/wiki/Miguel_%C3%81ngel*Jenner). Jo vaig escoltar la versió de Javier Gutiérrez que està molt bé excepte per un detall: pel meu gust les veuetes que posa als nans son ridícules). Però la veritat és que quan van començar a sortir spoilers el _hype_ es va desinflar una mica... no sabria explicar ben bé perquè...

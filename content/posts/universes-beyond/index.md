@@ -5,6 +5,7 @@ author: "Jordi Nebot"
 tags: [universes beyond, opinion]
 credit: [Mateus Manhanini]
 aiTranslated: true
+description: "A look at the arguments for and against Universes Beyond and the decision to make crossover sets part of Magic’s main releases."
 ---
 
 When Wizards of the Coast [announced](https://magic.wizards.com/en/news/announcements/magics-voyages-universes-beyond-2021-02-25) **Universes Beyond** in early 2021, the initiative that would bring characters and worlds from other franchises into Magic: The Gathering, reactions were swift. Some players welcomed the opportunity to see their favorite universes represented on Magic cards. Others, however, expressed concern about the potential impact on the game's identity.

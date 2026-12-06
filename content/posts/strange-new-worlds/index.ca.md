@@ -2,7 +2,7 @@
 title: "Nous mons estranys"
 date: 2026-11-28T12:38:09+01:00
 author: "Jordi Nebot"
-description: ""
+description: "Després de sis Drafts de Star Trek, reviso els resultats, les baralles de tres i quatre colors i les estratègies que m’han funcionat."
 tags: [TRK, arena, limited, draft]
 credit: [Micah Epstein, Hector Ortiz]
 creditLink:

@@ -3,6 +3,7 @@ title: "Reality Fracture Sealed: First Impressions"
 date: 2026-10-03T13:36:22+02:00
 author: "Jordi Nebot"
 tags: [FRA, arena, limited, sealed]
+description: "I try Reality Fracture Sealed on Arena, sharing how I build my decks, what I learn about the format, and how my first events go."
 ---
 
 [Sealed](https://magic.wizards.com/en/formats/sealed-deck) is a format in which you build a 40-card deck using only the contents of 6 boosters (plus as many basic lands as you want). It is the typical format played in paper at _prerelease_ events whenever a new Magic expansion is released.

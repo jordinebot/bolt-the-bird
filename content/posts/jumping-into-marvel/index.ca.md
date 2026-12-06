@@ -3,6 +3,7 @@ title: "Entrant al món de Marvel"
 date: 2026-06-24T11:38:14+02:00
 author: "Jordi Nebot"
 tags: [arena, jump in, MSH, MSC, marvel]
+description: "Em preparo per al meu primer Draft de Marvel Super Heroes amb la guia de prerelease, les llistes de cartes i un repàs de les mecàniques."
 ---
 
 Tot i que en ma vida he llegit un còmic de Marvel, estic força engrescat amb el set de {{< set-name "MSH" "Marvel Super Heroes" >}}. Des que [he tornat a l'Arena]({{< relref "/posts/back-to-mtg-arena/" >}}) aquesta és la primera expansió que caço des del moment del seu llençament, així que planejo jugar força drafts de MSH durant la [temporada de juliol]({{< relref "/arena/seasons/2026-07/" >}}).

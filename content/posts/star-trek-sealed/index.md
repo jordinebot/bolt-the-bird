@@ -2,7 +2,7 @@
 title: "Star Trek Sealed: First Impressions"
 date: 2026-11-13T21:18:34+01:00
 author: "Jordi Nebot"
-description: ""
+description: "My first impressions of Star Trek on MTG Arena after two Sealed events and an introduction to the set’s mechanics."
 tags: [TRK, arena, limited, sealed]
 credit: [David Robert Hovey, Ron Lemen, Nicky Barkla]
 creditLink:

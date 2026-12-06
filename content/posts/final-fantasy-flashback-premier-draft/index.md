@@ -7,6 +7,7 @@ credit: [Magali Villeneuve]
 creditLink: [https://www.instagram.com/p/DJpdVJRtm5O/?hl=en]
 coverAiModified: true
 aiTranslated: true
+description: "Three Final Fantasy Premier Drafts on Arena bring two Orzhov decks, one Rakdos deck, and a mix of results and lessons."
 ---
 
 This week, a Flashback Draft of {{< set-name "FIN" "Final Fantasy" >}} was available on Arena, and since I'd read that FIN is one of the best Draft formats of recent years, I decided to give it a try.

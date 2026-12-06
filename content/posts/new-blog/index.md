@@ -5,6 +5,7 @@ author: "Jordi Nebot"
 tags: [blog]
 coverAiGenerated: true
 aiTranslated: true
+description: "I’m starting this Magic blog with the content first: a Relic Fest report and a place to share decks, cards, and playing experiences."
 ---
 
 Ever since I went to Relic Fest last year and started thiking about writing a tournament report, the thought of starting a blog to talk about Magic has been bouncing around in my head. The problem is that, over the past few years, whenever I've felt like creating a blog I've ended up sucked into a rabbit hole of picking up a platform, a theme, hosting, etc., and inevitably left everything half-done with the post still unwritten... So this time I did it the other way around: I started with the content. I wrote the tournament report, published it as a private GitHub gist, and shared it only with the friends I figured would want to read it.

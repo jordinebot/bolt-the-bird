@@ -8,6 +8,7 @@ tags:
   - draft
   - 17lands
 coverAiGenerated: true
+description: "Les dades de 17Lands em fan qüestionar si val la pena continuar jugant Premier Draft en arribar a Platinum, quan l’objectiu és conservar gemmes."
 ---
 
 Ahir vaig jugar un Draft de {{< set-name "HOB" "The Hobbit" >}}, el primer de la temporada de setembre després de descansar de MTG Arena durant uns quants dies. La veritat, vaig quedar una mica cremat dels mals resultats de finals d'agost.

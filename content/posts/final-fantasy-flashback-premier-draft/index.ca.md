@@ -6,6 +6,7 @@ tags: [arena, limited, draft, FIN]
 credit: [Magali Villeneuve]
 creditLink: [https://www.instagram.com/p/DJpdVJRtm5O/?hl=en]
 coverAiModified: true
+description: "Tres Premier Drafts de Final Fantasy a l’Arena: dues baralles Orzhov i una Rakdos, amb resultats i lliçons diferents."
 ---
 
 Aquesta setmana hi havia Flashback Draft de {{< set-name "FIN" "Final Fantasy" >}} a l'Arena, i com que havia llegit que FIN és una de les millors expansions per jugar Draft dels darrers anys, vaig voler-ho provar.

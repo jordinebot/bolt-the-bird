@@ -5,6 +5,7 @@ author: "Jordi Nebot"
 tags: [relicfest, torneig, modern]
 credit: [Donato Giancola]
 creditLink: [https://donatoarts.com/]
+description: "Torno al Relic Fest de Tolosa per jugar el torneig principal de Modern amb Domain Zoo i explicar el cap de setmana i els resultats."
 ---
 
 L'any passat vaig anar al [Relic Fest](https://getpaird.io/relicfest?lang=en) de Toulouse i vaig jugar el meu primer torneig de Modern després de molts anys sense competir a Magic. Hi vaig anar amb una baralla [Budget Dino Whack](https://www.mtggoldfish.com/articles/budget-magic-100-dino-whack-modern), amb unes expectatives força modestes: aprendre, passar-m'ho bé i, amb una mica de sort, guanyar alguna partida. El resultat va ser un 1-7, que em va deixar en la posició 134 de 144 participants, però l'experiència va ser molt positiva i em vaig quedar amb ganes de repetir.

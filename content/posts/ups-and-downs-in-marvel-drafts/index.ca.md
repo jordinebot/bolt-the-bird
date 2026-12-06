@@ -5,6 +5,7 @@ author: "Jordi Nebot"
 tags: [arena, limited, draft, MSH, EOE]
 credit: [Alexander Gering]
 coverAiModified: true
+description: "Un repàs als meus Drafts de Marvel Super Heroes i Edge of Eternities: baralles memorables, cartes destacades i resultats ben diversos."
 ---
 
 Aquests primers dies d'agost ja he jugat més drafts que en tota la [temporada de juliol]({{< relref "/arena/seasons/2026-07" >}}). Principalment de {{< set-name "MSH" "Marvel Super Heroes" >}}, però també en vaig jugar un de {{< set-name "EOE" "Edge of Eternities" >}} que vaig trobar força divertit, tot i un resultat bastant decebedor.

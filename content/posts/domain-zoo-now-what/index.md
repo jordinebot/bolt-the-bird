@@ -7,6 +7,7 @@ credit: [Lucas Graciano]
 creditLink: [https://www.instagram.com/p/DXwi4KCig4N/]
 coverAiModified: true
 aiTranslated: true
+description: "After Modern’s latest bans and unbans, I look at what remains of Domain Zoo and consider my options for Relic Fest."
 ---
 
 Last year I had a great time at the [Modern tournament](/posts/relic-fest-2025) of [Relic Fest](https://www.relictcgtour.com/), so I've decided to go again this year. I figured it would be worth showing up with a more competitive deck and having a shot at winning more rounds than last year (I won just one out of 8) and to keep growing in the format.

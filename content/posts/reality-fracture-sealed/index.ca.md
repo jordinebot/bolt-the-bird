@@ -3,6 +3,7 @@ title: "Reality Fracture Sealed: Primeres impressions"
 date: 2026-10-03T13:36:22+02:00
 author: "Jordi Nebot"
 tags: [FRA, arena, limited, sealed]
+description: "Provo Sealed amb Reality Fracture a l’Arena i explico com construeixo les baralles, què he après del format i com m’han anat els primers esdeveniments."
 ---
 
 [Sealed](https://magic.wizards.com/en/formats/sealed-deck) és un format en el qual crees una baralla de 40 cartes únicament amb el contigut de 6 sobres (més les terres bàsiques que vulguis). És el format típic que es juga en paper als esdeveniments de _prerelease_ cada vegada que es presenta una nova expansió de Magic.

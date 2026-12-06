@@ -9,6 +9,7 @@ tags:
   - 17lands
 aiTranslated: true
 coverAiGenerated: true
+description: "17Lands data makes me question whether continuing Premier Draft at Platinum is worthwhile when my goal is to preserve gems."
 ---
 
 Yesterday I played a Draft of {{< set-name "HOB" "The Hobbit" >}}, my first of the September season after taking a few days off from MTG Arena. Truth be told, I was feeling a little burned out after the poor results at the end of August.

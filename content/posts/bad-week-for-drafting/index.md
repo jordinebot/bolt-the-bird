@@ -7,6 +7,7 @@ credit: [Fahmi Fauzi]
 creditLink: [https://www.artstation.com/artwork/qJV1zz]
 coverAiModified: true
 aiTranslated: true
+description: "A week of Arena Drafts brings mixed results, tough opponents, and a range of formats, from Avatar to Secrets of Strixhaven."
 ---
 
 When I considered [going back to Arena](/posts/back-to-mtg-arena/) to play _Limited_, I read a [post on Reddit](https://www.reddit.com/r/MagicArena/comments/18ovjgi/a_f2p_beginner_draft_guide/) (highly recommended) where the author mentions that if you play drafts during the first week of the season (seasons last one calendar month, usually) you're more likely to face more experienced opponents and, therefore, your chances of winning are reduced.

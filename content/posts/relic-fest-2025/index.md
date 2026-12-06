@@ -5,6 +5,7 @@ author: "Jordi Nebot"
 tags: [relicfest, tournament, modern]
 credit: [Rebecca Guay]
 aiTranslated: true
+description: "A report from my first Relic Fest in Toulouse, covering the event atmosphere and my debut in a competitive Modern tournament."
 ---
 
 ## Thursday

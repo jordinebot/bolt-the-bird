@@ -5,6 +5,7 @@ author: "Jordi Nebot"
 tags: [arena, limited, draft, HOB]
 credit: [Dmitry Burmak]
 aiTranslated: true
+description: "My first The Hobbit Drafts bring dwarves, equipment, and the Storied mechanic together in Boros and Mardu decks."
 ---
 
 When I found out there was going to be a The Hobbit expansion, I was really happy. I reread the book (it had been quite a few years since the last time, and I no longer remembered many of the little details) because I wanted to be able to appreciate all the cards; not just those featuring the main characters, but also the Sagas and instants that often reference smaller actions or events. Well, to be fair, I have to confess that this time I didn't actually read it: I listened to the audiobook instead. (By the way, if you do the same, I recommend the narration by [Miguel Ángel Jenner](https://es.wikipedia.org/wiki/Miguel_%C3%81ngel*Jenner). I listened to Javier Gutiérrez's version, which is very good except for one detail: to my ears, the little voices he gives the dwarves sound ridiculous.) But the truth is that once the spoilers started coming out, my _hype_ deflated a little... I couldn't really say why...

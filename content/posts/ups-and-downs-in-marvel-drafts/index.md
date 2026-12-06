@@ -6,6 +6,7 @@ tags: [arena, limited, draft, MSH, EOE]
 credit: [Alexander Gering]
 coverAiModified: true
 aiTranslated: true
+description: "A review of my Marvel Super Heroes and Edge of Eternities Drafts, with memorable decks, standout cards, and mixed results."
 ---
 
 In these first few days of August I've already played more drafts than during the entire [July season]({{< relref "/arena/seasons/2026-07" >}}). Mostly {{< set-name "MSH" "Marvel Super Heroes" >}}, although I also played one {{< set-name "EOE" "Edge of Eternities" >}} draft that I found quite fun, despite a rather disappointing result.

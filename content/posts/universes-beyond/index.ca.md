@@ -4,6 +4,7 @@ date: 2026-06-22T08:34:06+02:00
 author: "Jordi Nebot"
 tags: [universes beyond, opinió]
 credit: [Mateus Manhanini]
+description: "Un repàs als arguments a favor i en contra d’Universes Beyond i de la decisió d’integrar les col·laboracions dins dels sets principals de Magic."
 ---
 
 Quan a principis del 2021 Wizards of the Coast [va anunciar](https://magic.wizards.com/en/news/announcements/magics-voyages-universes-beyond-2021-02-25) **Universes Beyond**, la iniciativa que permet portar a Magic: The Gathering personatges i mons d'altres franquícies, les reaccions no es van fer esperar. Alguns jugadors van celebrar la possibilitat de veure els seus universos preferits representats en cartes de Magic. Altres, en canvi, van mostrar preocupació pel possible impacte sobre la identitat del joc.

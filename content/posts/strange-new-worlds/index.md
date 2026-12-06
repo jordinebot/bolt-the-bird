@@ -2,7 +2,7 @@
 title: "Strange New Worlds"
 date: 2026-11-28T12:38:09+01:00
 author: "Jordi Nebot"
-description: ""
+description: "After six Star Trek Drafts, I review my results, three- and four-color decks, and the strategies that have worked for me."
 tags: [TRK, arena, limited, draft]
 credit: [Micah Epstein, Hector Ortiz]
 creditLink:

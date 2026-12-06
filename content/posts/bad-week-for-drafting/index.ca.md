@@ -6,6 +6,7 @@ tags: [arena, limited, draft]
 credit: [Fahmi Fauzi]
 creditLink: [https://www.artstation.com/artwork/qJV1zz]
 coverAiModified: true
+description: "Una setmana de Drafts a l’Arena amb resultats irregulars, rivals exigents i formats diferents, des d’Avatar fins a Secrets of Strixhaven."
 ---
 
 Quan em vaig plantejar [tornar a l'Arena](/ca/posts/back-to-mtg-arena) per jugar _Limited_, vaig llegir un [post a Reddit](https://www.reddit.com/r/MagicArena/comments/18ovjgi/a_f2p_beginner_draft_guide/) (molt recomanable) on l'autor comenta que si jugues drafts durant la primera setmana de la temporada (les temporades duren un mes natural, normalment) és més probable que et toquin rivals més experimentats i, per tant, les opcions de guanyar es redueixen.
