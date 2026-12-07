@@ -9,5 +9,3 @@ listGroupOrder:
 listGroupLabels:
   season: "Seasons"
 ---
-
-View progress through each set's [Mastery track]({{< relref "mastery" >}}).

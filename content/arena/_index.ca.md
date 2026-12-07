@@ -9,5 +9,3 @@ listGroupOrder:
 listGroupLabels:
   season: "Temporades"
 ---
-
-Consulta el progrés dels [Mastery de cada col·lecció]({{< relref "mastery" >}}).

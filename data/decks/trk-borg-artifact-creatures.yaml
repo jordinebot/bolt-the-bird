@@ -1,0 +1,118 @@
+title: Borg Artifact Creatures
+format: Premier Draft
+source_url: https://www.17lands.com/deck/e7de845d092b4952ad4b3f57eb9f9bc6/0
+mainboard:
+  creatures:
+    - qty: 1
+      name: Antagonist Incorporator
+      set: TRK
+    - qty: 1
+      name: Command Subadjunct
+      set: TRK
+    - qty: 1
+      name: Free Borg Revolutionaries
+      set: TRK
+    - qty: 1
+      name: Primary Unimatrix Adjunct
+      set: TRK
+    - qty: 2
+      name: Vexing Drone
+      set: TRK
+    - qty: 1
+      name: Humpback Whales
+      set: TRK
+    - qty: 1
+      name: Interstellar Effigy
+      set: TRK
+    - qty: 1
+      name: Assault Drone
+      set: TRK
+    - qty: 1
+      name: Automated Warfare System
+      set: TRK
+    - qty: 2
+      name: Collective Drone
+      set: TRK
+    - qty: 1
+      name: Organic Avulsion Unit
+      set: TRK
+    - qty: 2
+      name: Tenacious Drone
+      set: TRK
+    - qty: 1
+      name: Locutus, the One Who Speaks
+      set: TRK
+    - qty: 1
+      name: Cybernetic Specialist
+      set: TRK
+  instants:
+    - qty: 2
+      name: "He's Dead, Jim"
+      set: TRK
+  artifacts:
+    - qty: 2
+      name: Malfunctioning Holodeck
+      set: TRK
+  enchantments:
+    - qty: 2
+      name: Marooned
+      set: TRK
+  lands:
+    - qty: 7
+      name: Plains
+      set: TRK
+    - qty: 3
+      name: Island
+      set: TRK
+    - qty: 6
+      name: Swamp
+      set: TRK
+    - qty: 1
+      name: Romulus
+      set: TRK
+sideboard:
+  - qty: 1
+    name: Emergency Holographic Crew
+    set: TRK
+  - qty: 1
+    name: Energize
+    set: TRK
+  - qty: 1
+    name: Guidance Failure
+    set: TRK
+  - qty: 2
+    name: Open Communications
+    set: TRK
+  - qty: 1
+    name: Suurok-Class Science Vessel
+    set: TRK
+  - qty: 1
+    name: Automated Warfare System
+    set: TRK
+  - qty: 1
+    name: Cha'DIch Investigator
+    set: TRK
+  - qty: 1
+    name: In the Pale Moonlight
+    set: TRK
+  - qty: 1
+    name: Rogue Artificial Intelligence
+    set: TRK
+  - qty: 1
+    name: Stray from History
+    set: TRK
+  - qty: 1
+    name: "Lore, Positronic Provocateur"
+    set: TRK
+  - qty: 1
+    name: Cybernetic Specialist
+    set: TRK
+  - qty: 1
+    name: Tricorder
+    set: TRK
+  - qty: 1
+    name: Warp Core
+    set: TRK
+  - qty: 1
+    name: Andoria
+    set: TRK
