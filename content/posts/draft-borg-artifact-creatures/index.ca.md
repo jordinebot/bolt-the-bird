@@ -12,15 +12,15 @@ coverAiGenerated: true
 aiTranslated: false
 ---
 
-El meu primer pick va ser {{< cardname "Primary Unimatrix Adjunct|TRK" >}}. No és estrany que després recordi el draft com una baralla que pràcticament es va construir sola: el pick següent ja va ser {{< cardname "Malfunctioning Holodeck|TRK" >}}, al p1p3 va arribar {{< cardname "Tenacious Drone|TRK" >}} i al p1p4, {{< cardname "Interstellar Effigy|TRK" >}}. En quatre picks ja tenia una direcció clara: moltes criatures artefacte Borg i una base {{< guild "Esper" >}}.
+Estic gaudint força dels drafts de Star Trek. En aquest, el meu primer pick del primer sobre va ser {{< cardname "Primary Unimatrix Adjunct|TRK" >}}, i és curiós com poques vegades em passa que la rara del primer sobre no només sigui una bona carta, sinó que defineixi tan clarament l’arquetip de tota la baralla. Aquest cop, el draft va anar exactament per aquí.
 
-El primer sobre va seguir aportant peces en la mateixa direcció: després de {{< cardname "He's Dead, Jim|TRK" >}} al p1p5, van arribar {{< cardname "Assault Drone|TRK" >}}, {{< cardname "Organic Avulsion Unit|TRK" >}}, una altra criatura Borg amb {{< cardname "Vexing Drone|TRK" >}}, {{< cardname "Automated Warfare System|TRK" >}} i {{< cardname "Cybernetic Specialist|TRK" >}}. Al final del pack ja no depenia només d'una bona primera carta: tenia un nucli al voltant del qual podia construir la baralla.
-
-El segon sobre va continuar confirmant el pla. Vaig trobar una segona còpia de Malfunctioning Holodeck, {{< cardname "Free Borg Revolutionaries|TRK" >}} i {{< cardname "Romulus|TRK" >}}. Al tercer sobre, el primer pick va ser {{< cardname "He's Dead, Jim|TRK" >}}, seguit de {{< cardname "Antagonist Incorporator|TRK" >}} i una segona Tenacious Drone. Al p3p4 vaig trobar {{< cardname "Locutus, the One Who Speaks|TRK" >}}, i els dos picks següents van ser dues còpies de {{< cardname "Collective Drone|TRK" >}}. No totes les cartes eren espectaculars per si soles, però el conjunt tenia prou densitat perquè la idea de la baralla es mantingués coherent.
+Vaig tenir sort i al llarg dels diferents picks van anar apareixent més criatures artefacte Borg. La base era principalment {{< guild "Orzhov" >}}, però el blau s’hi va acabar encaixant molt bé. En particular, {{< cardname "Interstellar Effigy|TRK" >}} em va agradar molt en aquest pla: no és un Borg, però sí una criatura artefacte que contribuïa a la idea general.
 
 {{< draft set="TRK" colors="WUB" result="4-3" winrate="57.1" 17lands="e7de845d092b4952ad4b3f57eb9f9bc6" >}}
 
 {{< deck id="trk-borg-artifact-creatures" title="Baralla del Draft" >}}
+
+Les quatre primeres partides van començar amb un 4-0. Tres victòries van ser molt ràpides: la primera va durar quatre torns, la segona cinc i la quarta sis. La tercera, en canvi, es va allargar fins als quinze torns i va ser l’única d’aquest primer tram que es va convertir en una batalla d’estira-i-arronsa. També la vaig guanyar.
 
 A la segona partida, tres cartes del nucli Borg ja compartien taula: {{< cardname "Cybernetic Specialist|TRK" >}}, {{< cardname "Automated Warfare System|TRK" >}} i {{< cardname "Primary Unimatrix Adjunct|TRK" >}}.
 
@@ -30,4 +30,4 @@ A la quarta partida, el nucli es va convertir en una ofensiva de quatre criature
 
 {{< figure src="borg_game4.webp" alt="Tauler de la quarta partida amb Collective Drone, Organic Avulsion Unit, Assault Drone i Primary Unimatrix Adjunct atacant." caption="Partida 4: quatre criatures artefacte Borg a la fase d’atac." >}}
 
-El recorregut va ser força més senzill d’explicar que de viure: quatre victòries seguides per començar, i després tres derrotes seguides. Aquell 4-0 feia pensar que potser la baralla arribaria molt lluny; al final, el resultat es va quedar en **4-3**. Tot i el final una mica abrupte, em va agradar molt com el draft va anar trobant una identitat des del primer pick. P1P1 no sempre et resol el draft, però aquest cop sí que em va donar una brúixola.
+Després del 4-0 inicial, però, el ritme va canviar: les tres partides següents van ser derrotes.
