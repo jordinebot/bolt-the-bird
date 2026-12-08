@@ -12,7 +12,7 @@ coverAiModified: true
 
 Quan volem saber quant val una carta de Magic, habitualment consultem Cardmarket, TCGplayer o alguna de les moltes aplicacions que utilitzen les dades d'aquestes plataformes.
 
-Hem normalitzat tant aquest procés que rarament ens qüestionem què representa exactament aquella xifra: si Cardmarket diu que una {{< cardname "Underground Sea|3ED" >}} val 700 euros, assumim que aquest és el seu valor de mercat. Però trobaríem fàcilment algú disposat a pagar aquest import si la volguéssim vendre? I si en volguéssim vendre quatre, quantes còpies d'aquesta carta es compren i es venen realment cada setmana? Darrere d'aquestes preguntes aparentment senzilles s'amaga una realitat econòmica força complexa.
+Hem normalitzat tant aquest procés que rarament ens qüestionem què representa exactament aquella xifra: si Cardmarket diu que un {{< cardname "Underground Sea|3ED" >}} val 700 euros, assumim que aquest és el seu valor de mercat. Però trobaríem fàcilment algú disposat a pagar aquest import si el volguéssim vendre? I si en volguéssim vendre quatre, quantes còpies d'aquesta carta es compren i es venen realment cada setmana? Darrere d'aquestes preguntes aparentment senzilles s'amaga una realitat econòmica força complexa.
 
 ## Un joc i un objecte de col·lecció
 
@@ -33,7 +33,7 @@ Podem identificar, com a mínim, quatre components que contribueixen al valor d'
 - **Valor emocional:** la nostàlgia i el vincle personal amb la història del joc.
 - **Valor especulatiu:** l'expectativa que el seu preu augmenti en el futur.
 
-Aquests components no són excloents. Un jugador pot comprar una {{< cardname "Underground Sea|3ED" >}} perquè la necessita per jugar a Legacy i, al mateix temps, perquè considera que està adquirint una peça de la història de Magic que conservarà el seu valor.
+Aquests components no són excloents. Un jugador pot comprar un {{< cardname "Underground Sea|3ED" >}} perquè la necessita per jugar a Legacy i, al mateix temps, perquè considera que està adquirint una peça de la història de Magic que conservarà el seu valor.
 
 Com que aquests components poden coexistir, la doble naturalesa del joc ajuda a explicar per què el preu d'algunes cartes es manté elevat fins i tot quan disminueix la seva rellevància competitiva.
 
@@ -55,7 +55,7 @@ Els autors van estimar que les reimpressions analitzades havien reduït un 34% e
 
 Ara bé, conèixer l'oferta total d'una carta tampoc és suficient per entendre el seu preu.
 
-Una {{< cardname "Underground Sea|3ED" >}} que fa vint anys que forma part d'una col·lecció privada existeix, però no contribueix a l'oferta disponible si el seu propietari no té cap intenció de vendre-la.
+Un {{< cardname "Underground Sea|3ED" >}} que fa vint anys que forma part d'una col·lecció privada existeix, però no contribueix a l'oferta disponible si el seu propietari no té cap intenció de vendre-la.
 
 Per això, l'oferta que observem a Cardmarket és només una fracció de totes les còpies existents.
 
