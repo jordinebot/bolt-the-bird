@@ -86,7 +86,7 @@ Aquesta és una de les dificultats de valorar objectes de col·leccionisme. Un a
 
 Una baixa volatilitat dels preus pot ser conseqüència d'una baixa liquiditat. És a dir, una carta pot semblar estable en un gràfic de preus no perquè el mercat hagi arribat a un consens sòlid sobre el seu valor, sinó perquè simplement hi ha poques transaccions que permetin actualitzar-lo.
 
-{{< figure src="illusion-of-stability.ca.png" alt="Exemple conceptual de preus observats amb transaccions freqüents i escasses; els trams sense vendes no són noves observacions." caption="Exemple hipotètic: l'absència de transaccions pot donar una sensació de falsa estabilitat." >}}
+{{< figure src="illusion-of-stability.ca.ca.webp" alt="Exemple conceptual de preus observats amb transaccions freqüents i escasses; els trams sense vendes no són noves observacions." caption="Exemple hipotètic: l'absència de transaccions pot donar una sensació de falsa estabilitat." >}}
 
 ## El preu que demanem i el preu que paguem
 
@@ -101,7 +101,7 @@ Utilitza {{< cardname "Moat|LEG" >}}, de Legends, amb les següents dades d'exem
 | Market Price  | $354.66 |
 | Listed Median | $654.72 |
 
-{{< figure src="market-price-vs-listed-median.ca.png" alt="Moat: Market Price de 354,66 dòlars i Listed Median de 654,72 dòlars." caption="Font: exemple històric de la documentació de TCGplayer, no cotitzacions actuals." >}}
+{{< figure src="market-price-vs-listed-median.ca.ca.webp" alt="Moat: Market Price de 354,66 dòlars i Listed Median de 654,72 dòlars." caption="Font: exemple històric de la documentació de TCGplayer, no cotitzacions actuals." >}}
 
 Mentre que el Market Price es calcula a partir de compravendes recents, el Listed Median representa la mediana dels preus de les còpies anunciades.
 
@@ -139,7 +139,7 @@ Però ningú ha pagat encara 260 euros per la carta.
 
 De fet, si els tres propietaris de les còpies més barates simplement haguessin retirat els seus anuncis, hauríem observat exactament la mateixa variació del preu mínim sense que s'hagués produït cap operació de compravenda.
 
-{{< figure src="anatomy-of-a-price-spike.ca.png" alt="Les tres ofertes de 200, 210 i 220 euros desapareixen i el mínim anunciat passa a 260 euros, un 30% més." caption="Exemple hipotètic de la variació del preu mínim anunciat." >}}
+{{< figure src="anatomy-of-a-price-spike.ca.ca.webp" alt="Les tres ofertes de 200, 210 i 220 euros desapareixen i el mínim anunciat passa a 260 euros, un 30% més." caption="Exemple hipotètic de la variació del preu mínim anunciat." >}}
 
 Aquest exemple il·lustra un concepte conegut com a profunditat de mercat (_market depth_): la quantitat de productes disponibles a diferents nivells de preu.
 
@@ -173,6 +173,18 @@ Des del juny de 2024, [Cardmarket ofereix públicament la seva guia de preus](ht
 
 Aquesta iniciativa facilita enormement l'anàlisi de l'evolució dels preus de les cartes. Però la guia no inclou una dada fonamental per interpretar-los: el volum de vendes que sustenta els diferents indicadors.
 
+La diferència es veu bé si comparem què mostren les dues plataformes per a una mateixa carta, {{< cardname "Underground Sea|3ED" >}}. TCGplayer presenta diversos indicadors alhora: el Market Price, l'última venda, el Listed Median, l'estoc actual i, en la vista de tres mesos, el nombre total de còpies venudes. En aquesta captura, per exemple, indica 18 vendes en tres mesos, tot i que no calcula la mitjana de vendes diàries.
+
+{{< figure src="underground-sea-price-points-tgcplayer.ca.webp" alt="TCGplayer mostra per a Underground Sea el Market Price, l'última venda, el Listed Median, la quantitat i els venedors actuals, i el total de vendes dels darrers tres mesos." caption="TCGplayer: diversos indicadors de preu i 18 còpies venudes en tres mesos; la mitjana diària de vendes no està disponible." >}}
+
+També ofereix un gràfic de l'evolució del Market Price amb les vendes al llarg del període. Això permet veure alhora com canvia el preu i quan hi ha hagut operacions.
+
+{{< figure src="underground-sea-market-price-history-tcgplayer.ca.webp" alt="Gràfic de TCGplayer amb l'evolució del Market Price d'Underground Sea durant tres mesos i les vendes assenyalades al llarg del temps." caption="TCGplayer: evolució del Market Price i nombre d'articles venuts durant els darrers tres mesos." >}}
+
+La fitxa de Cardmarket també ofereix dades útils: en aquesta captura mostra 181 còpies disponibles, el preu mínim, el Price Trend, mitjanes de 1, 7 i 30 dies i un gràfic del preu mitjà de venda. Però no hi apareix el volum de vendes que hi ha darrere d'aquestes mitjanes. Per avaluar la solidesa d'un indicador, aquesta diferència d'informació és important.
+
+{{< figure src="underground-sea-info-cardmarket.ca.webp" alt="Fitxa de Cardmarket per a Underground Sea amb la raresa, les reimpressions, les còpies disponibles, el preu mínim, el Price Trend, les mitjanes i el gràfic del preu mitjà de venda." caption="Cardmarket: la fitxa mostra l'oferta i diversos indicadors de preu, però no el volum de vendes que els sustenta." >}}
+
 Una mitjana de 700 euros calculada a partir de dues compravendes no té la mateixa solidesa que una mitjana de 700 euros calculada a partir de dues-centes.
 
 No obstant això, les dues poden acabar representades exactament de la mateixa manera en una aplicació de seguiment de preus.
@@ -200,22 +212,6 @@ Des del punt de vista del propietari, els 450 euros podrien representar el valor
 En un mercat poc líquid, el valor d'una carta està inevitablement relacionat amb el temps que estem disposats a esperar per vendre-la.
 
 Potser seria més apropiat parlar d'un interval de valor que no pas d'una única xifra.
-
-## Un mercat global que no és tan global
-
-La qüestió es complica encara més quan comparem els preus entre diferents regions del món.
-
-Una mateixa carta pot tenir preus substancialment diferents a Europa, als Estats Units i al Japó.
-
-Les preferències dels jugadors, la popularitat relativa dels formats, els costos d'importació, els tipus de canvi i les característiques de cada plataforma poden contribuir a aquestes divergències.
-
-En un [reportatge publicat a WIRED el 2020](https://www.wired.com/story/the-stockbrokers-of-magic-the-gathering-play-for-keeps/), es documentava l'activitat de comerciants que aprofitaven les diferències de preus entre mercats internacionals de Magic.
-
-Aquesta pràctica, coneguda en economia com a arbitratge, posa de manifest que el valor comercial d'una carta també pot dependre del lloc on es compra i es ven.
-
-Si una carta té preus diferents a cadascun d'aquests mercats, té sentit parlar d'un únic preu global?
-
-És una pregunta que mereix una investigació pròpia i que explorarem amb més profunditat en un futur article.
 
 ## La il·lusió del preu de mercat
 
