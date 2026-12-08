@@ -110,7 +110,7 @@ Si algú compra les tres còpies més econòmiques, el preu mínim disponible pa
 
 Aquest exemple il·lustra un concepte conegut com a profunditat de mercat (_market depth_): la quantitat de productes disponibles a diferents nivells de preu.
 
-En un mercat profund, comprar unes poques còpies té poc impacte sobre el preu disponible; en un de poc profund, la mateixa operació pot alterar-lo significativament. Això ajuda a entendre per què els _buyouts_ —compres massives de còpies d'una carta— poden tenir un efecte tan visible sobre els preus anunciats.
+En un mercat profund, comprar unes poques còpies té poc impacte sobre el preu disponible; en un de poc profund, la mateixa operació pot alterar-lo significativament. Això ajuda a entendre per què els _buyouts_ (compres massives de còpies d'una carta) poden tenir un efecte tan visible sobre els preus anunciats.
 
 La digitalització ha facilitat aquestes operacions: plataformes com Cardmarket donen accés a milers de venedors i permeten concentrar moltes compres en poc temps. La relació entre comerç electrònic i especulació és precisament el tema del treball publicat el 2019, [El e-commerce como catalizador de la especulación en bienes tangibles de colección: El caso de Cardmarket y las cartas Magic](https://produccioncientifica.ucm.es/documentos/63c512ac027a544b437cd19d?lang=en). Amb tot, que pugi el preu mínim disponible no vol dir necessàriament que la carta s'hagi revaloritzat de manera consolidada; per saber si l'augment és sostenible, cal observar les compravendes posteriors.
 

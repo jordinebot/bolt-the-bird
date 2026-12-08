@@ -111,7 +111,7 @@ If someone buys the three cheapest copies, the lowest available price automatica
 
 This example illustrates a concept known as _market depth_: the quantity of products available at different price levels.
 
-In a deep market, buying a few copies has little effect on the available price; in a shallow one, the same purchase can alter it significantly. This helps explain why buyouts—mass purchases of copies of a particular card—can have such a visible effect on listed prices.
+In a deep market, buying a few copies has little effect on the available price; in a shallow one, the same purchase can alter it significantly. This helps explain why buyouts (mass purchases of copies of a particular card) can have such a visible effect on listed prices.
 
 Digitization has made these transactions easier: platforms such as Cardmarket provide access to thousands of sellers and make it possible to concentrate many purchases into a short period. This relationship between e-commerce and speculation is the subject of the 2019 paper [E-commerce as a catalyst for speculation in tangible collectible goods: The case of Cardmarket and Magic cards](https://produccioncientifica.ucm.es/documentos/63c512ac027a544b437cd19d?lang=en). Still, a higher lowest listing does not necessarily mean the card has been sustainably revalued; to judge whether the increase will last, we need to see what happens in subsequent sales.
 
