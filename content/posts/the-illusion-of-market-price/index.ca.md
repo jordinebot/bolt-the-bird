@@ -9,7 +9,7 @@ draft: true
 aiTranslated: false
 ---
 
-Quan volem saber quant val una carta de Magic, habitualment consultem Cardmarket, TCGplayer o alguna de les moltes aplicacions que utilitzen les dades d'aquestes plataformes. En qüestió de segons obtenim una resposta, sovint amb una precisió de dos decimals.
+Quan volem saber quant val una carta de Magic, habitualment consultem Cardmarket, TCGplayer o alguna de les moltes aplicacions que utilitzen les dades d'aquestes plataformes.
 
 Hem normalitzat tant aquest procés que rarament ens qüestionem què representa exactament aquella xifra. Si Cardmarket ens diu que una {{< cardname "Underground Sea|3ED" >}} val 700 euros, assumim que aquest és el seu valor de mercat.
 
@@ -19,7 +19,7 @@ Darrere d'aquestes preguntes aparentment senzilles s'amaga una realitat econòmi
 
 ## Un joc i un objecte de col·lecció
 
-Magic: The Gathering té una particularitat que el diferencia de molts altres mercats de col·leccionisme: els objectes que es col·leccionen tenen, al mateix temps, una utilitat pràctica.
+Magic: The Gathering té una particularitat (almenys fins a dia d'avui, però aquesta és una altra història...) que el diferencia de molts altres mercats de col·leccionisme: els objectes que es col·leccionen tenen, al mateix temps, una utilitat pràctica.
 
 Una carta pot ser desitjada perquè permet construir una baralla competitiva, perquè és una peça històrica del joc, perquè té una il·lustració especialment apreciada o, senzillament, perquè el seu propietari espera que augmenti de valor amb el temps.
 
@@ -27,7 +27,7 @@ Pensem, per exemple, en tres cartes: {{< cardname "Force of Will|ALL" >}}, {{< c
 
 {{< combo "Force of Will|ALL" "Juzám Djinn|ARN" "Black Lotus|LEA" >}}
 
-La primera és una de les cartes més emblemàtiques de Legacy. La segona conserva un important atractiu històric malgrat haver perdut bona part de la seva rellevància competitiva. La tercera és, probablement, l'objecte de col·leccionisme més icònic de la història de Magic.
+La primera és una de les cartes més emblemàtiques de Legacy. La segona conserva un important atractiu històric malgrat haver perdut la seva rellevància competitiva. La tercera és, probablement, l'objecte de col·leccionisme més icònic de la història de Magic.
 
 Les motivacions per adquirir cadascuna d'aquestes cartes poden ser molt diferents.
 
@@ -38,7 +38,7 @@ Podem identificar, com a mínim, quatre components que contribueixen al valor d'
 - **Valor emocional:** la nostàlgia i el vincle personal amb la història del joc.
 - **Valor especulatiu:** l'expectativa que el seu preu augmenti en el futur.
 
-Aquests components no són excloents. Un jugador pot comprar una Underground Sea perquè la necessita per jugar a Legacy i, al mateix temps, perquè considera que està adquirint una peça de la història de Magic que conservarà el seu valor.
+Aquests components no són excloents. Un jugador pot comprar una {{< cardname "Underground Sea|3ED" >}} perquè la necessita per jugar a Legacy i, al mateix temps, perquè considera que està adquirint una peça de la història de Magic que conservarà el seu valor.
 
 Aquesta doble naturalesa del joc ajuda a explicar per què el preu d'algunes cartes pot mantenir-se elevat fins i tot quan la seva rellevància competitiva disminueix.
 
@@ -48,9 +48,7 @@ La teoria econòmica ens diu que el preu d'un producte està condicionat per l'o
 
 Magic no és una excepció. Quan una nova baralla esdevé popular, augmenta la demanda de les cartes que la componen. Quan Wizards of the Coast reimprimeix una carta, n'incrementa l'oferta. Quan una carta és prohibida en un format, pot perdre una part important de la seva demanda.
 
-Aquests mecanismes són fàcilment observables en el dia a dia del joc.
-
-Però Magic també presenta una particularitat: la Reserved List.
+Aquests mecanismes són fàcilment observables en el dia a dia del joc. Però Magic també presenta una particularitat: la [Reserved List]({{< relref "/posts/reserved-list/" >}}).
 
 Mitjançant la seva [política oficial de reimpressions](https://magic.wizards.com/en/news/announcements/official-reprint-policy), Wizards of the Coast es compromet a no tornar a imprimir determinades cartes en una forma funcionalment equivalent i legal per al joc en torneigs.
 
@@ -64,7 +62,7 @@ Aquesta estimació no significa que qualsevol reimpressió faci caure automàtic
 
 Ara bé, conèixer l'oferta total d'una carta tampoc és suficient per entendre el seu preu.
 
-Una Underground Sea que fa vint anys que forma part d'una col·lecció privada existeix, però no contribueix a l'oferta disponible si el seu propietari no té cap intenció de vendre-la.
+Una {{< cardname "Underground Sea|3ED" >}} que fa vint anys que forma part d'una col·lecció privada existeix, però no contribueix a l'oferta disponible si el seu propietari no té cap intenció de vendre-la.
 
 L'oferta que observem a Cardmarket és només una fracció de totes les còpies que existeixen.
 
@@ -88,9 +86,7 @@ Aquesta és una de les dificultats de valorar objectes de col·leccionisme. Un a
 
 Una baixa volatilitat dels preus pot ser conseqüència d'una baixa liquiditat. És a dir, una carta pot semblar estable en un gràfic de preus no perquè el mercat hagi arribat a un consens sòlid sobre el seu valor, sinó perquè simplement hi ha poques transaccions que permetin actualitzar-lo.
 
-![Exemple conceptual de preus observats amb transaccions freqüents i escasses; els trams sense vendes no són noves observacions.](illusion-of-stability.png)
-
-_Exemple hipotètic: l'absència de transaccions pot donar una sensació de falsa estabilitat._
+{{< figure src="illusion-of-stability.ca.png" alt="Exemple conceptual de preus observats amb transaccions freqüents i escasses; els trams sense vendes no són noves observacions." caption="Exemple hipotètic: l'absència de transaccions pot donar una sensació de falsa estabilitat." >}}
 
 ## El preu que demanem i el preu que paguem
 
@@ -100,14 +96,12 @@ La mateixa TCGplayer ofereix un exemple extraordinàriament il·lustratiu a la s
 
 Utilitza {{< cardname "Moat|LEG" >}}, de Legends, amb les següents dades d'exemple:
 
-| Indicador | Preu |
-|---|---:|
-| Market Price | $354.66 |
+| Indicador     |    Preu |
+| ------------- | ------: |
+| Market Price  | $354.66 |
 | Listed Median | $654.72 |
 
-![Moat: Market Price de 354,66 dòlars i Listed Median de 654,72 dòlars.](market-price-vs-listed-median.png)
-
-_Font: exemple històric de la documentació de TCGplayer, no cotitzacions actuals._
+{{< figure src="market-price-vs-listed-median.ca.png" alt="Moat: Market Price de 354,66 dòlars i Listed Median de 654,72 dòlars." caption="Font: exemple històric de la documentació de TCGplayer, no cotitzacions actuals." >}}
 
 Mentre que el Market Price es calcula a partir de compravendes recents, el Listed Median representa la mediana dels preus de les còpies anunciades.
 
@@ -128,14 +122,14 @@ Aquest fenomen és especialment rellevant en cartes antigues amb poques còpies 
 Imaginem ara una carta de la Reserved List amb set còpies disponibles en una plataforma de compravenda:
 
 | Còpia | Preu anunciat |
-|---|---:|
-| 1 | 200 € |
-| 2 | 210 € |
-| 3 | 220 € |
-| 4 | 260 € |
-| 5 | 300 € |
-| 6 | 350 € |
-| 7 | 400 € |
+| ----- | ------------: |
+| 1     |         200 € |
+| 2     |         210 € |
+| 3     |         220 € |
+| 4     |         260 € |
+| 5     |         300 € |
+| 6     |         350 € |
+| 7     |         400 € |
 
 Si algú compra les tres còpies més econòmiques, el preu mínim disponible passa automàticament de 200 a 260 euros.
 
@@ -143,11 +137,9 @@ Un increment del 30%.
 
 Però ningú ha pagat encara 260 euros per la carta.
 
-De fet, si els tres propietaris simplement haguessin retirat els seus anuncis, hauríem observat exactament la mateixa variació del preu mínim sense que s'hagués produït cap compravenda.
+De fet, si els tres propietaris de les còpies més barates simplement haguessin retirat els seus anuncis, hauríem observat exactament la mateixa variació del preu mínim sense que s'hagués produït cap operació de compravenda.
 
-![Les tres ofertes de 200, 210 i 220 euros desapareixen i el mínim anunciat passa a 260 euros, un 30% més.](anatomy-of-a-price-spike.png)
-
-_Exemple hipotètic de la variació del preu mínim anunciat._
+{{< figure src="anatomy-of-a-price-spike.ca.png" alt="Les tres ofertes de 200, 210 i 220 euros desapareixen i el mínim anunciat passa a 260 euros, un 30% més." caption="Exemple hipotètic de la variació del preu mínim anunciat." >}}
 
 Aquest exemple il·lustra un concepte conegut com a profunditat de mercat (_market depth_): la quantitat de productes disponibles a diferents nivells de preu.
 
