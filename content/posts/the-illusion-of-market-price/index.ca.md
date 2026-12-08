@@ -86,7 +86,7 @@ Aquesta és una de les dificultats de valorar objectes de col·leccionisme. Un a
 
 Una baixa volatilitat dels preus pot ser conseqüència d'una baixa liquiditat. És a dir, una carta pot semblar estable en un gràfic de preus no perquè el mercat hagi arribat a un consens sòlid sobre el seu valor, sinó perquè simplement hi ha poques transaccions que permetin actualitzar-lo.
 
-{{< figure src="illusion-of-stability.ca.ca.webp" alt="Exemple conceptual de preus observats amb transaccions freqüents i escasses; els trams sense vendes no són noves observacions." caption="Exemple hipotètic: l'absència de transaccions pot donar una sensació de falsa estabilitat." >}}
+{{< figure src="illusion-of-stability.ca.png" alt="Exemple conceptual de preus observats amb transaccions freqüents i escasses; els trams sense vendes no són noves observacions." caption="Exemple hipotètic: l'absència de transaccions pot donar una sensació de falsa estabilitat." >}}
 
 ## El preu que demanem i el preu que paguem
 
@@ -101,7 +101,7 @@ Utilitza {{< cardname "Moat|LEG" >}}, de Legends, amb les següents dades d'exem
 | Market Price  | $354.66 |
 | Listed Median | $654.72 |
 
-{{< figure src="market-price-vs-listed-median.ca.ca.webp" alt="Moat: Market Price de 354,66 dòlars i Listed Median de 654,72 dòlars." caption="Font: exemple històric de la documentació de TCGplayer, no cotitzacions actuals." >}}
+{{< figure src="market-price-vs-listed-median.ca.png" alt="Moat: Market Price de 354,66 dòlars i Listed Median de 654,72 dòlars." caption="Font: exemple històric de la documentació de TCGplayer, no cotitzacions actuals." >}}
 
 Mentre que el Market Price es calcula a partir de compravendes recents, el Listed Median representa la mediana dels preus de les còpies anunciades.
 
@@ -139,7 +139,7 @@ Però ningú ha pagat encara 260 euros per la carta.
 
 De fet, si els tres propietaris de les còpies més barates simplement haguessin retirat els seus anuncis, hauríem observat exactament la mateixa variació del preu mínim sense que s'hagués produït cap operació de compravenda.
 
-{{< figure src="anatomy-of-a-price-spike.ca.ca.webp" alt="Les tres ofertes de 200, 210 i 220 euros desapareixen i el mínim anunciat passa a 260 euros, un 30% més." caption="Exemple hipotètic de la variació del preu mínim anunciat." >}}
+{{< figure src="anatomy-of-a-price-spike.ca.png" alt="Les tres ofertes de 200, 210 i 220 euros desapareixen i el mínim anunciat passa a 260 euros, un 30% més." caption="Exemple hipotètic de la variació del preu mínim anunciat." >}}
 
 Aquest exemple il·lustra un concepte conegut com a profunditat de mercat (_market depth_): la quantitat de productes disponibles a diferents nivells de preu.
 
@@ -157,17 +157,7 @@ Per saber si aquesta revalorització és sostenible, necessitem observar què pa
 
 ## Quantes cartes es venen realment?
 
-Fa poc em vaig fixar en el nombre de còpies de Force of Will disponibles a Cardmarket.
-
-Un dia n'hi havia 915. L'endemà, 891.
-
-Una disminució de 24 còpies.
-
-La interpretació més immediata seria pensar que durant aquell període s'havien venut 24 cartes. Però no tenim cap manera de saber-ho a partir d'aquestes dues xifres.
-
-Potser se'n van vendre 24. Potser alguns venedors van retirar els seus anuncis. O potser se'n van vendre 100 i, durant el mateix període, es van posar a la venda 76 còpies noves.
-
-Totes aquestes situacions donarien lloc al mateix resultat observable.
+Fa poc em vaig fixar en el nombre de còpies de {{< cardname "Force of Will" >}} disponibles a Cardmarket. Un dia n'hi havia 915. L'endemà, 891. Una disminució de 24 còpies. La interpretació més immediata seria pensar que durant aquell període s'havien venut 24 cartes. Però no tenim cap manera de saber-ho a partir d'aquestes dues xifres. Potser se'n van vendre 24. Potser alguns venedors van retirar els seus anuncis. O potser se'n van vendre 100 i, durant el mateix període, es van posar a la venda 76 còpies noves. Totes aquestes situacions donarien lloc al mateix resultat observable.
 
 Des del juny de 2024, [Cardmarket ofereix públicament la seva guia de preus](https://news.cardmarket.com/en/Magic/were-making-the-price-guide-and-product-catalogue-available-for-download), actualitzada diàriament i disponible en un format descarregable.
 
