@@ -49,6 +49,7 @@ title = "Bolt the Bird!"
     [languages.en.params]
       description = "Magic: The Gathering draft logs, Arena runs, deck notes, and tournament reports."
       [languages.en.params.footer]
+        tagline = "always (at) bolt-the-bird (dot) com"
         # Optional legal copy rendered by Leyline in the global footer.
         [languages.en.params.footer.fanContentDisclaimer]
           text = "Bolt the Bird! is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC."
@@ -77,11 +78,11 @@ title = "Bolt the Bird!"
       weight = 40
 
     [[languages.en.menus.footer]]
-      name = "Email"
-      url  = "mailto:always@bolt-the-bird.com"
+      name = "Instagram"
+      url  = "https://www.instagram.com/jordi_mtg/"
       weight = 10
       [languages.en.menus.footer.params]
-        icon = "mail"
+        icon = "instagram"
     [[languages.en.menus.footer]]
       name = "GitHub"
       url  = "https://github.com/jordinebot/bolt-the-bird"
@@ -105,6 +106,7 @@ title = "Bolt the Bird!"
       blogTitle = "Bolt the Bird!"
       pageTitle = "Bolt the Bird! | Un blog personal sobre Magic: The Gathering"
       [languages.ca.params.footer]
+        tagline = "always (at) bolt-the-bird (dot) com"
         # Còpia legal opcional renderitzada per Leyline al footer global.
         [languages.ca.params.footer.fanContentDisclaimer]
           text = "Bolt the Bird és contingut no oficial creat per fans i permès segons la Fan Content Policy. No està aprovat ni avalat per Wizards. Part dels materials utilitzats són propietat de Wizards of the Coast. © Wizards of the Coast LLC."
@@ -133,11 +135,11 @@ title = "Bolt the Bird!"
       weight = 40
 
     [[languages.ca.menus.footer]]
-      name = "Email"
-      url  = "mailto:always@bolt-the-bird.com"
+      name = "Instagram"
+      url  = "https://www.instagram.com/jordi_mtg/"
       weight = 10
       [languages.ca.menus.footer.params]
-        icon = "mail"
+        icon = "instagram"
     [[languages.ca.menus.footer]]
       name = "GitHub"
       url  = "https://github.com/jordinebot/bolt-the-bird"

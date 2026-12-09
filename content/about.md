@@ -17,4 +17,4 @@ Recently, I got into Modern and I even played my first tournament in many years!
 ---
 
 **Contact**  
-always@bolt-the-bird.com
+always (at) bolt-the-bird (dot) com

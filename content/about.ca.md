@@ -17,4 +17,4 @@ Darrerament, he començat a jugar Modern i fins i tot he disputat el meu primer 
 ---
 
 **Contacte**  
-always@bolt-the-bird.com
+always (at) bolt-the-bird (dot) com
