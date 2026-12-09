@@ -78,6 +78,12 @@ title = "Bolt the Bird!"
       weight = 40
 
     [[languages.en.menus.footer]]
+      name = "Instagram"
+      url  = "https://www.instagram.com/jordi_mtg/"
+      weight = 10
+      [languages.en.menus.footer.params]
+        icon = "instagram"
+    [[languages.en.menus.footer]]
       name = "GitHub"
       url  = "https://github.com/jordinebot/bolt-the-bird"
       weight = 20
@@ -128,6 +134,12 @@ title = "Bolt the Bird!"
       url  = "/ca/about/"
       weight = 40
 
+    [[languages.ca.menus.footer]]
+      name = "Instagram"
+      url  = "https://www.instagram.com/jordi_mtg/"
+      weight = 10
+      [languages.ca.menus.footer.params]
+        icon = "instagram"
     [[languages.ca.menus.footer]]
       name = "GitHub"
       url  = "https://github.com/jordinebot/bolt-the-bird"
