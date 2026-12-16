@@ -63,7 +63,11 @@ Bolt the Bird! ha estat, sens dubte, una de les grans sorpreses d'aquest 2026. E
 
 ### Jugar més tornejos en paper
 
-*Nota: buscar més oportunitats per jugar Modern en paper i incorporar també tornejos de Pauper.*
+Jugar a Magic en persona és, de llarg, la meva manera preferida de gaudir del joc, i tinc la sort de poder-ho fer pràcticament cada setmana amb els amics, de manera casual. De fet, aquest 2026 he jugat un total de 177 partides, amb un percentatge de victòries del 59,9 %.
+
+Però també he descobert que jugar de manera competitiva en tornejos és una cosa que m'atrau molt i amb la qual m'ho passo molt bé, tot i que encara ho he fet en poques ocasions. Un dels meus reptes per al 2027 és, doncs, participar en més tornejos, principalment de Modern i de Pauper, dos formats en què ja disposo de baralles competitives (més d'una, en el cas de Pauper).
+
+M'agradaria anar trobant petits tornejos al llarg de l'any a Manresa i rodalia i, per què no, participar també en algun esdeveniment internacional similar al Relic Fest. Si finalment no hi ha edició el 2027, serà qüestió de buscar alguna alternativa.
 
 ### Prioritzar staples polivalents de Modern
 
