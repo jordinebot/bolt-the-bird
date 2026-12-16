@@ -81,7 +81,13 @@ Com a anècdota, en una d'aquestes compres a Cardmarket m'he trobat per primera 
 
 ### Arribar a Mythic en Limited sense perdre l'equilibri
 
-*Nota: plantejar Mythic com un objectiu de millora, no com una excusa per jugar més hores a Arena. Mantenir una relació saludable amb el joc.*
+De cara al 2027, vull continuar jugant a l'Arena amb certa regularitat, com he fet aquest any, i continuar millorant en Draft. Crec que és una bona manera de convertir-me en un millor jugador de Magic en general i, a més, em permet conèixer amb molta més profunditat les expansions que van sortint, les seves cartes i les interaccions entre elles. També és interessant veure com una carta que pot ser molt bona en Limited pot resultar pràcticament injugable en Constructed, i viceversa. Un bon exemple d'això és {{< cardname "Anthropological Mission|TRK" >}}, de Star Trek.
+
+I ja que em proposo continuar jugant, m'agradaria ser capaç de superar aquell [mur de Platinum](/ca/posts/the-platinum-wall) sobre el qual vaig escriure fa uns mesos i, per què no, arribar a Mythic en Limited per primera vegada. Això sí, sense perdre l'equilibri que he aconseguit trobar aquest any: l'objectiu és jugar millor, no necessàriament jugar més.
+
+Fins ara he fet servir el Companion d'[Untapped.gg](https://mtga.untapped.gg/companion) com a ajuda a l'hora de fer Drafts. Crec que és una eina útil, sobretot perquè em permet avaluar les cartes més ràpidament. Però cada cop més sovint acabo triant una carta que conec bé o que sé que té sinergies amb les que ja he triat, independentment de la puntuació que li assigna el Companion.
+
+A mesura que vagi millorant, també m'agradaria provar de fer alguns Drafts sense el Companion activat i veure com me'n surto. Quan veig jugadors de referència com en Paul Cheon fent Drafts sense aquesta mena d'ajudes, penso que també estaria bé anar guanyant autonomia en aquest aspecte.
 
 ### Viure un altre esdeveniment internacional
 
