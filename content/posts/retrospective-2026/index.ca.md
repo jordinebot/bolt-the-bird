@@ -17,7 +17,13 @@ El 2026 ha estat l'any en què he apostat una mica més per aquesta afició. Hi 
 
 ### Construir una Domain Zoo competitiva
 
-*Nota: explicar el procés de passar de tenir ganes de jugar l'arquetip a preparar una llista competitiva. Quines decisions, canvis i cartes han estat més importants? Afegir-hi exemples concrets i què ha ensenyat el procés.*
+Després de passar-m'ho tan bé al Relic Fest del 2025, de seguida vaig tenir clar que hi volia tornar el 2026. Aquesta vegada, però, em vaig proposar fer-ho amb una baralla competitiva. Vaig començar a mirar quines baralles es jugaven al metagame de Modern i les tres opcions que més em vaig plantejar van ser Goryo's Vengeance, Esper Blink i Domain Zoo.
+
+Al final em vaig decantar per Domain Zoo. No sé ben bé per què, però és un arquetip que sempre m'ha cridat l'atenció. M'agrada molt la mecànica de *domain*, que et permet obtenir beneficis en funció del nombre de tipus de terra bàsica que controles. Suposo que tinc una certa debilitat per les baralles de quatre o cinc colors. A més, si deixem de banda la base de manà, que és una part important del cost de moltes baralles multicolor de Modern, Domain Zoo no és una baralla excessivament cara. Algunes de les cartes més cares són {{< cardname "Ragavan, Nimble Pilferer" >}} i, en la versió que vaig acabar construint després de la prohibició de Phlage, {{< cardname "Quantum Riddler" >}}.
+
+Un cop presa la decisió, vaig anar destinant una part del meu pressupost de Magic a comprar les cartes que em faltaven al llarg de l'any. Malauradament, vaig comprar les quatre còpies de {{< cardname "Phlage, Titan of Fire's Fury" >}} abans que el prohibissin a Modern. Això em va obligar a replantejar-me quina versió de la baralla volia jugar. Vaig tenir força dubtes perquè {{< cardname "Psychic Frog" >}} és una carta que m'agrada molt, però finalment em vaig decantar per la versió amb {{< cardname "Phelia, Exuberant Shepherd" >}} i crec que va ser una bona decisió.
+
+Ara estic molt content de tenir aquesta baralla i tinc moltes ganes de trobar més ocasions per jugar-la.
 
 ### Tornar al Relic Fest
 
