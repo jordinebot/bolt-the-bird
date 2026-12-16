@@ -49,7 +49,15 @@ En definitiva, una de les coses que més valoro d'aquest 2026 és haver aconsegu
 
 ### Set mesos de Bolt the Bird!
 
-*Nota: el blog va començar al maig; fer balanç dels primers set mesos. Què ha aportat mantenir-lo, quins posts han estat més especials i què ha costat més? Esmentar eines pròpies o aprenentatges tècnics només si hi ha exemples concrets que valgui la pena explicar.*
+El naixement de Bolt the Bird! va ser una cosa força fortuïta. Quan vaig tornar del Relic Fest del 2025, vaig escriure una crònica del torneig perquè la llegissin els amics amb qui jugo a Magic els dissabtes. Com que no tenia cap blog, la vaig publicar en format Markdown en un *gist* privat a GitHub. A partir d'aquell moment em va anar ballant pel cap la idea de crear un blog sobre Magic, tot i que, si he de dir la veritat, no tenia gaires esperances que el projecte acabés tenint gaire contingut.
+
+Però em vaig engrescar força amb la part tècnica del projecte. Tal com explicava al [post de presentació del blog](/ca/posts/new-blog), vaig crear el meu propi *theme* per a [Hugo](https://gohugo.io/), [Leyline](https://github.com/jordinebot/hugo-leyline), i un [mòdul de shortcodes específics per a Magic](https://github.com/jordinebot/hugo-mtg-shortcodes). Volia tenir un blog estàtic que em permetés mostrar cartes, símbols de manà i altres elements del joc de manera senzilla, fer-m'ho tot al meu gust i, a més, publicar sense que em costés diners. I ho vaig poder posar en marxa en bona part gràcies a la intel·ligència artificial. Tot i que soc programador, la IA facilita molt aquest tipus de projectes.
+
+El que més m'ha sorprès, però, és que he trobat la manera d'anar publicant articles amb força constància. Un cop més, la IA m'ha ajudat molt a fer-ho: puc dictar les meves idees, generar esborranys, reescriure'ls i polir els textos. També em facilita traduir els articles a l'anglès, perquè des del principi volia que el blog estigués disponible, com a mínim, en català i en anglès.
+
+I, tot i que soc conscient que és un tema controvertit, també m'agrada utilitzar la IA per crear o modificar les imatges de portada dels articles. Donar una mica de color i de gràcia al blog fa que a mi mateix em vinguin més ganes d'escriure-hi.
+
+Bolt the Bird! ha estat, sens dubte, una de les grans sorpreses d'aquest 2026. Estic molt content d'haver tirat endavant el projecte i espero que tingui continuïtat durant molts anys.
 
 ## Reptes per al 2027
 
