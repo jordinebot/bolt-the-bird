@@ -71,7 +71,13 @@ M'agradaria anar trobant petits tornejos al llarg de l'any a Manresa i rodalia i
 
 ### Prioritzar staples polivalents de Modern
 
-*Nota: canviar el criteri de compra: invertir en cartes útils en diversos arquetips abans de muntar baralles casuals per un capritx puntual.*
+Magic és un joc car. Probablement absurdament car, especialment quan expliques a algú que no està familiaritzat amb aquest món el que arribem a pagar per un tros de cartró.
+
+Una cosa que he començat a fer durant els últims mesos és canviar la manera com destino el meu pressupost de Magic. En comptes de continuar construint baralles casuals que jugaré uns quants dissabtes amb els amics i poca cosa més (ja en tinc 27!), he començat a prioritzar la compra de *staples* de Modern.
+
+A banda de Domain Zoo, hi ha altres baralles del format que em criden molt l'atenció, com Saheeli Combo, les variants de control de quatre colors amb {{< cardname "Keruga, the Macrosage" "Keruga" >}}, o les baralles Dimir i Esper Midrange. Moltes comparteixen elements de la base de manà, com les *fetchlands*, o cartes com {{< cardname "Solitude" >}}, {{< cardname "Omnath, Locus of Creation" "Omnath" >}}, {{< cardname "Teferi, Time Raveler" "Teferi" >}} i {{< cardname "Orcish Bowmasters" >}}. La idea és anar adquirint aquestes cartes de mica en mica, de manera que, si algun dia em canso de jugar Domain Zoo o el metagame canvia, em sigui molt més fàcil construir una altra baralla competitiva sense haver de començar de zero.
+
+Com a anècdota, en una d'aquestes compres a Cardmarket m'he trobat per primera vegada amb una carta presumptament falsificada. El cas encara està en procés d'investigació i espero poder-ne escriure un post durant les properes setmanes, quan tot s'hagi aclarit.
 
 ### Arribar a Mythic en Limited sense perdre l'equilibri
 
