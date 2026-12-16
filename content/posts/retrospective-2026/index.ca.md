@@ -27,7 +27,13 @@ Ara estic molt content de tenir aquesta baralla i tinc moltes ganes de trobar m�
 
 ### Tornar al Relic Fest
 
-*Nota: recordar la tornada a Tolosa i comparar l'experiència amb la de l'any anterior. Dada verificada: quart lloc al torneig principal de Modern, amb un balanç de 6-1 en enfrontaments. Desenvolupar què va significar aconseguir aquest primer Top 8 important, les rondes o moments que més es recorden i com es va viure el resultat.*
+Probablement, la fita més important del meu any de Magic ha estat la tornada al Relic Fest de Tolosa, el cap de setmana del 31 d'octubre i l'1 de novembre. Hi vaig jugar la versió de Domain Zoo amb {{< cardname "Phelia, Exuberant Shepherd" "Phelia" >}} i {{< cardname "Quantum Riddler" >}}. No m'estendré gaire sobre com va anar el torneig perquè ja en vaig publicar una [crònica força detallada](/ca/posts/relic-fest-2026) al blog.
+
+Més enllà del resultat, estic especialment content de com vaig jugar. Òbviament vaig cometre alguns errors, però crec que, en general, vaig saber treure molt bon partit de la baralla, tenint en compte que fins aleshores havia tingut poques oportunitats de jugar-la contra altres baralles competitives i cap contra les que es jugaven al metagame de Modern.
+
+Dels 65 participants del torneig, tres jugàvem Domain Zoo i vaig ser el que va acabar més ben classificat: quart, amb sis victòries i una sola derrota. Era la primera vegada que feia un Top 8 en un torneig de Magic i és un resultat del qual estic molt content.
+
+Malauradament, sembla que el 2027 no hi haurà una nova edició del Relic Fest. Però això també és una bona excusa per buscar algun altre esdeveniment similar on anar a jugar!
 
 ### Millorar en Draft i Limited
 
