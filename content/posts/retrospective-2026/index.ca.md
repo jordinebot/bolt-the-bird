@@ -9,7 +9,9 @@ draft: true
 
 ## Introducció
 
-*Nota: obrir amb una mirada personal a l'any. Què esperava del 2026 i què ha acabat significant Magic durant aquests mesos? Fil conductor: gaudir-ne més, aprendre i trobar un equilibri entre competir, jugar i escriure.*
+Fa uns quatre o cinc anys que jugo a Magic amb força regularitat, però ha estat sobretot durant el 2025 i el 2026 que he jugat més sovint, pràcticament cada setmana. I em refereixo a jugar en paper. Tot i que Arena m'entreté, el que realment m'agrada de Magic és seure a taula i jugar amb altres persones, ja sigui amb els amics o amb gent que conec als tornejos.
+
+El 2026 ha estat l'any en què he apostat una mica més per aquesta afició. Hi he dedicat més temps i diners i, sobretot, m'ho he passat molt bé. Fins ara mai m'havia plantejat fer balanç del meu any de Magic, segurament perquè tampoc tenia un blog. Així doncs, aquesta és la meva primera retrospectiva: què ha estat el millor del 2026 i què m'agradaria fer durant el 2027.
 
 ## El millor del 2026
 
