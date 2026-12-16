@@ -35,13 +35,17 @@ Dels 65 participants del torneig, tres jugàvem Domain Zoo i vaig ser el que va 
 
 Malauradament, sembla que el 2027 no hi haurà una nova edició del Relic Fest. Però això també és una bona excusa per buscar algun altre esdeveniment similar on anar a jugar!
 
-### Millorar en Draft i Limited
+### Trobar un equilibri amb Arena i descobrir Limited
 
-*Nota: repassar què ha canviat en la manera de draftar i construir baralles. Afegir exemples de decisions o aprenentatges concrets i què encara costa.*
+Fa uns anys vaig passar una època en què jugava a l'Arena de manera força compulsiva, principalment Standard *Best of One* (BO1) amb baralles del metagame. Personalment, no em sembla un entorn gaire interessant. En BO1 el factor sort a l'hora d'emparellar-te amb una baralla o una altra té molt de pes i, com que les partides són tan ràpides, és molt fàcil encadenar-ne una rere l'altra i acabar de mal humor. Vaig acabar desinstal·lant l'Arena i vaig estar aproximadament un any sense jugar-hi.
 
-### Trobar un equilibri amb Arena
+Aquest 2026 em vaig comprar un ordinador portàtil per jugar (un Lenovo Legion 5) i vaig decidir [tornar a instal·lar l'Arena](/ca/posts/back-to-mtg-arena), però amb un plantejament molt diferent: en comptes de jugar Standard BO1, em vaig proposar centrar-me en Limited, tant en Sealed com, sobretot, en Draft. I això és el que he fet.
 
-*Nota: explicar com continuar millorant en Limited sense entrar a Arena de manera compulsiva. Quins límits o hàbits han ajudat a gaudir més de cada partida?*
+En general, poques vegades he jugat més d'un Draft al dia i encara menys n'he jugat més de dos. Hi ha hagut temporades en què n'he jugat una vintena o algun més, com durant la de {{< set-name "TRK" "Star Trek" >}}, i d'altres en què amb prou feines n'he jugat cinc o sis. He descobert un format que m'agrada molt i que encara no he tingut l'oportunitat de jugar en paper. Crec que un dels grans avantatges de l'Arena és, precisament, la facilitat amb què et permet jugar Limited.
+
+A més, jugant Draft he anat ampliant considerablement la meva col·lecció de cartes a l'Arena i acumulant comodins, que he utilitzat per aconseguir *staples* d'Historic i d'altres formats que em resulten més interessants que Standard i als quals he jugat molt esporàdicament.
+
+En definitiva, una de les coses que més valoro d'aquest 2026 és haver aconseguit establir una relació molt més saludable amb l'Arena i, alhora, haver après a jugar uns formats en què fins ara pràcticament no tenia experiència.
 
 ### Set mesos de Bolt the Bird!
 
