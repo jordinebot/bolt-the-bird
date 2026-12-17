@@ -1,6 +1,7 @@
 ---
 title: "How Did We End Up Playing Commander?"
 date: 2026-12-17
+author: "Jordi Nebot"
 description: "From Type I and Type II to five-player games in Anchorage, how did Commander become the most popular way to play paper Magic?"
 tags: ["Commander", "EDH"]
 aiTranslated: true
