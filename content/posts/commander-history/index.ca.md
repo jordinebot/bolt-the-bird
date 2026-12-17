@@ -14,7 +14,7 @@ Doncs bé, he anat a buscar [el reglament de tornejos de l’època](https://gro
 
 ## Type I i Type II
 
-El gener del 1995, la _Duelists’ Convocation_, que era qui s’encarregava d’organitzar el joc competitiu de _Magic_, anunciava que a partir d’aquell moment reconeixia tres tipus de tornejos. Dos eren de Construït, els que jo recordava, i el tercer era _Sealed Deck_.
+El gener del 1995, la [_Duelists’ Convocation_](https://en.wikipedia.org/wiki/Wizards_Play_Network), que era qui s’encarregava d’organitzar el joc competitiu de _Magic_, anunciava que a partir d’aquell moment reconeixia tres tipus de tornejos. Dos eren de Construït, els que jo recordava, i el tercer era _Sealed Deck_.
 
 A **Type I** podies jugar amb cartes de totes les edicions que s’havien publicat fins aleshores, amb una llista de cartes prohibides i una altra de restringides, de les quals només podies portar una còpia entre la baralla i el _sideboard_. És el format que avui coneixem com a **Vintage**.
 
@@ -32,19 +32,19 @@ Sí, hi va haver una època en què podies jugar un {{< cardname "Sol Ring|3ed" 
 
 Mentre la _Duelists’ Convocation_ mirava de posar ordre als tornejos, hi havia qui, quan s’ajuntava amb els amics per jugar a _Magic_, s’entretenia a inventar-se les seves pròpies regles.
 
-Una d’aquestes colles es reunia els dilluns a Anchorage, a Alaska. Un dels jugadors, l’[Adam Staley](https://articles.starcitygames.com/articles/the-genesis/), va proposar que es repartissin els cinc _Elder Dragons_ de {{< set-name "LEG" "Legends" >}} i que cadascú es muntés una baralla al voltant del drac que li havia tocat.
+Una d’aquestes colles es reunia els dilluns a [Anchorage](https://maps.app.goo.gl/kFSJ8NjQLhZDNGEn9), a Alaska. Un dels jugadors, l’[Adam Staley](https://articles.starcitygames.com/articles/the-genesis/), va proposar que es repartissin els cinc _Elder Dragons_ de {{< set-name "LEG" "Legends" >}} i que cadascú es muntés una baralla al voltant del drac que li havia tocat.
 
 {{< combo "Arcades Sabboth|leg" "Chromium|leg" "Nicol Bolas|leg" "Palladia-Mors|leg" "Vaevictis Asmadi|leg" >}}
 
-El drac era el _general_ de la baralla i en determinava els colors. La baralla havia de tenir exactament 100 cartes, comptant-hi el general, i no se’n podia repetir cap. D’aquí ve el nom d’**Elder Dragon Highlander**, o **EDH**. La segona part del nom és una referència a la pel·lícula _Highlander_ (_Los inmortales_) i al seu famós _There can be only one_.
+El drac era el _general_ de la baralla i en determinava els colors. La baralla havia de tenir exactament 100 cartes, comptant-hi el general, i no se’n podia repetir cap. D’aquí ve el nom d’**Elder Dragon Highlander**, o **EDH**. La segona part del nom és una referència a la pel·lícula [_Highlander_ (_Los inmortales_)](https://www.imdb.com/title/tt0091203/) i al seu famós [_There can be only one_](https://www.youtube.com/watch?v=sqcLjcSloXs).
 
 La història [se sol situar cap al 1996](https://blog.cardkingdom.com/this-day-in-magic-history-commander-was-created-june-17th-2011/). Curiosament, el juliol d’aquell mateix any, la revista _The Duelist_ va publicar una variant de _Magic_ que en [Jesús M. López](https://www.mtgbans.info/publications/2/archive) havia batejat com a _Elder Dragon Legend Wars_. També hi havia un drac al capdavant de cada baralla, però la cosa es complicava una mica més i fins i tot calia nomenar capitans i senyors de la guerra. Staley assegura que no havia llegit l’article.
 
-Si torneu a mirar els cinc dracs, veureu que tots cinc són 7/7. Quants punts de dany us hauran fet si us han atacat tres vegades amb el mateix drac i no l’heu pogut bloquejar?
+Si torneu a mirar els cinc dracs, veureu que tots cinc són 7/7. Quants punts de mal us hauran fet si us han atacat tres vegades amb el mateix drac i no l’heu pogut bloquejar?
 
 Exacte, 21.
 
-Trenta anys més tard, per moltes vides que tingueu, si un mateix comandant us fa 21 punts de dany de combat al llarg de la partida, heu perdut.
+Trenta anys més tard, per moltes vides que tingueu, si un mateix comandant us fa 21 punts de mal de combat al llarg de la partida, heu perdut.
 
 ## El dia que Sheldon Menery va preferir jugar a la PlayStation
 
@@ -78,7 +78,7 @@ El 2006, en [Gavin Duggan](https://mtgcommander.net/index.php/personal-page-gavi
 
 Un dels inconvenients que tenia això de voler provar l’EDH era que, si no tenies la sort que en Sheldon et deixés la seva baralla, te n’havies de muntar una de 100 cartes diferents. Bé, d’acord, ara ja podies repetir les terres bàsiques.
 
-El juny del 2011, Wizards of the Coast va posar a la venda [cinc baralles preconstruïdes](https://magic.wizards.com/en/news/feature/magic-gathering-commander-decklists-2011-06-14), una per a cadascuna de les combinacions de tres colors que avui coneixem com a Abzan, Jeskai, Sultai, Mardu i Temur. Entre totes cinc hi havia 51 cartes noves, dissenyades expressament per al format.
+El juny del 2011, Wizards of the Coast va posar a la venda [cinc baralles preconstruïdes](https://magic.wizards.com/en/news/feature/magic-gathering-commander-decklists-2011-06-14), una per a cadascuna de les combinacions de tres colors que avui coneixem com a {{< guild "Abzan" >}}, {{< guild "Jeskai" >}}, {{< guild "Sultai" >}}, {{< guild "Mardu" >}} i {{< guild "Temur" >}}. Entre totes cinc hi havia 51 cartes noves, dissenyades expressament per al format.
 
 {{< combo "Ghave, Guru of Spores|cmd" "Zedruu the Greathearted|cmd" "The Mimeoplasm|cmd" "Kaalia of the Vast|cmd" "Riku of Two Reflections|cmd" >}}
 
