@@ -3,7 +3,7 @@ title: "2026: un bon any de Magic"
 date: 2026-12-13
 author: "Jordi Nebot"
 tags: [magic, retrospectiva, modern, limited, blog]
-description: "Esborrany de retrospectiva personal sobre un any de Magic: Domain Zoo, el Relic Fest, Limited i el primer any de Bolt the Bird!"
+description: "Balanç del meu any de Magic: Domain Zoo, el Relic Fest, Limited, els primers set mesos de Bolt the Bird! i els reptes per al 2027."
 ---
 
 ## Introducció
