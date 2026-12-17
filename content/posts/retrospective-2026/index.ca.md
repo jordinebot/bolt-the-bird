@@ -6,8 +6,6 @@ tags: [magic, retrospectiva, modern, limited, blog]
 description: "Balanç del meu any de Magic: Domain Zoo, el Relic Fest, Limited, els primers set mesos de Bolt the Bird! i els reptes per al 2027."
 ---
 
-## Introducció
-
 Fa uns quatre o cinc anys que torno a jugar a Magic amb força regularitat, però aquests dos últims anys, el 2025 i el 2026, ho he fet pràcticament cada setmana. Em refereixo a jugar en paper. L'Arena m'entreté, però el que realment m'agrada de Magic és seure a taula i jugar amb altres persones, ja sigui amb els amics o amb gent que conec als tornejos.
 
 El 2026 ha estat l'any en què he apostat una mica més per aquesta afició. Hi he dedicat més temps i diners i, sobretot, m'ho he passat molt bé. Mai m'havia plantejat fer balanç del meu any de Magic (segurament perquè tampoc tenia un blog), així que aquesta serà la meva primera retrospectiva: què ha estat el millor del 2026 i què m'agradaria fer durant el 2027.

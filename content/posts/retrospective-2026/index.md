@@ -7,8 +7,6 @@ description: "A look back at my year in Magic: Domain Zoo, Relic Fest, Limited, 
 aiTranslated: true
 ---
 
-## Introduction
-
 It's been about four or five years since I got back into playing Magic fairly regularly, but over the last two years, 2025 and 2026, I've played pretty much every week. I'm talking about paper Magic. Arena is fun, but what I really love about Magic is sitting down at a table and playing with other people, whether it's with friends or with people I meet at tournaments.
 
 2026 was the year I decided to invest a little more in this hobby. I've spent more time and money on it and, above all, I've had a great time. I'd never thought of looking back on my year in Magic before (probably because I didn't have a blog), so here's my first year in review: the highlights of 2026 and what I'd like to do in 2027.
