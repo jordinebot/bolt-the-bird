@@ -91,7 +91,9 @@ A mesura que vagi millorant, també m'agradaria provar de fer alguns Drafts sens
 
 ### Viure un altre esdeveniment internacional
 
-*Nota: explorar la possibilitat d'anar a MagicCon Amsterdam; confirmar dates, viabilitat i plans abans de concretar-ho al text.*
+En la línia del que comentava abans sobre jugar més tornejos en paper, també m'agradaria assistir a algun esdeveniment internacional. Ara mateix, l'opció que em sembla més viable és la [MagicCon d'Amsterdam](https://magic.wizards.com/en/news/announcements/magiccon-heads-to-japan-europe-and-the-us-in-2027), que se celebrarà del 3 al 5 de desembre del 2027.
+
+M'agradaria aprofitar l'ocasió per participar en algun torneig de Modern, idealment en un torneig principal del format, si n'hi ha. Però, més enllà de jugar, també em fa molta gràcia conèixer els artistes, passejar per la convenció i viure l'ambient d'un esdeveniment de Magic d'aquestes dimensions. No he anat mai a una MagicCon i crec que seria una experiència molt interessant.
 
 ### Mantenir el blog
 
