@@ -105,4 +105,10 @@ No em plantejo cap objectiu concret pel que fa al nombre de posts que vull publi
 
 ## Tancar l'any mirant endavant
 
-*Nota: reprendre el fil de la introducció i resumir què m'emporto del 2026 i què m'agradaria que defineixi el 2027. Tancament personal, sense convertir-ho en una llista rígida de promeses.*
+Si alguna cosa tinc clara després d'aquest 2026 és que tinc moltes ganes de continuar jugant a Magic, de ser millor jugador, de participar en més tornejos i, sobretot, de conèixer més gent amb qui compartir aquesta afició.
+
+De fet, fa poc m'he creat un compte d'Instagram dedicat exclusivament a Magic ([@jordi_mtg](https://www.instagram.com/jordi_mtg/)). De moment només hi he penjat un parell de fotos i no tinc gaire clar quin tipus de contingut hi publicaré, però m'agradaria que em servís, entre altres coses, per mantenir el contacte amb la gent que vagi coneixent als tornejos i altres esdeveniments.
+
+Al capdavall, més enllà dels resultats als tornejos o del rang que pugui assolir a l'Arena, el que m'agradaria és que d'aquí a un any pogués tornar a fer balanç i dir que m'ho he passat tan bé jugant a Magic com aquest 2026.
+
+Bon any i fins aviat!
