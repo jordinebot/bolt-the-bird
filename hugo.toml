@@ -61,6 +61,10 @@ title = "Bolt the Bird!"
       url  = "/posts/"
       weight = 10
     [[languages.en.menus.main]]
+      name = "Archive"
+      pageRef = "/archive"
+      weight = 15
+    [[languages.en.menus.main]]
       name = "Tags"
       url  = "/tags/"
       weight = 20
@@ -117,6 +121,10 @@ title = "Bolt the Bird!"
       name = "Entrades"
       url  = "/ca/posts/"
       weight = 10
+    [[languages.ca.menus.main]]
+      name = "Arxiu"
+      pageRef = "/archive"
+      weight = 15
     [[languages.ca.menus.main]]
       name = "Etiquetes"
       url  = "/ca/tags/"
