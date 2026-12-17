@@ -97,7 +97,11 @@ M'agradaria aprofitar l'ocasió per participar en algun torneig de Modern, ideal
 
 ### Mantenir el blog
 
-*Nota: continuar publicant al llarg de l'any i trobar un ritme sostenible.*
+M'agradaria continuar escrivint amb certa regularitat i generant contingut que pugui resultar interessant als lectors del blog, que de moment tampoc no són gaires! La idea és continuar en la mateixa línia que fins ara: cròniques de tornejos, experiències amb Drafts a l'Arena i, potser, una mica més de contingut sobre l'evolució del metagame, especialment el de Modern.
+
+També m'agradaria anar complementant aquest contingut amb articles més atemporals, com els que ja he escrit sobre [la Reserved List](/ca/posts/reserved-list) o [el preu de les cartes](/ca/posts/the-illusion-of-market-price), i continuar explorant altres temes relacionats amb el món de Magic.
+
+No em plantejo cap objectiu concret pel que fa al nombre de posts que vull publicar durant el 2027. Mentre continuï tenint ganes d'escriure i el blog es mantingui viu, no crec que tingui gaire sentit marcar-me objectius d'aquest tipus.
 
 ## Tancar l'any mirant endavant
 
