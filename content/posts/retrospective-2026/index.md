@@ -5,7 +5,6 @@ author: "Jordi Nebot"
 tags: [magic, retrospective, modern, limited, blog]
 description: "A personal look back at a year of Magic: Domain Zoo, Relic Fest, Limited and the first seven months of Bolt the Bird!"
 aiTranslated: true
-draft: true
 ---
 
 ## Introduction
