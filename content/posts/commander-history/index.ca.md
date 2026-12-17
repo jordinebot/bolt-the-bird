@@ -1,9 +1,9 @@
 ---
 title: "Com hem acabat jugant a Commander?"
 date: 2026-12-17
-draft: true
 description: "De Type I i Type II a les partides de cinc jugadors d’Anchorage. Com va arribar a ser Commander el format de Magic més jugat en paper?"
 tags: ["Commander", "EDH"]
+coverAiGenerated: true
 ---
 
 Quan vaig començar a jugar a _Magic_, cap allà als anys 94 o 95, no hi havia ni de bon tros la quantitat de formats que hi ha avui en dia. De fet, abans de començar a escriure aquest post, hauria jurat que n’hi havia dos i que es deien _Type I_ i _Type II_.
@@ -112,7 +112,7 @@ I és que, segons en [Mark Rosewater](https://en.wikipedia.org/wiki/Mark_Rosewat
 
 Qui m’havia de dir, l’any 95, que trenta anys més tard encara es podria jugar un {{< cardname "Sol Ring|3ed" >}} de primer torn en el format més popular de _Magic_?
 
-I a mi, què em sembla tot plegat?
+## I jo, com he acabat jugant a Commander?
 
 Doncs, per començar, a la meva colla no juguem a Commander. No ens ha cridat mai gaire l’atenció. De fet, fins aquest 2026 jo no havia jugat mai cap partida de Commander.
 
@@ -120,26 +120,22 @@ El que més m’agrada de jugar a _Magic_ és intentar trobar, en cada moment, q
 
 I ara potser algun dels meus amics que llegeixi això i que hagi vist segons quines baralles jugo es farà un tip de riure.
 
-A mi també m’agrada jugar baralles _jank_, amb combos impossibles i mecàniques que, amb una mica de sort, funcionen de tant en tant. Ara bé, un cop he decidit que per guanyar necessito ajuntar cinc cartes i que durant dos torns el meu oponent no faci res de profit, penso fer tot el que estigui a les meves mans perquè em surti el combo com més aviat millor.
+A mi també m’agrada jugar baralles _jank_, amb combos impossibles i mecàniques que, amb una mica de sort, funcionen de tant en tant. Ara bé, sigui com sigui la baralla amb què jugo, penso fer tot el que estigui a les meves mans per guanyar la partida i jugar bé la meva mà.
 
 I per això m’agrada jugar un contra un. Si ja em costa prou decidir si he de gastar un {{< cardname "Lightning Bolt" >}} per matar una criatura o si val més que me’l guardi per tirar-lo al cap de l’oponent, només em falta haver de triar a quin dels tres el tiro. I encara pot ser que la criatura que estic a punt de matar em faci un favor atacant un dels altres dos!
 
-Soc conscient que hi ha qui juga a Commander de manera competitiva, tot i que estic ben poc familiaritzat amb el _Bracket 5_ i el _cEDH_. En qualsevol cas, pel que veig al meu voltant, diria que la majoria de gent juga a Commander amb la mateixa idea amb què jo trauria un joc de taula després de sopar amb els amics. Fer petar la xerrada, riure una estona i, de passada, a veure qui guanya.
+Soc conscient que hi ha qui juga a Commander de manera competitiva, tot i que no estic gens familiaritzat amb el _Bracket 5_ i el _cEDH_. En qualsevol cas, pel que veig al meu voltant, diria que la majoria de gent juga a Commander amb la mateixa idea amb què jo trauria un joc de taula després de sopar amb els amics. Fer petar la xerrada, riure una estona i, de passada, a veure qui guanya.
 
-## I jo, com he acabat jugant a Commander?
-
-Aquest any, per qüestions de feina, vaig passar uns dies en un hotel amb uns quants companys. Tenim un canal de _Magic_ a Slack i algú va proposar que els que ens allotjàvem al mateix hotel portéssim baralles per jugar alguna partida.
-
-Evidentment, a tots ens va semblar fantàstic. Bé, a tots... als tres o quatre que vam contestar al missatge.
-
-I, evidentment, tothom portaria baralles de Commander.
+Aquest any, per qüestions de feina, vaig passar uns dies en un hotel amb uns quants companys. Tenim un canal de _Magic_ a Slack i algú va proposar que els que ens allotjàvem al mateix hotel portéssim baralles per jugar alguna partida. I, evidentment, tothom portaria baralles de Commander.
 
 Jo no en tenia cap.
 
-Vaig començar a adaptar una baralla de terres que tinc d’Australian Highlander, amb {{< cardname "Omnath, Locus of Creation" >}} de comandant, però de seguida ho vaig deixar córrer. Em feia l’efecte que seria massa potent per jugar contra les preconstruïdes dels companys i tampoc em feia gaire gràcia anar amunt i avall durant uns quants dies amb tants diners en cartes.
+Vaig començar a adaptar una [baralla de recursió de terres](https://moxfield.com/decks/XNNT1p9EdEqk_s3FLq3rtA) que tinc d’Australian Highlander, amb {{< cardname "Omnath, Locus of Creation" >}} de comandant, però de seguida ho vaig deixar córrer: sabia que l'{{< cardname "Strip Mine|4ED" >}} no seria ben rebuda... Me’n vaig anar al [Dual Collect](https://dualcollect.com/tienda-tcg/?filters=juego%5Bmagic-the-gathering%5D) i, gràcies a la paciència que va tenir el dependent que em va atendre explicant-me com funcionava cadascuna de les preconstruïdes que tenien, vaig sortir-ne amb _Scions & Spellcraft_, la baralla de {{< cardname "Y'shtola, Night's Blessed|FIC" >}} de {{< set-name "FIC" "Final Fantasy Commander" >}}. Una {{< guild "Esper" >}} Control-Spellslinger amb un motor de drenar/guanyar vides. Si havia de jugar a Commander, almenys que fos amb una combinació de colors i un arquetip que m’agradin!
 
-Total, que me’n vaig anar a una botiga i, gràcies a la paciència que va tenir la persona que em va atendre explicant-me com funcionava cadascuna de les preconstruïdes que tenien, vaig sortir-ne amb _Scions & Spellcraft_, la baralla de {{< cardname "Y'shtola, Night's Blessed|FIC" >}} de {{< set-name "FIC" "Final Fantasy Commander" >}}. Una Esper més aviat de control. Si havia de jugar a Commander, almenys que fos amb una combinació de colors i un arquetip que m’encanten!
+{{< card "Y'shtola, Night's Blessed|FIC|191" >}}
 
-I així va ser com, després de més de trenta anys jugant a _Magic_, vaig jugar la meva primera partida de Commander.
+I així va ser com, després de dècades jugant a _Magic_, vaig jugar la meva primera partida de Commander.
 
 I què tal? Doncs més o menys el que m’imaginava. Vam riure i m’ho vaig passar molt bé. Però la sensació que vaig tenir va ser molt més semblant a la d’haver passat una bona estona jugant a un joc de taula amb els companys de feina que a la d’haver estat jugant a _Magic_.
+
+He de reconèixer, per això, que entenc que la figura del comandant fa que li agafis especial apreci a la baralla i encara que només hi he jugat un parell de vegades més amb els meus nebots, ja he substituït una vintenta de les cartes originals de la baralla...
