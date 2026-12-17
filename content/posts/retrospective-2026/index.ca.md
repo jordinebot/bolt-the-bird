@@ -15,7 +15,7 @@ El 2026 ha estat l'any en què he apostat una mica més per aquesta afició. Hi 
 
 ## El millor del 2026
 
-### Construir una Domain Zoo competitiva
+### Construir una baralla competitiva
 
 Després de passar-m'ho tan bé al Relic Fest del 2025, de seguida vaig tenir clar que hi volia tornar el 2026. Aquesta vegada, però, em vaig proposar fer-ho amb una baralla competitiva. Vaig fer una ullada al metagame de Modern i vaig dubtar principalment entre tres baralles: Goryo's Vengeance, Esper Blink i Domain Zoo.
 
@@ -29,7 +29,7 @@ Ara estic molt content de tenir aquesta baralla i tinc moltes ganes de trobar m�
 
 ### Tornar al Relic Fest
 
-Probablement, la fita més important del meu any de Magic ha estat la tornada al Relic Fest de Tolosa, el cap de setmana del 31 d'octubre i l'1 de novembre. Hi vaig jugar la versió de Domain Zoo amb {{< cardname "Phelia, Exuberant Shepherd" "Phelia" >}} i {{< cardname "Quantum Riddler" >}}. No m'estendré gaire sobre com va anar el torneig perquè ja en vaig publicar una [crònica detallada](/ca/posts/relic-fest-2026) al blog.
+Probablement, la fita més important del meu any de Magic ha estat la tornada al Relic Fest de Toulouse, el cap de setmana del 31 d'octubre i l'1 de novembre. Hi vaig jugar la versió de Domain Zoo amb {{< cardname "Phelia, Exuberant Shepherd" "Phelia" >}} i {{< cardname "Quantum Riddler" >}}. No m'estendré gaire sobre com va anar el torneig perquè ja en vaig publicar una [crònica detallada](/ca/posts/relic-fest-2026) al blog.
 
 Una de les coses que més satisfet em van deixar va ser com vaig jugar. Òbviament vaig cometre errors (alguns de ben tontos!), però crec que vaig saber treure força partit de la baralla. I això que fins aleshores havia tingut poques ocasions de jugar-la contra altres baralles competitives i cap contra les del metagame de Modern.
 
@@ -58,6 +58,8 @@ Però em vaig engrescar força amb la part tècnica del projecte. Tal com explic
 El que més m'ha sorprès, però, és haver trobat la manera d'anar publicant articles amb força constància! I aquí la IA també m'ha ajudat molt: puc dictar les meves idees, generar esborranys, reescriure'ls i polir els textos. També em facilita traduir els articles a l'anglès, perquè des del principi volia que el blog estigués disponible, com a mínim, en català i en anglès.
 
 I, tot i que soc conscient que és un tema controvertit, també m'agrada utilitzar la IA per crear o modificar les imatges de portada dels articles. Donar una mica de color i de gràcia al blog fa que a mi mateix em vinguin més ganes d'escriure-hi.
+
+{{< figure src="btb-stats-2026.webp" >}}
 
 Bolt the Bird! ha estat una de les grans sorpreses del 2026. Espero que el projecte tingui corda per a molts anys!
 
