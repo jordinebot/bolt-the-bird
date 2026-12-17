@@ -6,19 +6,19 @@ description: "De Type I i Type II a les partides de cinc jugadors d’Anchorage.
 tags: ["Commander", "EDH"]
 ---
 
-Quan vaig començar a jugar a *Magic*, cap allà als anys 94 o 95, no hi havia ni de bon tros la quantitat de formats que hi ha avui en dia. De fet, abans de començar a escriure aquest post, hauria jurat que n’hi havia dos i que es deien *Type I* i *Type II*.
+Quan vaig començar a jugar a _Magic_, cap allà als anys 94 o 95, no hi havia ni de bon tros la quantitat de formats que hi ha avui en dia. De fet, abans de començar a escriure aquest post, hauria jurat que n’hi havia dos i que es deien _Type I_ i _Type II_.
 
-Doncs bé, he anat a buscar [el reglament de tornejos de l’època](https://groups.google.com/g/rec.games.deckmaster/c/MymOFRYudwU/m/0FuCZ_bXMnIJ) i resulta que la memòria no m’ha fallat gaire. Això sí, si vaig començar a jugar el 94, el *Type II* encara no existia!
+Doncs bé, he anat a buscar [el reglament de tornejos de l’època](https://groups.google.com/g/rec.games.deckmaster/c/MymOFRYudwU/m/0FuCZ_bXMnIJ) i resulta que la memòria no m’ha fallat gaire. Això sí, si vaig començar a jugar el 94, el _Type II_ encara no existia!
 
 <!--more-->
 
 ## Type I i Type II
 
-El gener del 1995, la *Duelists’ Convocation*, que era qui s’encarregava d’organitzar el joc competitiu de *Magic*, anunciava que a partir d’aquell moment reconeixia tres tipus de tornejos. Dos eren de Construït, els que jo recordava, i el tercer era *Sealed Deck*.
+El gener del 1995, la _Duelists’ Convocation_, que era qui s’encarregava d’organitzar el joc competitiu de _Magic_, anunciava que a partir d’aquell moment reconeixia tres tipus de tornejos. Dos eren de Construït, els que jo recordava, i el tercer era _Sealed Deck_.
 
-A **Type I** podies jugar amb cartes de totes les edicions que s’havien publicat fins aleshores, amb una llista de cartes prohibides i una altra de restringides, de les quals només podies portar una còpia entre la baralla i el *sideboard*. És el format que avui coneixem com a **Vintage**.
+A **Type I** podies jugar amb cartes de totes les edicions que s’havien publicat fins aleshores, amb una llista de cartes prohibides i una altra de restringides, de les quals només podies portar una còpia entre la baralla i el _sideboard_. És el format que avui coneixem com a **Vintage**.
 
-A **Type II**, en canvi, només podies jugar amb les cartes de l’edició bàsica vigent i de les dues últimes expansions. En aquell moment això volia dir *Revised*, *The Dark* i *Fallen Empires*. A mesura que sortissin noves expansions, les més antigues deixarien de ser legals. Acabava de néixer **Standard**.
+A **Type II**, en canvi, només podies jugar amb les cartes de l’edició bàsica vigent i de les dues últimes expansions. En aquell moment això volia dir _Revised_, _The Dark_ i _Fallen Empires_. A mesura que sortissin noves expansions, les més antigues deixarien de ser legals. Acabava de néixer **Standard**.
 
 La idea era que un jugador que acabés de començar pogués participar en un torneig amb les cartes que encara podia trobar a les botigues. I, de passada, que de tant en tant tots plegats ens haguéssim de rumiar com refer les baralles.
 
@@ -30,15 +30,15 @@ Sí, hi va haver una època en què podies jugar un {{< cardname "Sol Ring|3ed" 
 
 ## Cinc jugadors, cinc dracs
 
-Mentre la *Duelists’ Convocation* mirava de posar ordre als tornejos, hi havia qui, quan s’ajuntava amb els amics per jugar a *Magic*, s’entretenia a inventar-se les seves pròpies regles.
+Mentre la _Duelists’ Convocation_ mirava de posar ordre als tornejos, hi havia qui, quan s’ajuntava amb els amics per jugar a _Magic_, s’entretenia a inventar-se les seves pròpies regles.
 
-Una d’aquestes colles es reunia els dilluns a Anchorage, a Alaska. Un dels jugadors, l’Adam Staley, va proposar que es repartissin els cinc *Elder Dragons* de *Legends* i que cadascú es muntés una baralla al voltant del drac que li havia tocat.
+Una d’aquestes colles es reunia els dilluns a Anchorage, a Alaska. Un dels jugadors, l’Adam Staley, va proposar que es repartissin els cinc _Elder Dragons_ de _Legends_ i que cadascú es muntés una baralla al voltant del drac que li havia tocat.
 
 {{< combo "Arcades Sabboth|leg" "Chromium|leg" "Nicol Bolas|leg" "Palladia-Mors|leg" "Vaevictis Asmadi|leg" >}}
 
-El drac era el *general* de la baralla i en determinava els colors. La baralla havia de tenir exactament 100 cartes, comptant-hi el general, i no se’n podia repetir cap. D’aquí ve el nom d’**Elder Dragon Highlander**, o **EDH**. La segona part del nom és una referència a la pel·lícula *Highlander* (*Los inmortales*) i al seu famós *There can be only one*.
+El drac era el _general_ de la baralla i en determinava els colors. La baralla havia de tenir exactament 100 cartes, comptant-hi el general, i no se’n podia repetir cap. D’aquí ve el nom d’**Elder Dragon Highlander**, o **EDH**. La segona part del nom és una referència a la pel·lícula _Highlander_ (_Los inmortales_) i al seu famós _There can be only one_.
 
-La història [se sol situar cap al 1996](https://blog.cardkingdom.com/this-day-in-magic-history-commander-was-created-june-17th-2011/). Curiosament, el juliol d’aquell mateix any, la revista *The Duelist* va publicar una variant de *Magic* que en Jesús M. López havia batejat com a *Elder Dragon Legend Wars*. També hi havia un drac al capdavant de cada baralla, però la cosa es complicava una mica més i fins i tot calia nomenar capitans i senyors de la guerra. Staley assegura que no havia llegit l’article.
+La història [se sol situar cap al 1996](https://blog.cardkingdom.com/this-day-in-magic-history-commander-was-created-june-17th-2011/). Curiosament, el juliol d’aquell mateix any, la revista _The Duelist_ va publicar una variant de _Magic_ que en Jesús M. López havia batejat com a _Elder Dragon Legend Wars_. També hi havia un drac al capdavant de cada baralla, però la cosa es complicava una mica més i fins i tot calia nomenar capitans i senyors de la guerra. Staley assegura que no havia llegit l’article.
 
 Si torneu a mirar els cinc dracs, veureu que tots cinc són 7/7. Quants punts de dany us hauran fet si us han atacat tres vegades amb el mateix drac i no l’heu pogut bloquejar?
 
@@ -48,25 +48,25 @@ Trenta anys més tard, per moltes vides que tingueu, si un mateix comandant us f
 
 ## El dia que Sheldon Menery va preferir jugar a la PlayStation
 
-Si heu llegit mai alguna cosa sobre la història de Commander, segurament us sonarà més el nom d’en Sheldon Menery que el de l’Adam Staley. El que potser no sabeu és que, [segons explicava ell mateix](https://articles.starcitygames.com/articles/the-genesis/), el primer cop que va veure els seus amics jugant a EDH, s’ho va mirar un moment i se’n va anar a jugar al *Hot Shots Golf*.
+Si heu llegit mai alguna cosa sobre la història de Commander, segurament us sonarà més el nom d’en Sheldon Menery que el de l’Adam Staley. El que potser no sabeu és que, [segons explicava ell mateix](https://articles.starcitygames.com/articles/the-genesis/), el primer cop que va veure els seus amics jugant a EDH, s’ho va mirar un moment i se’n va anar a jugar al _Hot Shots Golf_.
 
 La segona vegada s’hi va entretenir una mica més. Semblava que s’ho estaven passant prou bé i va voler saber com funcionava tot plegat.
 
-D’entrada, això que us deia que no es podia repetir cap carta incloïa les terres bàsiques. Proveu de muntar una base de manà de tres colors amb una sola còpia de cada bàsica. Ara proveu de fer-ho amb les terres que hi havia disponibles abans que sortís *Onslaught*.
+D’entrada, això que us deia que no es podia repetir cap carta incloïa les terres bàsiques. Proveu de muntar una base de manà de tres colors amb una sola còpia de cada bàsica. Ara proveu de fer-ho amb les terres que hi havia disponibles abans que sortís _Onslaught_.
 
 Les vides inicials també tenien la seva gràcia. Es repartien 200 punts de vida entre els jugadors. Si eren cinc, començaven amb 40 vides cadascun. Si jugaven un contra un, a 100!
 
 Però potser el que més sobta vist des d’avui és que, després de triar el general i muntar tota la baralla al seu voltant, el barrejaves amb les altres 99 cartes. Podies passar-te tota la tarda jugant sense arribar a veure’l.
 
-El 2003, quan en Sheldon es va traslladar a Virgínia, va proposar als seus nous companys de joc que provessin aquella variant que havia après a Alaska. Com que tenien col·leccions força més modestes, els va suggerir que deixessin repetir les terres bàsiques. Tots hi van estar d’acord. Més endavant, també se li va acudir deixar el general fora de la biblioteca per tenir-lo sempre a l’abast. És el que avui fem amb la *command zone*.
+El 2003, quan en Sheldon es va traslladar a Virgínia, va proposar als seus nous companys de joc que provessin aquella variant que havia après a Alaska. Com que tenien col·leccions força més modestes, els va suggerir que deixessin repetir les terres bàsiques. Tots hi van estar d’acord. Més endavant, també se li va acudir deixar el general fora de la biblioteca per tenir-lo sempre a l’abast. És el que avui fem amb la _command zone_.
 
 ## Què fan els jutges quan s’acaba un torneig de Magic?
 
-Doncs jugar a *Magic*.
+Doncs jugar a _Magic_.
 
-L’agost del 2004, en Sheldon va escriure un article sobre EDH a *Star City Games* i, aquell mateix any, va organitzar un *EDH Challenge* al Campionat del Món. En Sheldon era jutge del Pro Tour i havia començat a ensenyar el format als seus companys.
+L’agost del 2004, en Sheldon va escriure un article sobre EDH a _Star City Games_ i, aquell mateix any, va organitzar un _EDH Challenge_ al Campionat del Món. En Sheldon era jutge del Pro Tour i havia començat a ensenyar el format als seus companys.
 
-Si volies escampar una manera nova de jugar a *Magic* en una època en què encara no existia YouTube, costa imaginar un grup de gent més ben triat. Es trobaven en un torneig, jugaven a EDH en acabar les rondes i, en tornar a casa, cadascú podia ensenyar el joc a la seva colla.
+Si volies escampar una manera nova de jugar a _Magic_ en una època en què encara no existia YouTube, costa imaginar un grup de gent més ben triat. Es trobaven en un torneig, jugaven a EDH en acabar les rondes i, en tornar a casa, cadascú podia ensenyar el joc a la seva colla.
 
 [En Sheldon recordava](https://articles.starcitygames.com/articles/where-weve-been-and-how-we-got-here-a-brief-and-somewhat-sketchy-history-of-commander/) que un dia del 2005, en acabar les rondes d’un Pro Tour, l’Scott Larabee el va anar a buscar per anar a sopar. En Sheldon estava a punt de començar una partida i li va deixar la baralla.
 
@@ -82,7 +82,7 @@ El juny del 2011, Wizards of the Coast va posar a la venda [cinc baralles precon
 
 {{< combo "Ghave, Guru of Spores|cmd" "Zedruu the Greathearted|cmd" "The Mimeoplasm|cmd" "Kaalia of the Vast|cmd" "Riku of Two Reflections|cmd" >}}
 
-A la capsa, però, no hi deia *Elder Dragon Highlander*. La referència a *Highlander* podia portar problemes de propietat intel·lectual i calia buscar un altre nom. El producte es va dir *Magic: The Gathering Commander* i, quinze anys després, encara fem servir indistintament els dos noms.
+A la capsa, però, no hi deia _Elder Dragon Highlander_. La referència a _Highlander_ podia portar problemes de propietat intel·lectual i calia buscar un altre nom. El producte es va dir _Magic: The Gathering Commander_ i, quinze anys després, encara fem servir indistintament els dos noms.
 
 [Explica en Mark Rosewater](https://magic.wizards.com/en/news/making-magic/your-wish-my-commander-2013-10-28) que l’èxit d’aquelles baralles va superar tant les expectatives de Wizards que, quan van voler repetir l’experiència, ja no eren a temps de tenir-ne de noves per al 2012. La segona fornada va arribar el 2013.
 
@@ -98,7 +98,7 @@ Aquesta és una de les gràcies de Commander. Pots començar amb la mateixa bara
 
 També hi ha una diferència força important entre jugar contra un únic oponent i tenir-ne tres. Si el jugador de la dreta està a punt de guanyar i tu no hi pots fer res, encara et queda el recurs de preguntar als altres dos si algun d’ells té una resposta. I és molt possible que, abans de jugar-la, et demanin a qui penses atacar el torn següent.
 
-Programes com [*Game Knights*](https://magic.wizards.com/en/news/announcements/what-happened-at-magic-30), de *The Command Zone*, han permès veure tota aquesta negociació en acció sense haver de conèixer tres persones que juguin a Commander. I Wizards, veient com creixia el format, cada vegada li ha dedicat més productes. [L’any 2020](https://magic.wizards.com/en/news/announcements/big-things-are-coming-commander-2020-2019-10-30), les baralles de Commander van començar a acompanyar el llançament d’expansions com *Ikoria* i *Zendikar Rising*. Aquell mateix any va sortir *Commander Legends*, una col·lecció pensada per jugar a Commander fent un *draft*.
+Programes com [_Game Knights_](https://magic.wizards.com/en/news/announcements/what-happened-at-magic-30), de _The Command Zone_, han permès veure tota aquesta negociació en acció sense haver de conèixer tres persones que juguin a Commander. I Wizards, veient com creixia el format, cada vegada li ha dedicat més productes. [L’any 2020](https://magic.wizards.com/en/news/announcements/big-things-are-coming-commander-2020-2019-10-30), les baralles de Commander van començar a acompanyar el llançament d’expansions com _Ikoria_ i _Zendikar Rising_. Aquell mateix any va sortir _Commander Legends_, una col·lecció pensada per jugar a Commander fent un _draft_.
 
 ## De qui és el format?
 
@@ -106,11 +106,11 @@ Durant més d’una dècada es va donar una situació força curiosa. Wizards di
 
 El 23 de setembre del 2024, el [Rules Committee va prohibir](https://mtgcommander.net/index.php/2024/09/23/september-2024-quarterly-update/) {{< cardname "Dockside Extortionist" >}}, {{< cardname "Jeweled Lotus" >}}, {{< cardname "Mana Crypt" >}} i {{< cardname "Nadu, Winged Wisdom" >}}. La reacció d’una part de la comunitat va arribar fins al punt que alguns membres del comitè van rebre amenaces personals. Una setmana després, [Wizards va anunciar que assumia la gestió del format](https://magic.wizards.com/en/news/announcements/on-the-future-of-commander), d’acord amb el comitè.
 
-Un dels primers problemes que va mirar de resoldre Wizards és un que segurament no tenien els cinc jugadors d’Anchorage. Si entres en una botiga i et trobes amb tres desconeguts que també volen jugar a Commander, com t’ho fas per saber si tots quatre espereu el mateix de la partida? El febrer del 2025, Wizards va presentar [els *Commander Brackets*](https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta), una proposta per facilitar aquesta conversa abans de començar a jugar.
+Un dels primers problemes que va mirar de resoldre Wizards és un que segurament no tenien els cinc jugadors d’Anchorage. Si entres en una botiga i et trobes amb tres desconeguts que també volen jugar a Commander, com t’ho fas per saber si tots quatre espereu el mateix de la partida? El febrer del 2025, Wizards va presentar [els _Commander Brackets_](https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta), una proposta per facilitar aquesta conversa abans de començar a jugar.
 
 I és que, segons [explicava en Mark Rosewater l’agost del 2026](https://magic.wizards.com/en/news/making-magic/big-picture-questions-part-1), **Commander és avui el format de Magic més jugat en paper**.
 
-Qui m’havia de dir, l’any 95, que trenta anys més tard encara es podria jugar un {{< cardname "Sol Ring|3ed" >}} de primer torn en el format més popular de *Magic*?
+Qui m’havia de dir, l’any 95, que trenta anys més tard encara es podria jugar un {{< cardname "Sol Ring|3ed" >}} de primer torn en el format més popular de _Magic_?
 
 I a mi, què em sembla tot plegat?
 
