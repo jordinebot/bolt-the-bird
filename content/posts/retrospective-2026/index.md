@@ -3,7 +3,7 @@ title: "2026: A Good Year of Magic"
 date: 2026-12-13
 author: "Jordi Nebot"
 tags: [magic, retrospective, modern, limited, blog]
-description: "A personal look back at a year of Magic: Domain Zoo, Relic Fest, Limited and the first seven months of Bolt the Bird!"
+description: "A look back at my year in Magic: Domain Zoo, Relic Fest, Limited, the first seven months of Bolt the Bird! and my goals for 2027."
 aiTranslated: true
 ---
 
