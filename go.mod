@@ -3,6 +3,6 @@ module github.com/jordinebot/bolt-the-bird
 go 1.26.3
 
 require (
-	github.com/jordinebot/hugo-leyline v0.0.0-20261217203045-e44d0a26930d // indirect
+	github.com/jordinebot/hugo-leyline v0.0.0-20261220102511-f5501c7b04db // indirect
 	github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261217113737-3e097c90cfee // indirect
 )
