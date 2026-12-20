@@ -3,7 +3,7 @@ title: "Com hem acabat jugant a Commander?"
 date: 2026-12-17
 author: "Jordi Nebot"
 description: "De Type I i Type II a les partides de cinc jugadors d’Anchorage. Com va arribar a ser Commander el format de Magic més jugat en paper?"
-tags: ["Commander", "EDH"]
+tags: [commander, EDH, història]
 coverAiGenerated: true
 ---
 

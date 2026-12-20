@@ -3,7 +3,7 @@ title: "Back to MTG Arena"
 date: 2026-05-16T16:06:27+02:00
 author: "Jordi Nebot"
 description: "After a year away from MTG Arena, I’m returning to improve at Magic and learn to play Draft, with help from tools like Draftsmith and 17Lands."
-tags: [arena]
+tags: [arena, limited, draft, 17lands]
 credit: [Magali Villeneuve]
 creditLink: [https://www.inprnt.com/gallery/magvilleneuve/serra-the-benevolent/]
 coverAiModified: true

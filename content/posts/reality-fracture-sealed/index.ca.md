@@ -2,7 +2,7 @@
 title: "Reality Fracture Sealed: Primeres impressions"
 date: 2026-10-03T13:36:22+02:00
 author: "Jordi Nebot"
-tags: [FRA, arena, limited, sealed]
+tags: [arena, limited, sealed, FRA]
 description: "Provo Sealed amb Reality Fracture a l’Arena i explico com construeixo les baralles, què he après del format i com m’han anat els primers esdeveniments."
 ---
 

@@ -14,8 +14,10 @@ collection:
     - { tag: msh, name: Marvel Super Heroes }
     - { tag: msc, name: Marvel Super Heroes Commander }
     - { tag: sos, name: Secrets of Strixhaven }
+    - { tag: tla, name: "Avatar: The Last Airbender" }
     - { tag: eoe, name: Edge of Eternities }
     - { tag: fin, name: Final Fantasy }
+    - { tag: tdm, name: "Tarkir: Dragonstorm" }
     - { tag: fdn, name: Magic Foundations }
     - { tag: mh3, name: Modern Horizons 3 }
     - { tag: mh2, name: Modern Horizons 2 }
@@ -30,11 +32,11 @@ groups:
   - title: series_events
     tags: [relicfest, tournament, torneig, modern horizons, mh4, marvel, universes beyond]
   - title: topics
-    tags: [blog, collecting, col·leccionisme, economics, economia, history, historia, magic, opinion, opinió, retrospective, retrospectiva]
+    tags: [blog, collecting, col·leccionisme, economics, economia, history, història, magic, opinion, opinió, retrospective, retrospectiva]
 
 labels:
   17lands: 17Lands
   relicfest: RelicFest
-  historia: Història
+  història: Història
   jump in: Jump In!
   universes beyond: Universes Beyond

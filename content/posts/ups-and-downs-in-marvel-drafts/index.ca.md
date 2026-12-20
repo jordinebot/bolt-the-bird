@@ -2,7 +2,7 @@
 title: "Alts i baixos als Drafts de Marvel"
 date: 2026-08-07T20:23:40+02:00
 author: "Jordi Nebot"
-tags: [arena, limited, draft, MSH, EOE]
+tags: [arena, limited, draft, MSH, EOE, marvel]
 credit: [Alexander Gering]
 coverAiModified: true
 description: "Un repàs als meus Drafts de Marvel Super Heroes i Edge of Eternities: baralles memorables, cartes destacades i resultats ben diversos."

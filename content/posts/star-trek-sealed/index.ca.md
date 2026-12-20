@@ -3,7 +3,7 @@ title: "Star Trek Sealed: Primeres impressions"
 date: 2026-11-13T21:18:34+01:00
 author: "Jordi Nebot"
 description: "Les meves primeres impressions de Star Trek a MTG Arena després de jugar dos esdeveniments Sealed i explorar les mecàniques de la col·lecció."
-tags: [TRK, arena, limited, sealed]
+tags: [arena, limited, sealed, TRK]
 credit: [David Robert Hovey, Ron Lemen, Nicky Barkla]
 creditLink:
   [

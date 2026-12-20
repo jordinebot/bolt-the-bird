@@ -2,7 +2,7 @@
 title: "Lessons from My First Marvel Draft"
 date: 2026-06-27T13:53:07+02:00
 author: "Jordi Nebot"
-tags: [arena, limited, draft, MSH]
+tags: [arena, limited, draft, MSH, marvel]
 description: "My first Marvel Super Heroes Draft ends 1-3 with an Azorius deck; I review the picks and games that shaped the result."
 ---
 
