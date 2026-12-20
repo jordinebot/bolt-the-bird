@@ -1,8 +1,8 @@
 featured:
-  - { tag: arena, cover: /posts/back-to-mtg-arena }
-  - { tag: limited, cover: /posts/reality-fracture-sealed }
-  - { tag: draft, cover: /posts/having-a-dwarven-good-time }
-  - { tag: modern, cover: /posts/domain-zoo-now-what }
+  - tag: arena
+  - tag: limited
+  - tag: draft
+  - tag: modern
 
 # Newest releases first. MH4 is discussed as a possible future set.
 collection:
