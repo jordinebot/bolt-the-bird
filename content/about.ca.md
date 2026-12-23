@@ -1,7 +1,7 @@
 ---
 title: "Quant a"
 date: 2026-05-12T10:33:14+02:00
-image: "/images/cover.webp"
+image: "/images/bolt-the-bird.svg"
 ---
 
 Vaig començar a jugar a [Magic: The Gathering](https://ca.wikipedia.org/wiki/Magic:_The_Gathering) cap al 1994, en temps de {{< set-name "3ED" "Revised" >}} quan {{< set-name "FEM" "Fallen Empires" >}} acabava de sortir. La meva primera baralla, que vaig comprar a un noi al local on anàvem cada divendres i dissabte a la tarda a jugar i intercanviar cartes, era monoblack. Recordo que tenia {{< cardname "Erg Raiders|3ed" >}}, {{< cardname "Drudge Skeletons|3ed" >}} i {{< cardname "Howl from Beyond|3ed" >}}. Les millors cartes eren un {{< cardname "Demonic Tutor|3ed" >}} i {{< cardname "Demonic Hordes|3ed" >}}, que encara conservo. Diria que vaig jugar regularment fins el 1996, en algun moment entre {{< set-name "HML" "Homelands" >}} i {{< set-name "ALL" "Alliances" >}}.
