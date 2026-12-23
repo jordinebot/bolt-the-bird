@@ -57,7 +57,7 @@ There are a couple of other consequences:
 - If I enchant a creature with two copies of {{< cardname "Armadillo Cloak|inv|229" >}}, I gain twice as much life. Multiple instances of _lifelink_ on the same creature, however, are redundant.
 - If an Aura enchants an opponent's creature, with {{< cardname "Armadillo Cloak|inv|229" >}} it's the controller of the Aura who gains life; with {{< cardname "Unflinching Courage|dgm|111" >}}, it's the creature's controller.
 
-So it isn't simply a matter of whether the cards were printed before or after _lifelink_ was introduced as a keyword. They are [two different effects](https://mtg.wtf/card/f06/2/Armadillo-Cloak).
+So it isn't simply a matter of whether the cards were printed before or after _lifelink_ was introduced as a keyword. They are two different effects.
 
 ## 3. Oblivion Ring vs. Banishing Light
 

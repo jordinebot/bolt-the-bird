@@ -56,7 +56,7 @@ Hi ha un parell de conseqüències més:
 - Si una criatura té dues còpies d'{{< cardname "Armadillo Cloak|inv|229" >}}, guanyaré el doble de vides. Dues instàncies de _lifelink_ sobre la mateixa criatura, en canvi, són redundants.
 - Si encanten una criatura de l'oponent, amb {{< cardname "Armadillo Cloak|inv|229" >}} les vides les guanya qui controla l'aura; amb {{< cardname "Unflinching Courage|dgm|111" >}} les guanya qui controla la criatura.
 
-No és, doncs, simplement una qüestió de si les cartes són anteriors o posteriors a la introducció de la paraula clau _lifelink_. Són [dos efectes diferents](https://mtg.wtf/card/f06/2/Armadillo-Cloak).
+No és, doncs, simplement una qüestió de si les cartes són anteriors o posteriors a la introducció de la paraula clau _lifelink_. Són dos efectes diferents.
 
 ## 3. Oblivion Ring vs. Banishing Light
 
