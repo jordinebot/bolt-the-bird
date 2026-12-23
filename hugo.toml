@@ -18,7 +18,7 @@ title = "Bolt the Bird!"
   googleTagID = "G-Q2VCWFH77S"
 
   [params.home]
-    sidebarLogo = "/images/bolt-the-bird.svg"
+    sidebarLogo = "/images/cover-dark-sidebar.webp"
     postCount = 6
 
   [params.list]
