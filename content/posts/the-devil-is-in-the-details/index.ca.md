@@ -7,7 +7,7 @@ tags: [regles]
 draft: true
 ---
 
-Avui he descobert una cosa que m'ha sorprès. Des de fa molt de temps, tenia al cap que {{< cardname "Hydroblast|ice|72" >}} i {{< cardname "Blue Elemental Blast|4ed|63" >}} eren funcionalment la mateixa carta. Si mai necessitava quatre còpies d'aquest efecte al _sideboard_, em semblava que era pràcticament indiferent quina de les dues jugava. Resulta que no és ben bé així.
+Avui he descobert una cosa que m'ha sorprès. Des de fa molt de temps, tenia al cap que {{< cardname "Hydroblast|ice|72" >}} i {{< cardname "Blue Elemental Blast|3ed" >}} eren funcionalment la mateixa carta. Si mai necessitava quatre còpies d'aquest efecte al _sideboard_, em semblava que era pràcticament indiferent quina de les dues jugava. Resulta que no és ben bé així.
 
 I això m'ha fet pensar: quantes altres cartes de _Magic_ donem per equivalents sense haver-nos aturat a llegir amb gaire atenció el seu text? He estat buscant alguns exemples i n'he trobat de molt curiosos. Alguns són clàssics que segurament molts de vosaltres ja coneixeu; d'altres m'han sorprès més.
 
@@ -17,22 +17,22 @@ Us proposo deu situacions. Abans de llegir l'explicació de cadascuna, intenteu 
 
 ## 1. Hydroblast vs. Blue Elemental Blast
 
-{{< combo "Hydroblast|ice|72" "Blue Elemental Blast|4ed|63" >}}
+{{< combo "Hydroblast|ice|72" "Blue Elemental Blast|3ed" >}}
 
 Vull destruir una criatura vermella de l'oponent i ell té un {{< cardname "Spellskite|nph|159" >}} incolor al camp de batalla. Quina de les dues cartes hauria de jugar?
 
 Fixeu-vos on apareix la paraula _red_ en l'opció de contrarestar:
 
 - {{< cardname "Hydroblast|ice|72" >}}: _Counter target spell if it's red._
-- {{< cardname "Blue Elemental Blast|4ed|63" >}}: _Counter target red spell._
+- {{< cardname "Blue Elemental Blast|3ed" >}}: _Counter target red spell._
 
-I el mateix passa amb l'opció de destruir un permanent. {{< cardname "Hydroblast|ice|72" >}} comprova el color del seu _target_ quan es resol, mentre que {{< cardname "Blue Elemental Blast|4ed|63" >}} exigeix que sigui vermell tant quan es tria com quan es resol.
+I el mateix passa amb l'opció de destruir un permanent. {{< cardname "Hydroblast|ice|72" >}} comprova el color del seu _target_ quan es resol, mentre que {{< cardname "Blue Elemental Blast|3ed" >}} exigeix que sigui vermell tant quan es tria com quan es resol.
 
-Això vol dir que puc jugar un {{< cardname "Hydroblast|ice|72" >}} fent _target_ a una de les meves pròpies terres, encara que no sigui vermella, si l'únic que vull és disparar una habilitat de _prowess_ o incrementar el nombre d'encanteris jugats de cara a _storm_. Amb {{< cardname "Blue Elemental Blast|4ed|63" >}} no ho puc fer.
+Això vol dir que puc jugar un {{< cardname "Hydroblast|ice|72" >}} fent _target_ a una de les meves pròpies terres, encara que no sigui vermella, si l'únic que vull és disparar una habilitat de _prowess_ o incrementar el nombre d'encanteris jugats de cara a _storm_. Amb {{< cardname "Blue Elemental Blast|3ed" >}} no ho puc fer.
 
-Però en la situació del {{< cardname "Spellskite|nph|159" >}}, aquesta flexibilitat em juga en contra. L'oponent pot redirigir l'{{< cardname "Hydroblast|ice|72" >}} que volia destruir la criatura vermella cap al {{< cardname "Spellskite|nph|159" >}}. Quan es resolgui, com que és incolor, no el destruirà. En canvi, no pot redirigir-hi {{< cardname "Blue Elemental Blast|4ed|63" >}}: el {{< cardname "Spellskite|nph|159" >}} no n'és un _target_ legal.
+Però en la situació del {{< cardname "Spellskite|nph|159" >}}, aquesta flexibilitat em juga en contra. L'oponent pot redirigir l'{{< cardname "Hydroblast|ice|72" >}} que volia destruir la criatura vermella cap al {{< cardname "Spellskite|nph|159" >}}. Quan es resolgui, com que és incolor, no el destruirà. En canvi, no pot redirigir-hi {{< cardname "Blue Elemental Blast|3ed" >}}: el {{< cardname "Spellskite|nph|159" >}} no n'és un _target_ legal.
 
-Exactament la mateixa diferència existeix entre {{< cardname "Pyroblast|ice|213" >}} i {{< cardname "Red Elemental Blast|4ed|218" >}}.
+Exactament la mateixa diferència existeix entre {{< cardname "Pyroblast|ice|213" >}} i {{< cardname "Red Elemental Blast|3ed" >}}.
 
 ## 2. Armadillo Cloak vs. Unflinching Courage
 
@@ -133,7 +133,7 @@ Totes dues cartes copien un instant o conjur i permeten escollir nous _targets_ 
 
 Per tant, el {{< cardname "Swords to Plowshares|ice|54" >}} copiat amb {{< cardname "Fork|3ed|153" >}} serà vermell i podrà fer _target_ al {{< cardname "Black Knight|3ed|95" >}}. Amb {{< cardname "Reverberate|m11|155" >}}, la còpia continuarà sent blanca i la protecció del cavaller impedirà que sigui un _target_ legal.
 
-I, per tancar el cercle amb el primer exemple del post, un {{< cardname "Blue Elemental Blast|4ed|63" >}} podria contrarestar aquella còpia vermella del {{< cardname "Swords to Plowshares|ice|54" >}}!
+I, per tancar el cercle amb el primer exemple del post, un {{< cardname "Blue Elemental Blast|3ed" >}} podria contrarestar aquella còpia vermella del {{< cardname "Swords to Plowshares|ice|54" >}}!
 
 ## 9. Undying Evil vs. Undying Malice
 
