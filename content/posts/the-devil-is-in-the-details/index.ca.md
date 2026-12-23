@@ -4,6 +4,9 @@ date: 2026-12-23
 author: "Jordi Nebot"
 description: "Deu parelles de cartes de Magic que semblen fer el mateix, però que amaguen petites diferències en les regles que poden arribar a decidir una partida."
 tags: [regles]
+credit: [Richard Thomas, Kaja Foglio]
+creditLink:
+  [https://x.com/rich_thomas_op, https://www.instagram.com/kajafoglio/]
 coverAiGenerated: true
 ---
 
