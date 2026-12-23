@@ -9,11 +9,11 @@ draft: true
 
 Avui he descobert una cosa que m'ha sorprès. Des de fa molt de temps, tenia al cap que {{< cardname "Hydroblast|ice|72" >}} i {{< cardname "Blue Elemental Blast|3ed" >}} eren funcionalment la mateixa carta. Si mai necessitava quatre còpies d'aquest efecte al _sideboard_, em semblava que era pràcticament indiferent quina de les dues jugava. Resulta que no és ben bé així.
 
-I això m'ha fet pensar: quantes altres cartes de _Magic_ donem per equivalents sense haver-nos aturat a llegir amb gaire atenció el seu text? He estat buscant alguns exemples i n'he trobat de molt curiosos. Alguns són clàssics que segurament molts de vosaltres ja coneixeu; d'altres m'han sorprès més.
+I això m'ha fet pensar: quantes altres cartes de _Magic_ donem per equivalents sense haver-nos aturat a llegir amb gaire atenció el seu text? He estat buscant alguns exemples i n'he trobat de molt curiosos. Alguns són clàssics força coneguts; d'altres m'han sorprès més.
 
 <!--more-->
 
-Us proposo deu situacions. Abans de llegir l'explicació de cadascuna, intenteu esbrinar si les dues cartes donarien el mateix resultat. Ens fixarem en el text Oracle vigent, que és el que preval sobre el text imprès, i en les [regles de Magic](https://magic.wizards.com/en/rules).
+Aquí hi ha una llista de deu situacions en què aquestes petites diferències poden arribar a ser decisives. Per analitzar-les, he partit del text Oracle vigent, que és el que preval sobre el text imprès, i de les [regles de Magic](https://magic.wizards.com/en/rules).
 
 ## 1. Hydroblast vs. Blue Elemental Blast
 
@@ -21,7 +21,7 @@ Us proposo deu situacions. Abans de llegir l'explicació de cadascuna, intenteu 
 
 Vull destruir una criatura vermella de l'oponent i ell té un {{< cardname "Spellskite|nph|159" >}} incolor al camp de batalla. Quina de les dues cartes hauria de jugar?
 
-Fixeu-vos on apareix la paraula _red_ en l'opció de contrarestar:
+La clau és la posició de la paraula _red_ en l'opció de contrarestar:
 
 - {{< cardname "Hydroblast|ice|72" >}}: _Counter target spell if it's red._
 - {{< cardname "Blue Elemental Blast|3ed" >}}: _Counter target red spell._
@@ -34,7 +34,7 @@ Però en la situació del {{< cardname "Spellskite|nph|159" >}}, aquesta flexibi
 
 Exactament la mateixa diferència existeix entre {{< cardname "Pyroblast|ice|213" >}} i {{< cardname "Red Elemental Blast|3ed" >}}.
 
-I encara hi podem afegir un petit gir de guió. Imaginem que, en resposta a qualsevol de les dues cartes, l'oponent juga un {{< cardname "Quickchange|rav|62" >}} per fer que la criatura vermella que vull destruir passi a ser només blava.
+I encara hi ha un possible gir de guió: l'oponent respon a qualsevol de les dues cartes jugant un {{< cardname "Quickchange|rav|62" >}} per fer que la criatura vermella que vull destruir passi a ser només blava.
 
 - L'{{< cardname "Hydroblast|ice|72" >}} es resol, però no destrueix la criatura perquè ja no és vermella.
 - El {{< cardname "Blue Elemental Blast|3ed" >}} no es resol, perquè el seu _target_ ha deixat de ser legal.
@@ -80,9 +80,9 @@ Acabo de jugar un d'aquests encantaments i faig _target_ a una criatura de l'opo
 
 L'oponent juga i controla un encantament. Jo tinc un artefacte al camp de batalla i ell decideix destruir-me'l amb un d'aquests instants. Puc utilitzar {{< cardname "Deflecting Swat|c20|50" >}} per redirigir l'encanteri cap al seu propi encantament?
 
-A priori, {{< cardname "Return to Nature|war|175" >}} sembla una versió millor de {{< cardname "Naturalize|ons|275" >}}: pel mateix cost pots destruir un artefacte, un encantament o exiliar una carta del cementiri.
+A priori, {{< cardname "Return to Nature|war|175" >}} sembla una versió millor de {{< cardname "Naturalize|ons|275" >}}: pel mateix cost permet destruir un artefacte o un encantament, o bé exiliar una carta del cementiri.
 
-Però {{< cardname "Naturalize|ons|275" >}} ofereix la possibilitat de destruir un artefacte o un encantament amb una única instrucció. {{< cardname "Return to Nature|war|175" >}}, en canvi, és un encanteri modal: cal escollir una de les tres opcions quan el jugues.
+Però {{< cardname "Naturalize|ons|275" >}} ofereix la possibilitat de destruir un artefacte o un encantament amb una única instrucció. {{< cardname "Return to Nature|war|175" >}}, en canvi, és un encanteri modal: cal escollir una de les tres opcions en el moment de jugar-lo.
 
 Amb {{< cardname "Deflecting Swat|c20|50" >}} puc canviar el _target_ de {{< cardname "Naturalize|ons|275" >}} d'un artefacte a un encantament. Amb {{< cardname "Return to Nature|war|175" >}}, en canvi, només puc escollir un altre artefacte, perquè l'oponent ja ha triat el mode de destruir un artefacte i {{< cardname "Deflecting Swat|c20|50" >}} no em permet canviar el mode.
 
@@ -109,7 +109,7 @@ El mateix truc funciona amb una criatura que s'ha jugat fent servir el manà de 
 
 He jugat un {{< cardname "Act of Treason|m10|124" >}} per prendre-li temporalment el control d'una criatura a l'oponent. Què passa si, abans d'acabar el torn, faig un _blink_ a la criatura amb una d'aquestes cartes?
 
-A banda del _rebound_ d'{{< cardname "Ephemerate|mh1|7" >}}, tots dos instants exilien una criatura que controlo i la tornen immediatament al camp de batalla. Però fixeu-vos en un petit detall:
+A banda del _rebound_ d'{{< cardname "Ephemerate|mh1|7" >}}, tots dos instants exilien una criatura que controlo i la tornen immediatament al camp de batalla. Però hi ha un petit detall:
 
 - {{< cardname "Cloudshift|avr|12" >}} la retorna sota el meu control.
 - {{< cardname "Ephemerate|mh1|7" >}} la retorna sota el control del seu propietari.
@@ -168,12 +168,10 @@ Amb {{< cardname "Mission Briefing|grn|44" >}}, en canvi, puc escollir {{< cardn
 
 A més, {{< cardname "Snapcaster Mage|isd|78" >}} fa _target_ a la carta del cementiri i {{< cardname "Mission Briefing|grn|44" >}} no: aquesta darrera em permetria escollir una carta del cementiri fins i tot si hi ha un {{< cardname "Ground Seal|ody|242" >}} al camp de batalla. I no cal que esculli la carta fins després de fer _surveil_, durant la resolució de {{< cardname "Mission Briefing|grn|44" >}}.
 
-Si voleu aprofundir en aquest cas, us recomano [aquest article de Cranial Insertion](https://www.cranial-insertion.com/article/4102), en què precisament s'analitzen diverses maneres de jugar un {{< cardname "Archive Trap|zen|41" >}}.
+En [aquest article de Cranial Insertion](https://www.cranial-insertion.com/article/4102) s'analitzen precisament diverses maneres de jugar un {{< cardname "Archive Trap|zen|41" >}}.
 
 ## Conclusió
 
 Suposo que és una de les coses que m'agraden de _Magic_: per molts anys que faci que hi jugo, de tant en tant una carta que he vist desenes de vegades aconsegueix sorprendre'm. I de vegades n'hi ha prou de canviar una paraula de lloc.
 
 Anomenem dues cartes funcionalment equivalents perquè, en la majoria de les partides, les utilitzem per fer el mateix. No cal memoritzar totes les excepcions, però crec que parar atenció a què diu exactament el text d'una carta (i no només a l'efecte amb què ens hem acostumat a associar-la) ens pot estalviar alguna sorpresa desagradable.
-
-Quantes d'aquestes diferències coneixíeu? Se us acut alguna altra parella de cartes que sembli fer el mateix però que, a l'hora de la veritat, no ho faci?
