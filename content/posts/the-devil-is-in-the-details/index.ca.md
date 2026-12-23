@@ -34,6 +34,13 @@ Però en la situació del {{< cardname "Spellskite|nph|159" >}}, aquesta flexibi
 
 Exactament la mateixa diferència existeix entre {{< cardname "Pyroblast|ice|213" >}} i {{< cardname "Red Elemental Blast|3ed" >}}.
 
+I encara hi podem afegir un petit gir de guió. Imaginem que, en resposta a qualsevol de les dues cartes, l'oponent juga un {{< cardname "Quickchange|rav|62" >}} per fer que la criatura vermella que vull destruir passi a ser només blava.
+
+- L'{{< cardname "Hydroblast|ice|72" >}} es resol, però no destrueix la criatura perquè ja no és vermella.
+- El {{< cardname "Blue Elemental Blast|3ed" >}} no es resol, perquè el seu _target_ ha deixat de ser legal.
+
+I a l'inrevés? Puc jugar un {{< cardname "Hydroblast|ice|72" >}} fent _target_ a una criatura verda de l'oponent i, abans que es resolgui, jugar un {{< cardname "Quickchange|rav|62" >}} per fer-la vermella. Quan es resolgui l'{{< cardname "Hydroblast|ice|72" >}}, destruirà la criatura. Amb {{< cardname "Blue Elemental Blast|3ed" >}}, en canvi, hauria d'haver canviat el color de la criatura abans de poder-lo jugar.
+
 ## 2. Armadillo Cloak vs. Unflinching Courage
 
 {{< combo "Armadillo Cloak|inv|229" "Unflinching Courage|dgm|111" >}}
