@@ -4,6 +4,9 @@ date: 2026-12-23
 author: "Jordi Nebot"
 description: "Ten pairs of Magic cards that seem to do the same thing but hide subtle differences in the rules that can decide a game."
 tags: [rules]
+credit: [Richard Thomas, Kaja Foglio]
+creditLink:
+  [https://x.com/rich_thomas_op, https://www.instagram.com/kajafoglio/]
 aiTranslated: true
 coverAiGenerated: true
 ---
