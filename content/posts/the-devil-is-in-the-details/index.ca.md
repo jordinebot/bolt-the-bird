@@ -4,7 +4,7 @@ date: 2026-12-23
 author: "Jordi Nebot"
 description: "Deu parelles de cartes de Magic que semblen fer el mateix, però que amaguen petites diferències en les regles que poden arribar a decidir una partida."
 tags: [regles]
-draft: true
+coverAiGenerated: true
 ---
 
 Avui he descobert una cosa que m'ha sorprès. Des de fa molt de temps, tenia al cap que {{< cardname "Hydroblast|ice|72" >}} i {{< cardname "Blue Elemental Blast|3ed" >}} eren funcionalment la mateixa carta. Si mai necessitava quatre còpies d'aquest efecte al _sideboard_, em semblava que era pràcticament indiferent quina de les dues jugava. Resulta que no és ben bé així.

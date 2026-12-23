@@ -1,11 +1,11 @@
 ---
-title: "Magic Is a Game of Words"
+title: "The Devil is in the details"
 date: 2026-12-23
 author: "Jordi Nebot"
 description: "Ten pairs of Magic cards that seem to do the same thing but hide subtle differences in the rules that can decide a game."
 tags: [rules]
-draft: true
 aiTranslated: true
+coverAiGenerated: true
 ---
 
 Today I learned something that surprised me. For a long time, I thought {{< cardname "Hydroblast|ice|72" >}} and {{< cardname "Blue Elemental Blast|3ed" >}} were functionally the same card. If I ever needed four copies of that effect in my sideboard, I figured it hardly mattered which of the two I played. It turns out that's not quite true.
