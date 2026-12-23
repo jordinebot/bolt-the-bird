@@ -1,5 +1,5 @@
 ---
-title: "El diable és en els detalls"
+title: "Magic és un joc de paraules"
 date: 2026-12-23
 author: "Jordi Nebot"
 description: "Deu parelles de cartes de Magic que semblen fer el mateix, però que amaguen petites diferències en les regles que poden arribar a decidir una partida."
