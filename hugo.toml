@@ -24,6 +24,12 @@ title = "Bolt the Bird!"
   [params.list]
     postCount = 8 # Posts per archive page.
 
+  [params.comments]
+    enabled = true
+    endpoint = "https://comments.bolt-the-bird.com"
+    sections = ["posts"]
+    shareTranslations = true
+
 [taxonomies]
   tag = "tags"
 
@@ -99,6 +105,10 @@ title = "Bolt the Bird!"
       weight = 30
       [languages.en.menus.footer.params]
         icon = "rss"
+    [[languages.en.menus.footer]]
+      name = "Comments & privacy"
+      url = "/about/#comments-privacy"
+      weight = 40
 
   [languages.ca]
     label = "Català"
@@ -160,3 +170,7 @@ title = "Bolt the Bird!"
       weight = 30
       [languages.ca.menus.footer.params]
         icon = "rss"
+    [[languages.ca.menus.footer]]
+      name = "Comentaris i privacitat"
+      url = "/ca/about/#comments-privacy"
+      weight = 40
