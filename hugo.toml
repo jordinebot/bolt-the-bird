@@ -47,7 +47,7 @@ title = "Bolt the Bird!"
     weight = 1
 
     [languages.en.params]
-      description = "Magic: The Gathering draft logs, Arena runs, deck notes, and tournament reports."
+      description = "Cardboard, games, and the occasional musings of a Planeswalker."
       [languages.en.params.footer]
         tagline = "always (at) bolt-the-bird (dot) com"
         # Optional legal copy rendered by Leyline in the global footer.
@@ -106,7 +106,7 @@ title = "Bolt the Bird!"
     weight = 2
 
     [languages.ca.params]
-      description = "Drafts de Magic: The Gathering, partides a Arena, notes de baralles i cròniques de tornejos."
+      description = "Cartronets, partides i altres cabòries d'un Planeswalker."
       blogTitle = "Bolt the Bird!"
       pageTitle = "Bolt the Bird! | Un blog personal sobre Magic: The Gathering"
       [languages.ca.params.footer]
