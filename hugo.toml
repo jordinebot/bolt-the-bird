@@ -19,7 +19,7 @@ title = "Bolt the Bird!"
 
   [params.home]
     sidebarLogo = "/images/bolt-the-bird.webp"
-    postCount = 6
+    postCount = 8
 
   [params.list]
     postCount = 8 # Posts per archive page.
@@ -27,6 +27,9 @@ title = "Bolt the Bird!"
   [params.comments]
     enabled = true
     endpoint = "https://comments.bolt-the-bird.com"
+    authorPlaceholder = "Jace Beleren"
+    emailPlaceholder = "jace@ravnica.com"
+    websitePlaceholder = "https://planeswalkers.com"
     sections = ["posts"]
     shareTranslations = true
 
