@@ -18,16 +18,3 @@ Recently, I got into Modern and I even played my first tournament in many years!
 
 **Contact**  
 always (at) bolt-the-bird (dot) com
-
-
-## Comments and privacy {#comments-privacy}
-
-Comments on Bolt the Bird! are powered by [Isso](https://isso-comments.de/), an open-source comment system hosted separately on Railway at `comments.bolt-the-bird.com`. It does not add advertising or analytics trackers to the comment section, and Gravatar is disabled. This note describes the comment service, not other parts of the site.
-
-No account is required. Name, email address and website are optional. If a comment is approved, its content and any supplied display name and website may be visible to other readers. The email address is not displayed publicly. Please avoid including private information in your comment.
-
-Isso stores submitted comments and their associated data, including a truncated network address for abuse prevention. Technical cookies and identifiers support comment functionality, such as allowing you to edit or delete a recent comment. Railway and the application may also process technical request and moderation logs to operate and protect the service.
-
-All new comments are moderated before publication. Pending comments that are not reviewed are purged after 30 days. Published comments are retained as part of the discussion until removed; backups and technical logs may retain copies for a limited time depending on the service's retention settings.
-
-To ask about the data associated with your comments or request their removal, contact the blog owner using the address above. Reply email notifications are currently disabled.

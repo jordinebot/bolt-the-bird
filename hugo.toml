@@ -53,6 +53,7 @@ title = "Bolt the Bird!"
     weight = 1
 
     [languages.en.params]
+      commentsNote = "We review comments before publishing them. Any name and website you provide will be public. Your email stays private. Isso stores a shortened IP address to prevent abuse."
       description = "Cardboard, games, and the occasional musings of a Planeswalker."
       [languages.en.params.footer]
         tagline = "always (at) bolt-the-bird (dot) com"
@@ -105,10 +106,6 @@ title = "Bolt the Bird!"
       weight = 30
       [languages.en.menus.footer.params]
         icon = "rss"
-    [[languages.en.menus.footer]]
-      name = "Comments & privacy"
-      url = "/about/#comments-privacy"
-      weight = 40
 
   [languages.ca]
     label = "Català"
@@ -116,6 +113,7 @@ title = "Bolt the Bird!"
     weight = 2
 
     [languages.ca.params]
+      commentsNote = "Revisem els comentaris abans de publicar-los. El nom i el web que indiquis seran públics. El correu electrònic és privat. Isso desa una versió escurçada de l’adreça IP per prevenir abusos."
       description = "Cartronets, partides i altres cabòries d'un Planeswalker."
       blogTitle = "Bolt the Bird!"
       pageTitle = "Bolt the Bird! | Un blog personal sobre Magic: The Gathering"
@@ -170,7 +168,3 @@ title = "Bolt the Bird!"
       weight = 30
       [languages.ca.menus.footer.params]
         icon = "rss"
-    [[languages.ca.menus.footer]]
-      name = "Comentaris i privacitat"
-      url = "/ca/about/#comments-privacy"
-      weight = 40
