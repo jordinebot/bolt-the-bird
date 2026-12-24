@@ -67,6 +67,19 @@ See [Railway root directories and watch paths](https://docs.railway.com/builds/b
   hosting/log retention, moderation and deletion procedures in the blog's privacy
   information. No analytics are added by this deployment.
 
+## Admin usability styles
+
+`admin-overrides.css` is appended to the upstream `admin.css` at image build
+time. It fixes editing widths, empty editable author/email/website fields,
+wrapping of filter/search controls, and action affordances. It does not change
+the public comment stylesheet or admin JavaScript. Recheck the upstream
+selectors when upgrading the pinned Isso version.
+
+After deploying, open `/admin/` and edit a test comment. Confirm that the
+textarea fills the comment box, empty editable fields remain usable, and
+Cancel/Send are shown only while editing. Check the filter/search controls
+at narrow browser widths and verify the site comment form is unchanged.
+
 ## Smoke test / persistence
 
 From a terminal, after deploying (replace the hostname):
