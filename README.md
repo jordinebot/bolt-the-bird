@@ -1,4 +1,4 @@
-![Bolt the bird!](./static/images/cover.webp)
+![Bolt the bird!](./static/images/bolt-the-bird.webp)
 
 ## Featured tag covers
 
