@@ -1,0 +1,181 @@
+/* Usability fixes for Isso 0.14.0's administration page only.
+ * Appended to upstream admin.css by the Dockerfile. */
+.header {
+    padding-inline: 1em;
+}
+
+/* Keep filters, sorting and search usable at narrower viewport widths. */
+.outer .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65em;
+}
+
+.outer .filters::before,
+.outer .filters::after {
+    display: none;
+}
+
+.filters .mode,
+.filters .group,
+.filters .pagination,
+.filters .search {
+    float: none;
+    margin: 0;
+    min-width: 0;
+}
+
+.filters .mode {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em;
+}
+
+.filters .label {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.filters .pagination {
+    margin-left: auto;
+}
+
+.filters .search {
+    flex: 1 1 28em;
+    max-width: 100%;
+}
+
+.search form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.4em;
+}
+
+.search .search__input {
+    flex: 1 1 13em;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    text-align: left;
+}
+
+.search .search__button {
+    margin: 0;
+}
+
+/* The editor is inserted into .isso-text pre, not .text-wrapper .text. */
+#isso-root .isso-text pre textarea.editable {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-height: 8em;
+    margin: 0;
+    padding: 0.65em;
+    resize: vertical;
+    font: inherit;
+    line-height: 1.5;
+}
+
+/* The upstream script makes spans contenteditable even when they are empty. */
+#isso-root .isso-comment-header {
+    overflow-wrap: anywhere;
+}
+
+#isso-root .isso-comment-header .editable {
+    display: inline-block;
+    width: min(14em, 100%);
+    min-height: 2em;
+    margin: 0.2em 0.35em 0.2em 0;
+    vertical-align: middle;
+    background: #fff;
+    overflow-wrap: anywhere;
+}
+
+#isso-root .isso-comment-header [id^="isso-author-"].editable:empty:not(:focus)::before {
+    content: "Author";
+}
+
+#isso-root .isso-comment-header [id^="isso-email-"].editable:empty:not(:focus)::before {
+    content: "Email";
+}
+
+#isso-root .isso-comment-header [id^="isso-website-"].editable:empty:not(:focus)::before {
+    content: "Website";
+}
+
+#isso-root .isso-comment-header .editable:empty:not(:focus)::before {
+    color: #777;
+    font-weight: normal;
+    pointer-events: none;
+}
+
+#isso-root .isso-comment-header .editable:focus,
+#isso-root .isso-text textarea.editable:focus {
+    outline: 2px solid #3584e4;
+}
+
+/* Make the actions easier to distinguish without overriding .hidden. */
+#isso-root .isso-comment-footer > a:not(.hidden) {
+    display: inline-block;
+    top: auto;
+    margin: 0.45em 0.35em 0 0;
+    padding: 0.3em 0.65em;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background: #f5f5f5;
+}
+
+#isso-root .isso-comment-footer > a[id^="send-edit-btn-"]:not(.hidden),
+#isso-root .isso-comment-footer > a.validate:not(.hidden) {
+    background: #e4f4e4;
+    border-color: #9ac69a;
+    color: #245424;
+}
+
+#isso-root .isso-comment-footer > a.delete:not(.hidden) {
+    color: #9c2525;
+}
+
+#isso-root .isso-comment-footer > a:not(.hidden):hover {
+    border-color: #888;
+    text-decoration: underline;
+}
+
+.thread-title {
+    overflow-wrap: anywhere;
+    margin-inline: 1em;
+}
+
+@media (max-width: 48em) {
+    .filters .pagination {
+        margin-left: 0;
+    }
+
+    .filters .search {
+        flex-basis: 100%;
+    }
+
+    .search form {
+        justify-content: flex-start;
+    }
+
+    /* Let the expanded help text wrap instead of extending past the viewport. */
+    .search-tooltip .search-tooltip-text {
+        display: none;
+        position: static;
+        width: auto;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .search-tooltip .search-tooltip-text.show {
+        display: block;
+    }
+
+    .search-tooltip .search-tooltip-text::after {
+        display: none;
+    }
+}
