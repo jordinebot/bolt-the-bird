@@ -18,3 +18,16 @@ Darrerament, he començat a jugar Modern i fins i tot he disputat el meu primer 
 
 **Contacte**  
 always (at) bolt-the-bird (dot) com
+
+
+## Comentaris i privacitat {#comments-privacy}
+
+Els comentaris de Bolt the Bird! funcionen amb [Isso](https://isso-comments.de/), un sistema de comentaris de codi obert allotjat de manera independent a Railway, a `comments.bolt-the-bird.com`. No incorpora seguiment publicitari ni analítica a la secció de comentaris, i Gravatar està desactivat. Aquesta nota descriu el servei de comentaris, no la resta del web.
+
+No cal crear cap compte. El nom, l'adreça electrònica i el web són opcionals. Si s'aprova un comentari, el seu contingut i el nom públic i el web que s'hi hagin indicat poden ser visibles per a la resta de lectors. L'adreça electrònica no es mostra públicament. Evita incloure informació privada al comentari.
+
+Isso desa els comentaris enviats i les dades associades, inclosa una adreça de xarxa truncada per prevenir abusos. Les galetes i els identificadors tècnics permeten el funcionament dels comentaris, com ara editar o eliminar un comentari recent. Railway i l'aplicació també poden tractar registres tècnics de les peticions i de la moderació per operar i protegir el servei.
+
+Tots els comentaris nous es moderen abans de publicar-se. Els comentaris pendents que no es revisen s'eliminen al cap de 30 dies. Els comentaris publicats es conserven com a part de la conversa fins que s'eliminen; les còpies de seguretat i els registres tècnics poden conservar-ne còpies durant un temps limitat, segons la configuració de retenció del servei.
+
+Per consultar les dades associades als teus comentaris o sol·licitar-ne l'eliminació, contacta amb el responsable del blog a través de l'adreça indicada més amunt. Les notificacions de resposta per correu electrònic estan desactivades de moment.
