@@ -1,15 +1,15 @@
 ---
-title: "15 Years Ago, I Finished Last at a Vintage Tournament"
+title: "I Finished Last at a Vintage Tournament"
 date: 2026-12-27
 author: "Jordi Nebot"
-description: "Fifteen years later, I’ve found the Vintage tournament, the winning decklist and even a possible opponent. Does anyone still have the standings from Vilanova del Camí?"
+description: "I wanted to check whether I really had finished last in Vilanova del Camí in 2011. Roger Riera sent me a spreadsheet with two tabs."
 tags: [vintage, tournaments, history]
 aiTranslated: true
 ---
 
 If you asked me who won the second event of the 2011 Catalan Vintage League, I could tell you it was Oscar Merino, that he played _Mana Ichorid_ and that he had three copies of {{< cardname "Darkblast" >}} in his sideboard.
 
-If you asked me who finished last, though, which is the one thing I actually want to know, I’d have to say I think it was me.
+Until a few days ago, though, if you’d asked me who finished last, I’d have said I thought it was me. You’d think I’d have some first-hand knowledge of that one.
 
 <!--more-->
 
@@ -23,19 +23,17 @@ I also remembered playing in a bar that doubled as a restaurant. And for some re
 
 {{< combo "Howling Mine" "Stasis" "Black Vise" >}}
 
-The idea was that we’d each draw an extra card every turn thanks to {{< cardname "Howling Mine" >}}, my opponent would struggle to cast theirs under {{< cardname "Stasis" >}}, and {{< cardname "Black Vise" >}} would deal them a point of damage for every card over four in their hand during their upkeep.
+As I remembered it, the idea was that we’d each draw an extra card every turn thanks to {{< cardname "Howling Mine" >}}, my opponent would struggle to cast theirs under {{< cardname "Stasis" >}}, and {{< cardname "Black Vise" >}} would deal them a point of damage for every card over four in their hand during their upkeep.
 
-## The deck I think I played
+## The deck I thought I’d played
 
-I’ve tried to piece the rest of the deck together from memory. I wouldn’t swear to all 60 cards, but I think it looked pretty close to this.
+I was so sure I’d played {{< cardname "Stasis" >}} that before I found the standings I sat down and pieced the deck together from memory. I even got it to exactly 60 cards.
 
-{{< deck id="vintage-stasis-2011" >}}
+{{< deck id="vintage-stasis-2011" title="Stasis · Reconstructed from memory" >}}
 
-Looking at it now, one thing makes me smile. I had four copies of {{< cardname "Swords to Plowshares" >}} and four of {{< cardname "Wrath of God" >}} in case my opponent managed to get a creature onto the battlefield. What if I managed to get one out myself?
+I even went to the trouble of explaining my choice of {{< cardname "Serra Angel" >}}. Since it doesn’t tap to attack, it doesn’t care about {{< cardname "Stasis" >}}. And with {{< cardname "Kismet" >}} in play, any creatures my opponent played to block it would enter tapped.
 
-Well, it turns out I’d picked a pretty good creature. {{< cardname "Serra Angel" >}} could attack without tapping. With {{< cardname "Stasis" >}} on the table, vigilance was a pretty big deal. And with {{< cardname "Kismet" >}} in play, any would-be blocker my opponent played would come in tapped.
-
-How I kept paying the blue mana for {{< cardname "Stasis" >}} every upkeep once I ran out of Islands in hand is another story.
+The only thing I couldn’t quite remember was how I kept paying the blue mana for {{< cardname "Stasis" >}} every upkeep once I ran out of Islands in hand.
 
 ## What if I check my calendar?
 
@@ -75,10 +73,44 @@ I loved reading it because, of everything I’ve found, it comes closest to what
 
 It’s taken me a little longer.
 
-I’ve tried tracking down the full standings on the _Eternal Català_ forum and digging up archived copies on the _Wayback Machine_. So far, no luck. For once, I’m really interested in the results of a _Magic_ tournament and the Top 8 just won’t cut it.
+I tried digging up the standings on the _Eternal Català_ forum and the _Wayback Machine_ without much luck. Eventually it occurred to me that it might be easier to find someone who’d played in the tournament.
 
-If any of the other 51 players or the organizers still have **the final standings, pairings from any round or a photo of the results sheet** from February 26, 2011, I’d love to hear from you in the comments.
+I tracked down Roger Riera, better known as _gRR!!_ on _Eternal Català_, on Instagram and sent him a message. How do you explain to a complete stranger that you need proof you finished last at a _Magic_ tournament fifteen years ago?
 
-And if you remember playing against some guy who kept handing you extra cards with a {{< cardname "Howling Mine" >}} while you had a {{< cardname "Metalworker" >}} on the table, I’d love to hear from you too.
+Roger was an absolute pleasure to talk to. He sent me a spreadsheet.
 
-Especially if you remember how I paid for {{< cardname "Stasis" >}}.
+The first tab had the full standings. I scrolled straight to the bottom.
+
+| Place | Player | Points | Deck |
+| --- | --- | --- | --- |
+| 52nd out of 52 | Jordi Nebot | 0 | Underworld Dreams Deck |
+
+The only player out of 52 with zero points. I didn’t even have to check the tiebreakers.
+
+Hang on. **{{< cardname "Underworld Dreams" >}}?**
+
+## Turns out I wasn’t playing Stasis
+
+The second tab had my decklist. Sideboard and all.
+
+{{< deck id="vintage-underworld-dreams-2011" >}}
+
+I’ve worked out how I paid the upkeep on {{< cardname "Stasis" >}}.
+
+I didn’t.
+
+Of the 60 cards I’d written down from memory, I’d got 16 right, counting the five Islands. I did have all four copies of {{< cardname "Swords to Plowshares" >}}, but they were in the sideboard along with two Plains. And after all the trouble I’d gone to explaining why I’d played {{< cardname "Serra Angel" >}}, there wasn’t one in sight.
+
+{{< combo "Forced Fruition" "Underworld Dreams" "Black Vise" >}}
+
+With {{< cardname "Forced Fruition" >}} and {{< cardname "Underworld Dreams" >}} on the battlefield, every spell my opponent cast would have them draw seven cards and take seven damage. If they still had more than four cards in hand come upkeep, {{< cardname "Black Vise" >}} would take care of the rest.
+
+Come to think of it, what could possibly go wrong with giving a Vintage player seven cards every time they cast a spell?
+
+And I could always sacrifice a {{< cardname "Howling Mine" >}} to {{< cardname "Tinker" >}} and go get {{< cardname "Darksteel Colossus" >}}.
+
+I still don’t know who I played against. There are seven MUD decks in the standings, including Roger’s. The spreadsheet doesn’t have the pairings, though.
+
+Roger, thanks so much for keeping all this for fifteen years and sharing it with me. If you’d only sent me the first tab, I’d be publishing a post right now explaining in painstaking detail how I finished last at a Vintage tournament playing {{< cardname "Stasis" >}}.
+
+Those four copies of {{< cardname "Howling Mine" >}} and four of {{< cardname "Black Vise" >}}, though? I remembered those perfectly.

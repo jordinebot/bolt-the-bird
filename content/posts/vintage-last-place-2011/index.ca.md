@@ -2,13 +2,13 @@
 title: "Vaig quedar últim a un torneig de Vintage"
 date: 2026-12-27
 author: "Jordi Nebot"
-description: "Quinze anys després, he trobat el torneig de Vintage, la llista del guanyador i fins i tot un possible rival. Algú conserva la classificació de Vilanova del Camí?"
+description: "Volia comprovar si realment havia quedat últim a Vilanova del Camí el 2011. En Roger Riera em va passar un Excel amb dues pestanyes."
 tags: [vintage, tornejos, història]
 ---
 
 Si algú em preguntés qui va guanyar el segon torneig de la Lliga Catalana de Vintage del 2011, li podria dir que va ser l’Oscar Merino, que jugava _Mana Ichorid_ i que duia tres còpies de {{< cardname "Darkblast" >}} al _sideboard_.
 
-Ara bé, si em preguntés qui va quedar últim, que és precisament el que m’interessa saber, li hauria de dir que em sembla que vaig ser jo.
+En canvi, fins fa uns dies, si m’haguessin preguntat qui havia quedat últim, hauria dit que em semblava que jo. I mira que d’això sí que hauria de tenir informació de primera mà.
 
 <!--more-->
 
@@ -22,19 +22,17 @@ També recordava que jugàvem en un bar restaurant i, curiosament, em veia amb c
 
 {{< combo "Howling Mine" "Stasis" "Black Vise" >}}
 
-La idea era que amb la {{< cardname "Howling Mine" >}} tots dos robéssim una carta de més cada torn, que amb l’{{< cardname "Stasis" >}} el meu rival tingués problemes per jugar les seves i que el {{< cardname "Black Vise" >}} li fes mal per cada carta que tingués a la mà per sobre de quatre a l’inici del seu manteniment.
+Tal com jo ho recordava, la idea era que amb la {{< cardname "Howling Mine" >}} tots dos robéssim una carta de més cada torn, que amb l’{{< cardname "Stasis" >}} el meu rival tingués problemes per jugar les seves i que el {{< cardname "Black Vise" >}} li fes mal per cada carta que tingués a la mà per sobre de quatre a l’inici del seu manteniment.
 
-## La baralla que crec que vaig jugar
+## La baralla que em pensava que havia jugat
 
-A partir d’aquí he intentat reconstruir la baralla de memòria. No posaria la mà al foc per les 60 cartes, però diria que la llista s’assemblava força a aquesta.
+Estava tan convençut que jugava {{< cardname "Stasis" >}} que, abans de trobar la classificació, em vaig entretenir a reconstruir la baralla de memòria. Vaig arribar a quadrar les 60 cartes i tot.
 
-{{< deck id="vintage-stasis-2011" >}}
+{{< deck id="vintage-stasis-2011" title="Stasis · Reconstrucció de memòria" >}}
 
-Veient-la ara, hi ha una cosa que em fa gràcia. Duia quatre {{< cardname "Swords to Plowshares" >}} i quatre {{< cardname "Wrath of God" >}} per si el meu rival aconseguia posar alguna criatura en joc. I si el que aconseguia posar-ne una en joc era jo?
+Fins i tot em vaig dedicar a justificar la tria del {{< cardname "Serra Angel" >}}. Com que per atacar no s’ha de girar, tant li fa que hi hagi una {{< cardname "Stasis" >}} a taula. I amb un {{< cardname "Kismet" >}} en joc, les criatures que pogués jugar el rival per bloquejar-lo entrarien girades.
 
-Doncs resulta que havia triat prou bé la criatura. El {{< cardname "Serra Angel" >}} podia atacar sense girar-se. Amb una {{< cardname "Stasis" >}} a taula, això de tenir vigilància tenia la seva importància. I si a l’altra banda de la taula entrava un possible bloquejador, amb un {{< cardname "Kismet" >}} en joc entrava girat.
-
-Ara, com m’ho feia per seguir pagant el blau de l’{{< cardname "Stasis" >}} a cada manteniment un cop se m’acabaven les illes a la mà, ja és una altra història.
+L’únic que no acabava de recordar era com m’ho feia per pagar el blau de l’{{< cardname "Stasis" >}} a cada manteniment quan se m’acabaven les illes a la mà.
 
 ## I si miro el calendari?
 
@@ -74,10 +72,44 @@ M’ha fet gràcia llegir-la perquè, de tot el que he trobat, és el que més s
 
 Jo hi he posat una mica més de temps.
 
-He buscat la classificació sencera al fòrum d’_Eternal Català_ i he intentat recuperar-ne còpies a la _Wayback Machine_. De moment, res. I per una vegada que m’interessa especialment com va acabar un torneig de _Magic_, amb el _Top 8_ no en faig prou.
+Vaig intentar recuperar la classificació al fòrum d’_Eternal Català_ i a la _Wayback Machine_, sense gaire èxit. Al final se’m va acudir que potser seria més fàcil trobar algú que hagués jugat el torneig.
 
-Si algú dels altres 51 jugadors, o de l’organització, conserva **la classificació final, els aparellaments d’alguna ronda o una foto del full de resultats** del 26 de febrer de 2011, m’encantaria que em deixés un comentari.
+Vaig localitzar en Roger Riera, _gRR!!_ a _Eternal Català_, a Instagram i li vaig escriure. A veure com li explicava a algú que no em coneixia de res que necessitava demostrar que feia quinze anys havia quedat últim en un torneig de _Magic_.
 
-I si algú recorda haver jugat contra un paio que li regalava cartes amb una {{< cardname "Howling Mine" >}} mentre ell tenia un {{< cardname "Metalworker" >}} a taula, també m’agradaria saber-ho.
+En Roger, que va ser la mar de maco, em va passar un Excel.
 
-Sobretot si recorda com m’ho feia per pagar l’{{< cardname "Stasis" >}}.
+A la primera pestanya hi havia la classificació sencera. Vaig anar directament a l’última fila.
+
+| Posició | Jugador | Punts | Baralla |
+| --- | --- | --- | --- |
+| 52è de 52 | Jordi Nebot | 0 | Underworld Dreams Deck |
+
+L’únic dels 52 jugadors que havia fet zero punts. Ni tan sols em va caldre mirar els desempats.
+
+Un moment. **{{< cardname "Underworld Dreams" >}}?**
+
+## Resulta que no jugava Stasis
+
+A la segona pestanya hi havia la meva llista. Amb el _sideboard_ i tot.
+
+{{< deck id="vintage-underworld-dreams-2011" >}}
+
+Ja sé com m’ho feia per pagar el manteniment de l’{{< cardname "Stasis" >}}.
+
+No el pagava.
+
+De les 60 cartes que havia posat a la llista de memòria, n’havia encertat 16, comptant les cinc illes. Les quatre {{< cardname "Swords to Plowshares" >}} també les duia, però al _sideboard_, acompanyades de dues planes. Del {{< cardname "Serra Angel" >}}, amb la feinada que havia tingut a justificar-lo, ni rastre.
+
+{{< combo "Forced Fruition" "Underworld Dreams" "Black Vise" >}}
+
+La gràcia era que, amb {{< cardname "Forced Fruition" >}} i {{< cardname "Underworld Dreams" >}} a taula, cada vegada que el rival llancés un encanteri robaria set cartes i rebria set punts de dany. Si al manteniment encara en tenia més de quatre a la mà, ja se n’encarregaria el {{< cardname "Black Vise" >}}.
+
+Ara que hi penso, ves a saber què podia sortir malament regalant set cartes a un jugador de Vintage cada vegada que jugava un encanteri.
+
+I sempre em quedava l’opció de sacrificar una {{< cardname "Howling Mine" >}} amb un {{< cardname "Tinker" >}} i buscar el {{< cardname "Darksteel Colossus" >}}.
+
+Encara em queda el dubte de contra qui vaig jugar. A la classificació hi ha set baralles MUD, una de les quals era la d’en Roger. A l’Excel, però, no hi ha els aparellaments.
+
+Roger, moltes gràcies per haver guardat tot això durant quinze anys i per haver-m’ho fet arribar. Si només m’haguessis passat la primera pestanya, ara mateix estaria publicant un article on explicaria amb tot luxe de detalls com vaig quedar últim en un torneig de Vintage amb una baralla d’{{< cardname "Stasis" >}}.
+
+Les quatre {{< cardname "Howling Mine" >}} i els quatre {{< cardname "Black Vise" >}}, això sí, els recordava perfectament.
