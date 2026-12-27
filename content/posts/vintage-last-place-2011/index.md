@@ -1,5 +1,5 @@
 ---
-title: "Looking for the Player Who Finished 52nd. I Think It Was Me"
+title: "15 Years Ago, I Finished Last at a Vintage Tournament"
 date: 2026-12-27
 author: "Jordi Nebot"
 description: "Fifteen years later, I’ve found the Vintage tournament, the winning decklist and even a possible opponent. Does anyone still have the standings from Vilanova del Camí?"
@@ -25,9 +25,17 @@ I also remembered playing in a bar that doubled as a restaurant. And for some re
 
 The idea was that we’d each draw an extra card every turn thanks to {{< cardname "Howling Mine" >}}, my opponent would struggle to cast theirs under {{< cardname "Stasis" >}}, and {{< cardname "Black Vise" >}} would deal them a point of damage for every card over four in their hand during their upkeep.
 
-Of course, {{< cardname "Stasis" >}} also stopped me from untapping my lands. How I came up with the blue mana to pay for it every turn is one of the many things I’d love to check against my decklist.
+## The deck I think I played
 
-{{< cardname "Winter Orb" >}}, {{< cardname "Wrath of God" >}} and even {{< cardname "Shatterstorm" >}} all ring a bell. Yes, {{< cardname "Shatterstorm" >}}. In a deck where the eight cards I’m sure I played were all artifacts.
+I’ve tried to piece the rest of the deck together from memory. I wouldn’t swear to all 60 cards, but I think it looked pretty close to this.
+
+{{< deck id="vintage-stasis-2011" >}}
+
+Looking at it now, one thing makes me smile. I had four copies of {{< cardname "Swords to Plowshares" >}} and four of {{< cardname "Wrath of God" >}} in case my opponent managed to get a creature onto the battlefield. What if I managed to get one out myself?
+
+Well, it turns out I’d picked a pretty good creature. {{< cardname "Serra Angel" >}} could attack without tapping. With {{< cardname "Stasis" >}} on the table, vigilance was a pretty big deal. And with {{< cardname "Kismet" >}} in play, any would-be blocker my opponent played would come in tapped.
+
+How I kept paying the blue mana for {{< cardname "Stasis" >}} every upkeep once I ran out of Islands in hand is another story.
 
 ## What if I check my calendar?
 

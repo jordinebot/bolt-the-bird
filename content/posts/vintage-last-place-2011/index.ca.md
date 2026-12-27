@@ -1,5 +1,5 @@
 ---
-title: "Busco el 52è classificat. Em sembla que soc jo"
+title: "Fa 15 anys vaig quedar últim a un torneig de Vintage"
 date: 2026-12-27
 author: "Jordi Nebot"
 description: "Quinze anys després, he trobat el torneig de Vintage, la llista del guanyador i fins i tot un possible rival. Algú conserva la classificació de Vilanova del Camí?"
@@ -24,9 +24,17 @@ També recordava que jugàvem en un bar restaurant i, curiosament, em veia amb c
 
 La idea era que amb la {{< cardname "Howling Mine" >}} tots dos robéssim una carta de més cada torn, que amb l’{{< cardname "Stasis" >}} el meu rival tingués problemes per jugar les seves i que el {{< cardname "Black Vise" >}} li fes mal per cada carta que tingués a la mà per sobre de quatre a l’inici del seu manteniment.
 
-L’{{< cardname "Stasis" >}}, per cert, tampoc em deixava redreçar les terres a mi. Com m’ho feia per pagar el blau del manteniment és una de les moltes coses que m’agradaria poder consultar a la meva llista.
+## La baralla que crec que vaig jugar
 
-Em sonen també {{< cardname "Winter Orb" >}}, {{< cardname "Wrath of God" >}} i fins i tot {{< cardname "Shatterstorm" >}}. Sí, {{< cardname "Shatterstorm" >}}. A la baralla dels vuit artefactes que estic segur que hi duia.
+A partir d’aquí he intentat reconstruir la baralla de memòria. No posaria la mà al foc per les 60 cartes, però diria que la llista s’assemblava força a aquesta.
+
+{{< deck id="vintage-stasis-2011" >}}
+
+Veient-la ara, hi ha una cosa que em fa gràcia. Duia quatre {{< cardname "Swords to Plowshares" >}} i quatre {{< cardname "Wrath of God" >}} per si el meu rival aconseguia posar alguna criatura en joc. I si el que aconseguia posar-ne una en joc era jo?
+
+Doncs resulta que havia triat prou bé la criatura. El {{< cardname "Serra Angel" >}} podia atacar sense girar-se. Amb una {{< cardname "Stasis" >}} a taula, això de tenir vigilància tenia la seva importància. I si a l’altra banda de la taula entrava un possible bloquejador, amb un {{< cardname "Kismet" >}} en joc entrava girat.
+
+Ara, com m’ho feia per seguir pagant el blau de l’{{< cardname "Stasis" >}} a cada manteniment un cop se m’acabaven les illes a la mà, ja és una altra història.
 
 ## I si miro el calendari?
 
