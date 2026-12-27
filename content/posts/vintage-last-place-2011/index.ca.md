@@ -1,5 +1,5 @@
 ---
-title: "Fa 15 anys vaig quedar últim a un torneig de Vintage"
+title: "Vaig quedar últim a un torneig de Vintage"
 date: 2026-12-27
 author: "Jordi Nebot"
 description: "Quinze anys després, he trobat el torneig de Vintage, la llista del guanyador i fins i tot un possible rival. Algú conserva la classificació de Vilanova del Camí?"
