@@ -1,0 +1,63 @@
+{{ define "head_extras" }}
+  {{ with resources.Get "css/about.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}">
+  {{ end }}
+{{ end }}
+
+{{ define "main" }}
+  <div class="container about" data-pagefind-body>
+    <header class="about-intro">
+      <div>
+        <p class="about-label">Jordi Nebot</p>
+        <h1 class="post-header__title">{{ .Params.greeting }}</h1>
+        <p>{{ .Description }}</p>
+      </div>
+      {{ with site.GetPage "/posts/relic-fest-2026" }}
+        {{ with .Resources.GetMatch "relic26-sat4.webp" }}
+          {{ $photo := .Resize "840x webp" }}
+          <figure>
+            <img src="{{ $photo.RelPermalink }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" alt="Jordi Nebot">
+            <figcaption>{{ $.Params.caption }}</figcaption>
+          </figure>
+        {{ end }}
+      {{ end }}
+    </header>
+
+    <section id="bio">
+      <h2>{{ .Params.bio }}</h2>
+      <div class="about-story">{{ .Content }}</div>
+    </section>
+
+    <section id="decks">
+      <h2>{{ .Params.decksTitle }}</h2>
+      <div class="about-decks">
+        {{ range .Params.decks }}
+          {{ $deck := index hugo.Data.decks .id }}
+          {{ $post := site.GetPage .post }}
+          {{ $card := (partial "scryfall-card.html" (dict "name" .card)).card }}
+          <a href="{{ $post.RelPermalink }}#deck-{{ .id | urlize }}">
+            {{ with $card.image_uris.art_crop }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
+            <div>
+              <span class="about-label">{{ $deck.format }} · Relic Fest {{ $post.Date.Year }}</span>
+              <h3>{{ $deck.title }}</h3>
+              <p>{{ .note }}</p>
+              <strong>{{ $.Params.deckLink }} →</strong>
+            </div>
+          </a>
+        {{ end }}
+      </div>
+    </section>
+
+    <section id="blog">
+      <h2>{{ .Params.blogTitle }}</h2>
+      <div>
+        <p>{{ .Params.blog }}</p>
+        {{ with site.GetPage "/posts/new-blog" }}
+          <a href="{{ .RelPermalink }}">{{ .Title }} →</a>
+        {{ end }}
+        <p><strong>{{ .Params.contact }}</strong> · {{ site.Params.footer.tagline }}</p>
+      </div>
+      <img src="{{ .Params.image }}" alt="Bolt the Bird!" loading="lazy">
+    </section>
+  </div>
+{{ end }}
