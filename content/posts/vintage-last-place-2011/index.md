@@ -1,5 +1,5 @@
 ---
-title: "I was last at a Vintage Tournament"
+title: "I Finished Dead Last at a Vintage Tournament"
 date: 2026-12-28T08:09:34+01:00
 author: "Jordi Nebot"
 description: "I hadn’t played Magic in fifteen years and was looking for someone to play a few games with. I ended up playing in the Catalan Vintage League at Restaurant Nou in Vilanova del Camí."
