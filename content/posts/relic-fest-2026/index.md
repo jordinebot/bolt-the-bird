@@ -2,7 +2,7 @@
 title: "Relic Fest 2026: I still can't believe it!"
 date: 2026-11-02
 author: "Jordi Nebot"
-tags: [relicfest, tournament, modern]
+tags: [relicfest, tournaments, modern]
 credit: [Donato Giancola]
 creditLink: [https://donatoarts.com/]
 aiTranslated: true

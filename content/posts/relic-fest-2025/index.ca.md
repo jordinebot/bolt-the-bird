@@ -2,7 +2,7 @@
 title: "Relic Fest 2025: El meu primer torneig de Modern"
 date: 2025-11-23T12:57:41+01:00
 author: "Jordi Nebot"
-tags: [relicfest, torneig, modern]
+tags: [relicfest, tornejos, modern]
 credit: [Rebecca Guay]
 description: "Crònica del meu primer Relic Fest a Toulouse: l’ambient de l’esdeveniment i el meu debut en un torneig competitiu de Modern."
 ---

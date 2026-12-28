@@ -3,7 +3,7 @@ title: "Vaig quedar últim a un torneig de Vintage"
 date: 2026-12-28T08:09:34+01:00
 author: "Jordi Nebot"
 description: "Feia quinze anys que no jugava a Magic i buscava algú amb qui fer unes partides. Vaig acabar al Restaurant Nou de Vilanova del Camí jugant la Lliga Catalana de Vintage."
-tags: [vintage, torneig, història]
+tags: [vintage, tornejos, història]
 coverAiGenerated: true
 ---
 

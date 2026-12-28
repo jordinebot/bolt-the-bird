@@ -2,7 +2,7 @@
 title: "Relic Fest 2025: My first Modern tournament"
 date: 2025-11-23T12:57:41+01:00
 author: "Jordi Nebot"
-tags: [relicfest, tournament, modern]
+tags: [relicfest, tournaments, modern]
 credit: [Rebecca Guay]
 aiTranslated: true
 description: "A report from my first Relic Fest in Toulouse, covering the event atmosphere and my debut in a competitive Modern tournament."
