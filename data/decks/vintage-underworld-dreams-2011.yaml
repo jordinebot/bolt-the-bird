@@ -3,60 +3,86 @@ format: "Vintage"
 mainboard:
   creatures:
     - name: "Juggernaut"
+      set: LEA
       qty: 4
     - name: "Darksteel Colossus"
+      set: DST
       qty: 1
   instants:
     - name: "Dark Ritual"
+      set: LEA
       qty: 4
     - name: "Spell Pierce"
+      set: ZEN
       qty: 4
   sorceries:
     - name: "Preordain"
+      set: M11
       qty: 4
     - name: "Demonic Tutor"
+      set: LEA
       qty: 1
     - name: "Prosperity"
+      set: VIS
       qty: 3
     - name: "Tinker"
+      set: ULG
       qty: 1
   artifacts:
     - name: "Lotus Bloom"
+      set: TSP
       qty: 3
     - name: "Lotus Petal"
+      set: TMP
       qty: 1
     - name: "Black Vise"
+      set: 3ED
       qty: 4
     - name: "Sol Ring"
+      set: LEA
       qty: 1
     - name: "Howling Mine"
+      set: 3ED
       qty: 4
   enchantments:
     - name: "Underworld Dreams"
+      set: 10E
       qty: 3
     - name: "Forced Fruition"
+      set: LRW
       qty: 3
   lands:
     - name: "Glimmervoid"
+      set: MRD
       qty: 4
     - name: "Island"
+      set: LEA
       qty: 5
     - name: "Swamp"
+      set: LEA
       qty: 5
     - name: "Tolarian Academy"
+      set: USG
       qty: 1
     - name: "Underground River"
+      set: ICE
       qty: 4
 sideboard:
   - name: "Swords to Plowshares"
+    set: LEA
     qty: 4
   - name: "Arcane Denial"
+    set: ALL
     qty: 4
   - name: "Counterspell"
+    set: LEA
     qty: 2
   - name: "Desert"
+    set: ARN
     qty: 2
   - name: "Maze of Ith"
+    set: DRK
     qty: 1
   - name: "Plains"
+    set: LEA
     qty: 2
