@@ -7,7 +7,7 @@ layout: full-width
 
 {{< polaroid src="/images/me.webp" caption="Després de l'última ronda - Relic Fest 2026" >}}
 
-Em dic Jordi, soc de Manresa i vaig començar a jugar a Magic als voltants de 1994/95. Eren els temps de {{< set-name "3ED" "Revised" >}} i acabava de sortir {{< set-name "FEM" "Fallen Empires" >}}. Amb un parell d'amics, anàvem a jugar a Els Carlins pràcticament cada setmana. En aquella època era on ens reuníem em els jugadors de Magic manresans, si no recordo malament, els divendres i dissabtes a la tarda. La meva primera baralla va ser una mono-negra amb un {{< cardname "Demonic Hordes|3ED" >}} que encara conservo! (tot i que en aquell moment somiava en posar-hi una {{< cardname "Nightmare|3ED" >}}).
+Em dic Jordi, soc de Manresa i vaig començar a jugar a Magic als voltants de 1994/95. Eren els temps de {{< set-name "3ED" "Revised" >}} i acabava de sortir {{< set-name "FEM" "Fallen Empires" >}}. Amb un parell d'amics, anàvem a jugar a Els Carlins pràcticament cada setmana. En aquella època era on ens reuníem els jugadors de Magic manresans, si no recordo malament, els divendres i dissabtes a la tarda. La meva primera baralla va ser una mono-negra amb un {{< cardname "Demonic Hordes|3ED" >}} que encara conservo! (tot i que en aquell moment somiava en posar-hi una {{< cardname "Nightmare|3ED" >}}).
 
 {{< combo "Serra Angel|3ED" "Vesuvan Doppelganger|3ED" "Nightmare|3ED" "Shivan Dragon|3ED" "Force of Nature|3ED" >}}
 
