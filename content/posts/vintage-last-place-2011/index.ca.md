@@ -1,115 +1,101 @@
 ---
 title: "Vaig quedar últim a un torneig de Vintage"
-date: 2026-12-27
+date: 2026-12-28
 author: "Jordi Nebot"
-description: "Volia comprovar si realment havia quedat últim a Vilanova del Camí el 2011. En Roger Riera em va passar un Excel amb dues pestanyes."
+description: "Feia quinze anys que no jugava a Magic i buscava algú amb qui fer unes partides. Vaig acabar al Restaurant Nou de Vilanova del Camí jugant la Lliga Catalana de Vintage."
 tags: [vintage, tornejos, història]
 ---
 
-Si algú em preguntés qui va guanyar el segon torneig de la Lliga Catalana de Vintage del 2011, li podria dir que va ser l’Oscar Merino, que jugava _Mana Ichorid_ i que duia tres còpies de {{< cardname "Darkblast" >}} al _sideboard_.
+L’any 2011 feia uns quinze anys que havia deixat de jugar a _Magic_. No recordo si em va agafar un atac de nostàlgia o si un dia, a casa de la meva mare, vaig trobar les cartes que hi tenia guardades. El cas és que em van venir ganes de fer unes partides.
 
-En canvi, fins fa uns dies, si m’haguessin preguntat qui havia quedat últim, hauria dit que em semblava que jo. I mira que d’això sí que hauria de tenir informació de primera mà.
+Tenia les cartes. Em faltava algú amb qui jugar.
+
+Com que no coneixia ningú que hi jugués, vaig buscar per internet i vaig trobar que a Vilanova del Camí s’hi feia un torneig. Em vaig muntar una baralla amb les cartes que tenia i m’hi vaig apuntar.
+
+El torneig era de Vintage. Jo no era gaire conscient de què volia dir, exactament, que el torneig fos de Vintage.
 
 <!--more-->
 
-## Un torneig a prop d’Igualada
+## La Lliga Catalana de Vintage
 
-Fins fa uns dies ni tan sols tenia clar que hagués jugat mai un torneig de Vintage.
+El dissabte 26 de febrer de 2011 em vaig presentar al Restaurant Nou de Vilanova del Camí sense conèixer absolutament ningú. Em van haver de donar d’alta com a jugador i em van assignar un [número de la DCI](https://magic.wizards.com/es/news/feature/your-first-tournament-2017-02-23), l’identificador que feia servir Wizards of the Coast per registrar els resultats de cadascú als tornejos oficials.
 
-El que sí que recordava era haver anat a jugar un torneig de _Magic_ en un poble a prop d’Igualada, cap allà al 2010. En aquella època pràcticament no jugava i, pel que recordo del resultat, es devia notar força. Hauria dit que el format era Legacy.
+Pel que he pogut esbrinar aquests dies, aquell era el segon torneig de la setena edició de la **Lliga Catalana de Vintage**. El primer s’havia jugat [quatre setmanes abans a Badalona](https://ooh---shiny.blogspot.com/2011/02/?m=0). La lliga anava passant per diferents poblacions i Vilanova del Camí era una de les seus on es repetia. [Aquell mateix any hi van tornar a jugar](https://ooh---shiny.blogspot.com/2011/06/?m=0).
 
-També recordava que jugàvem en un bar restaurant i, curiosament, em veia amb cor de dir quantes còpies de dues cartes duia a la baralla. Quatre {{< cardname "Howling Mine" >}} i quatre {{< cardname "Black Vise" >}}.
+Érem 52 jugadors. De les partides que vaig jugar aquell dia en recordo tres coses.
 
-{{< combo "Howling Mine" "Stasis" "Black Vise" >}}
+## Tres records
 
-Tal com jo ho recordava, la idea era que amb la {{< cardname "Howling Mine" >}} tots dos robéssim una carta de més cada torn, que amb l’{{< cardname "Stasis" >}} el meu rival tingués problemes per jugar les seves i que el {{< cardname "Black Vise" >}} li fes mal per cada carta que tingués a la mà per sobre de quatre a l’inici del seu manteniment.
+Diria que va ser a la primera o a la segona ronda que vaig jugar contra una baralla _MUD_ que em va aniquilar. Em sonen el {{< cardname "Metalworker" >}} i el {{< cardname "Lodestone Golem" >}}, però si hi ha una carta que recordo perfectament és aquesta.
 
-## La baralla que em pensava que havia jugat
+{{< card "Tangle Wire" >}}
 
-Estava tan convençut que jugava {{< cardname "Stasis" >}} que, abans de trobar la classificació, em vaig entretenir a reconstruir la baralla de memòria. Vaig arribar a quadrar les 60 cartes i tot.
+Al principi del meu manteniment, abans de robar, ja havia de girar les terres i el poc que hagués aconseguit posar a taula. Jo havia anat fins a Vilanova del Camí perquè tenia ganes de jugar a _Magic_ i el meu rival no em va deixar jugar a _Magic_.
 
-{{< deck id="vintage-stasis-2011" title="Stasis · Reconstrucció de memòria" >}}
+El segon record és la cara que va fer un dels meus rivals quan vaig jugar una {{< cardname "Howling Mine" >}}. No coneixia la carta i se la va mirar per veure què feia. Quan va entendre que al seu torn robaria una carta de més, es va posar la mar de content. Només li va faltar donar-me les gràcies.
 
-Fins i tot em vaig dedicar a justificar la tria del {{< cardname "Serra Angel" >}}. Com que per atacar no s’ha de girar, tant li fa que hi hagi una {{< cardname "Stasis" >}} a taula. I amb un {{< cardname "Kismet" >}} en joc, les criatures que pogués jugar el rival per bloquejar-lo entrarien girades.
+El tercer és de l’última ronda. Em va tocar jugar contra un nen que devia tenir dotze o tretze anys. Catorze, a tot estirar. I recordo perfectament haver pensat que potser contra aquell nen sí que tenia alguna possibilitat de guanyar.
 
-L’únic que no acabava de recordar era com m’ho feia per pagar el blau de l’{{< cardname "Stasis" >}} a cada manteniment quan se m’acabaven les illes a la mà.
+No hi vaig tenir res a fer.
 
-## I si miro el calendari?
+## La meva baralla
 
-Hi havia un parell de detalls que no m’acabaven de quadrar. Recordava haver jugat contra una MUD amb {{< cardname "Tangle Wire" >}} i em sonava molt haver vist un {{< cardname "Black Lotus" >}}. Això últim, si realment l’havia vist en joc, complicava força la teoria de Legacy.
+Aquesta és la llista que vaig jugar aquell dia. Fa un parell de dies només tenia clares dues coses. Hi havia quatre {{< cardname "Howling Mine" >}} i quatre {{< cardname "Black Vise" >}}. Ara us puc dir fins i tot què duia al _sideboard_. Després us explico com és que ho sé.
 
-Estirant el fil del restaurant vaig arribar al Restaurant Nou, a Vilanova del Camí. I quan ja estava buscant a internet quins tornejos s’hi havien fet en un marge d’uns quants anys se’m va acudir mirar què tenia apuntat al meu Google Calendar.
+{{< deck id="vintage-underworld-dreams-2011" >}}
+
+La idea era que el rival robés tantes cartes com fos possible. Amb {{< cardname "Underworld Dreams" >}} a taula li feia un punt de dany per cada carta que robava i, si al començament del seu manteniment en tenia més de quatre a la mà, el {{< cardname "Black Vise" >}} li feia un punt més per cadascuna que passés de quatre.
+
+I si amb la {{< cardname "Howling Mine" >}} no en tenia prou, duia tres còpies de {{< cardname "Forced Fruition" >}} perquè en robés **set** cada vegada que llancés un encanteri.
+
+{{< combo "Howling Mine" "Underworld Dreams" "Black Vise" >}}
+
+Vaja, que la meva estratègia consistia a omplir la mà del rival de cartes. En un joc com _Magic_. I en un format com Vintage.
+
+Què podia sortir malament?
+
+Ara entenc la cara que va fer aquell noi quan va llegir la {{< cardname "Howling Mine" >}}.
+
+## Quinze anys després
+
+Tot i la pallissa, m’ho vaig passar bé. De fet, guardo molt bon record d’aquell dissabte. No vaig mantenir el contacte amb cap de les persones amb qui vaig jugar aquell dia, però poc després vaig saber que un amic meu, en Marc, jugava a _Magic_ de manera casual. Durant una temporada, entre el 2011 i el 2012, vam anar quedant per fer unes partides. Després vaig tornar a deixar de jugar.
+
+Si quan em vaig presentar al Restaurant Nou feia uns quinze anys que havia deixat de jugar a _Magic_, ara fa quinze anys d’aquell torneig. I curiosament és ara quan porto més temps seguit jugant a _Magic_, quan més seriosament m’ho he pres i, sobretot, quan més bé m’ho he passat jugant-hi.
+
+Alguna vegada havia intentat reconstruir aquell record, sense gaire èxit. Per començar, ni tan sols recordava que el poble fos Vilanova del Camí. Sabia que era a prop d’Igualada, que havíem jugat en un restaurant i hauria jurat que el torneig era de Legacy.
+
+Aquests dies, amb l’ajuda de la intel·ligència artificial, m’he dedicat a fer una mica d’arqueologia per internet. Estirant el fil dels tornejos que es feien a la zona vaig anar a parar a la Lliga Catalana de Vintage i al Restaurant Nou. I quan ja estava buscant en quins anys s’hi havien fet tornejos, se’m va acudir mirar el meu Google Calendar.
 
 > **Dissabte, 26 de febrer de 2011**  
 > II torneig LCV 2011 Magic  
 > Carrer Verge de Montserrat, 28, Vilanova del Camí
 
-No recordava ni el poble i resulta que tenia apuntat fins i tot el número del carrer.
+No recordava ni el poble i tenia apuntat fins i tot el número del carrer.
 
-Les sigles LCV corresponen a la **Lliga Catalana de Vintage**. Amb la data i el poble, trobar [el torneig a MTGTop8](https://www.mtgtop8.com/event?e=1150&f=VI) va ser fàcil. Érem 52 jugadors.
+Amb la data i el lloc vaig trobar [el torneig a MTGTop8](https://www.mtgtop8.com/event?e=1150&f=VI). El va guanyar l’Oscar Merino amb _Mana Ichorid_. Fins i tot us puc dir que duia tres {{< cardname "Darkblast" >}} al _sideboard_. Ara bé, a mi la part de la classificació que m’interessava era l’altra punta.
 
-## A veure si encara sabré contra qui vaig jugar
+Remenant blogs de l’època vaig trobar [la crònica d’en Kebote](https://kebote.blogspot.com/2011/03/report-lcv-6-febrero-titan-dredge-8.html), que va quedar vuitè amb _Titan Dredge_. Explica que a les set del matí, quan li va sonar el despertador, va dubtar entre conduir una hora i mitja per anar a jugar a _Magic_ o girar-se i continuar dormint.
 
-De la partida contra MUD recordo tres cartes. O, més ben dit, en recordo dues i una tercera que hauria preferit oblidar.
+I a _Super Secret Tech_, en una entrada titulada [«Novetats»](https://ooh---shiny.blogspot.com/2011/03/novetats.html), en Roger Riera, _gRR!!_, explicava breument com li havia anat amb la seva _MUD_. Ell també en deia el torneig d’Igualada!
 
-{{< combo "Metalworker" "Lodestone Golem" "Tangle Wire" >}}
+## L’última fila de l’Excel
 
-Diria que va ser en una de les tres primeres rondes. Vaig anar a mirar les llistes i resulta que hi havia dues MUD entre els tres primers classificats.
+Després de buscar la classificació al fòrum d’_Eternal Català_ i d’intentar recuperar-ne alguna còpia a la _Wayback Machine_, vaig trobar [en Roger Riera a Instagram](https://www.instagram.com/super.secret.tech/) i li vaig escriure.
 
-La [d’en Xavier Hurtado](https://www.mtgtop8.com/event?d=209907&e=1150&f=VI), que va quedar segon, duia quatre {{< cardname "Lodestone Golem" >}} i quatre {{< cardname "Tangle Wire" >}}. Però ni un sol {{< cardname "Metalworker" >}}.
+No sé quantes vegades li deuen haver demanat si conserva la classificació d’un torneig de fa quinze anys. I encara menys per comprovar si qui li ho demana va quedar últim.
 
-La [Forgemaster MUD d’en David Morales](https://www.mtgtop8.com/event?d=209908&e=1150&f=VI), que va quedar tercer, duia els mateixos quatre gólems, els mateixos quatre {{< cardname "Tangle Wire" >}} i **tres {{< cardname "Metalworker" >}}**.
-
-I, ja que hi era, vaig mirar si duien {{< cardname "Black Lotus" >}}. Tots dos.
-
-Podria haver jugat contra en David? Podria ser. També podria haver jugat contra qualsevol altre jugador de MUD que, com jo, tingués la mala sort de quedar fora del podi.
-
-## Del vuitè al cinquanta-dosè
-
-He trobat fins i tot [la crònica que va escriure en Kebote l’1 de març de 2011](https://kebote.blogspot.com/2011/03/) al seu blog. Explica que a les set del matí, quan li va sonar el despertador, va dubtar entre conduir una hora i mitja per anar a jugar a _Magic_ o girar-se i continuar dormint. Va acabar anant a Vilanova del Camí i va quedar vuitè amb _Titan Dredge_.
-
-M’ha fet gràcia llegir-la perquè, de tot el que he trobat, és el que més s’assembla al que buscava. Algú que va ser aquell dissabte al mateix restaurant que jo, va tornar a casa i va tenir la bona pensada d’escriure com li havia anat.
-
-Jo hi he posat una mica més de temps.
-
-Vaig intentar recuperar la classificació al fòrum d’_Eternal Català_ i a la _Wayback Machine_, sense gaire èxit. Al final se’m va acudir que potser seria més fàcil trobar algú que hagués jugat el torneig.
-
-Vaig localitzar en Roger Riera, _gRR!!_ a _Eternal Català_, a Instagram i li vaig escriure. A veure com li explicava a algú que no em coneixia de res que necessitava demostrar que feia quinze anys havia quedat últim en un torneig de _Magic_.
-
-En Roger, que va ser la mar de maco, em va passar un Excel.
-
-A la primera pestanya hi havia la classificació sencera. Vaig anar directament a l’última fila.
+En Roger va ser la mar de maco. Resulta que encara guarda informació dels tornejos d’aquella època i ahir em va passar un Excel amb dues pestanyes. A la primera hi havia la classificació sencera. Vaig anar directament a l’última fila.
 
 | Posició | Jugador | Punts | Baralla |
 | --- | --- | --- | --- |
 | 52è de 52 | Jordi Nebot | 0 | Underworld Dreams Deck |
 
-L’únic dels 52 jugadors que havia fet zero punts. Ni tan sols em va caldre mirar els desempats.
+Vaig ser **l’únic dels 52 jugadors que va fer zero punts**. Ni tan sols em va caldre mirar els desempats.
 
-Un moment. **{{< cardname "Underworld Dreams" >}}?**
+A la segona pestanya hi havia la llista que heu vist més amunt. Les 60 cartes de la baralla i les 15 del _sideboard_.
 
-## Resulta que no jugava Stasis
+Moltes gràcies, Roger, per haver guardat tot això i per haver-t’ho pres amb tant d’interès.
 
-A la segona pestanya hi havia la meva llista. Amb el _sideboard_ i tot.
+El que no hi ha a l’Excel són els aparellaments. I ara que sé que en Roger jugava _MUD_, m’ha quedat un dubte.
 
-{{< deck id="vintage-underworld-dreams-2011" >}}
-
-Ja sé com m’ho feia per pagar el manteniment de l’{{< cardname "Stasis" >}}.
-
-No el pagava.
-
-De les 60 cartes que havia posat a la llista de memòria, n’havia encertat 16, comptant les cinc illes. Les quatre {{< cardname "Swords to Plowshares" >}} també les duia, però al _sideboard_, acompanyades de dues planes. Del {{< cardname "Serra Angel" >}}, amb la feinada que havia tingut a justificar-lo, ni rastre.
-
-{{< combo "Forced Fruition" "Underworld Dreams" "Black Vise" >}}
-
-La gràcia era que, amb {{< cardname "Forced Fruition" >}} i {{< cardname "Underworld Dreams" >}} a taula, cada vegada que el rival llancés un encanteri robaria set cartes i rebria set punts de dany. Si al manteniment encara en tenia més de quatre a la mà, ja se n’encarregaria el {{< cardname "Black Vise" >}}.
-
-Ara que hi penso, ves a saber què podia sortir malament regalant set cartes a un jugador de Vintage cada vegada que jugava un encanteri.
-
-I sempre em quedava l’opció de sacrificar una {{< cardname "Howling Mine" >}} amb un {{< cardname "Tinker" >}} i buscar el {{< cardname "Darksteel Colossus" >}}.
-
-Encara em queda el dubte de contra qui vaig jugar. A la classificació hi ha set baralles MUD, una de les quals era la d’en Roger. A l’Excel, però, no hi ha els aparellaments.
-
-Roger, moltes gràcies per haver guardat tot això durant quinze anys i per haver-m’ho fet arribar. Si només m’haguessis passat la primera pestanya, ara mateix estaria publicant un article on explicaria amb tot luxe de detalls com vaig quedar últim en un torneig de Vintage amb una baralla d’{{< cardname "Stasis" >}}.
-
-Les quatre {{< cardname "Howling Mine" >}} i els quatre {{< cardname "Black Vise" >}}, això sí, els recordava perfectament.
+Roger, no devies ser tu, el del {{< cardname "Tangle Wire" >}}?
