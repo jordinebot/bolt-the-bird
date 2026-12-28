@@ -26,7 +26,7 @@ collection:
 
 groups:
   - title: formats
-    tags: [limited, draft, modern, sealed, commander, edh, jump in, phantom]
+    tags: [limited, draft, modern, vintage, sealed, commander, edh, jump in, phantom]
   - title: platforms
     tags: [arena, 17lands]
   - title: series_events

@@ -1,116 +1,97 @@
 ---
-title: "I Finished Last at a Vintage Tournament"
-date: 2026-12-27
+title: "I was last at a Vintage Tournament"
+date: 2026-12-28T08:09:34+01:00
 author: "Jordi Nebot"
-description: "I wanted to check whether I really had finished last in Vilanova del Camí in 2011. Roger Riera sent me a spreadsheet with two tabs."
-tags: [vintage, tournaments, history]
+description: "I hadn’t played Magic in fifteen years and was looking for someone to play a few games with. I ended up playing in the Catalan Vintage League at Restaurant Nou in Vilanova del Camí."
+tags: [vintage, tournament, history]
 aiTranslated: true
+coverAiGenerated: true
 ---
 
-If you asked me who won the second event of the 2011 Catalan Vintage League, I could tell you it was Oscar Merino, that he played _Mana Ichorid_ and that he had three copies of {{< cardname "Darkblast" >}} in his sideboard.
+Back in 2011, it had been about fifteen years since I’d last played Magic. I must have stumbled across my old cards at my mom’s house and been hit by a wave of nostalgia. Anyway, I felt like playing again.
 
-Until a few days ago, though, if you’d asked me who finished last, I’d have said I thought it was me. You’d think I’d have some first-hand knowledge of that one.
+I had the cards, but I didn’t know anyone who played, so I went online and found a tournament in Vilanova del Camí. I put together a deck with the cards I had and signed up.
+
+It was a Vintage tournament. To be honest, at the time I had no idea what that meant...
 
 <!--more-->
 
-## A tournament somewhere near Igualada
+## The Catalan Vintage League
 
-Until a few days ago, I wasn’t even sure I’d ever played in a Vintage tournament.
+On Saturday, February 26, 2011, I turned up at Restaurant Nou in Vilanova del Camí without knowing a soul. They had to register me as a player and give me a [DCI number](https://magic.wizards.com/es/news/feature/your-first-tournament-2017-02-23), the ID Wizards of the Coast used back then to track each player’s results in sanctioned tournaments.
 
-I did remember going to a _Magic_ tournament in a town near Igualada sometime around 2010. I was barely playing back then and, going by what I remember of my result, it showed. If I’d had to guess the format, I’d have said Legacy.
+From what I’ve been able to piece together over the last few days, this was the second tournament of the seventh season of the **Lliga Catalana de Vintage** (Catalan Vintage League). The first had taken place [four weeks earlier in Badalona](https://ooh---shiny.blogspot.com/2011/02/?m=0). The league moved from town to town, and Vilanova del Camí was a regular stop. [They were back there later that same year](https://ooh---shiny.blogspot.com/2011/06/?m=0).
 
-I also remembered playing in a bar that doubled as a restaurant. And for some reason I could tell you exactly how many copies of two cards I had in my deck. Four {{< cardname "Howling Mine" >}} and four {{< cardname "Black Vise" >}}.
+There were 52 of us. I remember three things about the games I played that day.
 
-{{< combo "Howling Mine" "Stasis" "Black Vise" >}}
+## Three memories
 
-As I remembered it, the idea was that we’d each draw an extra card every turn thanks to {{< cardname "Howling Mine" >}}, my opponent would struggle to cast theirs under {{< cardname "Stasis" >}}, and {{< cardname "Black Vise" >}} would deal them a point of damage for every card over four in their hand during their upkeep.
+I think it was in round one or two that I got absolutely crushed by a [_MUD_](https://tcgcontender.com/mtg/guides/play/vintage/mud) deck. I remember my opponent playing cards like {{< cardname "Metalworker" >}} and {{< cardname "Lodestone Golem|WWK" >}}, but there’s one card I remember vividly.
 
-## The deck I thought I’d played
+{{< card "Tangle Wire" >}}
 
-I was so sure I’d played {{< cardname "Stasis" >}} that before I found the standings I sat down and pieced the deck together from memory. I even got it to exactly 60 cards.
+At the beginning of my upkeep, before I’d even drawn a card, I already had to tap my lands. I’m not sure I managed to cast a single spell that round!
 
-{{< deck id="vintage-stasis-2011" title="Stasis · Reconstructed from memory" >}}
+The second thing I remember is how surprised one of my opponents was when I played a {{< cardname "Howling Mine|3ED" >}}. He’d never seen the card before, so he picked it up to see what it did. Once he realized he’d get to draw an extra card on his turn, he was delighted. He practically thanked me.
 
-I even went to the trouble of explaining my choice of {{< cardname "Serra Angel" >}}. Since it doesn’t tap to attack, it doesn’t care about {{< cardname "Stasis" >}}. And with {{< cardname "Kismet" >}} in play, any creatures my opponent played to block it would enter tapped.
+The third memory is from the last round. I got paired against a kid who couldn’t have been more than thirteen or fourteen. And I suppose I thought that maybe, just maybe, I could win a game against this kid... Of course, I didn’t stand a chance against him either.
 
-The only thing I couldn’t quite remember was how I kept paying the blue mana for {{< cardname "Stasis" >}} every upkeep once I ran out of Islands in hand.
+## My deck
 
-## What if I check my calendar?
-
-A couple of things didn’t quite add up. I remembered playing against a MUD deck running {{< cardname "Tangle Wire" >}} and I was fairly sure I’d seen a {{< cardname "Black Lotus" >}}. If I’d actually seen one in play, that put quite a dent in my Legacy theory.
-
-The restaurant clue led me to Restaurant Nou in Vilanova del Camí. I was already searching the web for tournaments held there over a span of several years when it occurred to me to check my Google Calendar.
-
-> **Saturday, February 26, 2011**  
-> II torneig LCV 2011 Magic  
-> Carrer Verge de Montserrat, 28, Vilanova del Camí
-
-I couldn’t remember the town and here I was with a record of the street number.
-
-LCV stands for **Lliga Catalana de Vintage**, the Catalan Vintage League. Once I had the date and the town, finding [the event on MTGTop8](https://www.mtgtop8.com/event?e=1150&f=VI) was easy. There were 52 of us.
-
-## Could I actually work out who I played against?
-
-I remember three cards from that match against MUD. Well, two cards and a third I’d rather have forgotten.
-
-{{< combo "Metalworker" "Lodestone Golem" "Tangle Wire" >}}
-
-I’m fairly sure we played in one of the first three rounds. I went through the decklists and, as it turns out, two of the top three players were on MUD.
-
-[Xavier Hurtado’s second-place list](https://www.mtgtop8.com/event?d=209907&e=1150&f=VI) had four {{< cardname "Lodestone Golem" >}} and four {{< cardname "Tangle Wire" >}}. But not a single {{< cardname "Metalworker" >}}.
-
-[David Morales’s third-place Forgemaster MUD list](https://www.mtgtop8.com/event?d=209908&e=1150&f=VI) had the same four Golems, the same four {{< cardname "Tangle Wire" >}} and **three copies of {{< cardname "Metalworker" >}}**.
-
-While I was at it, I checked whether either of them played {{< cardname "Black Lotus" >}}. Both did.
-
-Could I have played against David? Possibly. I could just as easily have played against another MUD player who, like me, had the misfortune of missing out on a podium finish.
-
-## From eighth to fifty-second
-
-I even found [Kebote’s tournament report from March 1, 2011](https://kebote.blogspot.com/2011/03/) on his blog. He writes about his alarm going off at seven in the morning and wondering whether to drive an hour and a half to play _Magic_ or roll over and go back to sleep. He made it to Vilanova del Camí and finished eighth with _Titan Dredge_.
-
-I loved reading it because, of everything I’ve found, it comes closest to what I was looking for. Someone who spent that Saturday in the same restaurant as me went home and had the good sense to write down how his day went.
-
-It’s taken me a little longer.
-
-I tried digging up the standings on the _Eternal Català_ forum and the _Wayback Machine_ without much luck. Eventually it occurred to me that it might be easier to find someone who’d played in the tournament.
-
-I tracked down Roger Riera, better known as _gRR!!_ on _Eternal Català_, on Instagram and sent him a message. How do you explain to a complete stranger that you need proof you finished last at a _Magic_ tournament fifteen years ago?
-
-Roger was an absolute pleasure to talk to. He sent me a spreadsheet.
-
-The first tab had the full standings. I scrolled straight to the bottom.
-
-| Place | Player | Points | Deck |
-| --- | --- | --- | --- |
-| 52nd out of 52 | Jordi Nebot | 0 | Underworld Dreams Deck |
-
-The only player out of 52 with zero points. I didn’t even have to check the tiebreakers.
-
-Hang on. **{{< cardname "Underworld Dreams" >}}?**
-
-## Turns out I wasn’t playing Stasis
-
-The second tab had my decklist. Sideboard and all.
+Here’s the list I played that day. A couple of days ago, all I knew for sure was that I’d played four copies of {{< cardname "Howling Mine|3ED" >}} and four of {{< cardname "Black Vise|3ED" >}}. Now I can even tell you what was in my sideboard. I’ll get to how I know that in a bit.
 
 {{< deck id="vintage-underworld-dreams-2011" >}}
 
-I’ve worked out how I paid the upkeep on {{< cardname "Stasis" >}}.
+The idea was to get my opponent to draw as many cards as possible. With {{< cardname "Underworld Dreams|10E" >}} in play, they’d take one damage for each card they drew. And if they had more than four cards in hand at the beginning of their upkeep, {{< cardname "Black Vise|3ED" >}} would deal them another point of damage for each card over four.
 
-I didn’t.
+And in case {{< cardname "Howling Mine|3ED" >}} wasn’t enough, I was running three copies of {{< cardname "Forced Fruition" >}} to make them draw **seven** cards every time they cast a spell. It makes me laugh now to think I actually expected to cast a six-mana spell in that field...
 
-Of the 60 cards I’d written down from memory, I’d got 16 right, counting the five Islands. I did have all four copies of {{< cardname "Swords to Plowshares" >}}, but they were in the sideboard along with two Plains. And after all the trouble I’d gone to explaining why I’d played {{< cardname "Serra Angel" >}}, there wasn’t one in sight.
+{{< combo "Howling Mine|3ED" "Underworld Dreams|10E" "Black Vise|3ED" >}}
 
-{{< combo "Forced Fruition" "Underworld Dreams" "Black Vise" >}}
+So my strategy was to fill my opponent’s hand with cards. In a game like Magic. In a format like Vintage.
 
-With {{< cardname "Forced Fruition" >}} and {{< cardname "Underworld Dreams" >}} on the battlefield, every spell my opponent cast would have them draw seven cards and take seven damage. If they still had more than four cards in hand come upkeep, {{< cardname "Black Vise" >}} would take care of the rest.
+What could possibly go wrong?
 
-Come to think of it, what could possibly go wrong with giving a Vintage player seven cards every time they cast a spell?
+Now I understand the look on that guy’s face when he read {{< cardname "Howling Mine|3ED" >}}.
 
-And I could always sacrifice a {{< cardname "Howling Mine" >}} to {{< cardname "Tinker" >}} and go get {{< cardname "Darksteel Colossus" >}}.
+## Fifteen years later
 
-I still don’t know who I played against. There are seven MUD decks in the standings, including Roger’s. The spreadsheet doesn’t have the pairings, though.
+Despite the beating I took, I had fun. In fact, I have very fond memories of that Saturday. I didn’t stay in touch with anyone I played that day, but soon afterward I happened to find out that a couple of people I knew played Magic now and then. For a while in 2011 and 2012, we’d meet up for a few games. Then I stopped playing again...
 
-Roger, thanks so much for keeping all this for fifteen years and sharing it with me. If you’d only sent me the first tab, I’d be publishing a post right now explaining in painstaking detail how I finished last at a Vintage tournament playing {{< cardname "Stasis" >}}.
+When I walked into Restaurant Nou, it had been about fifteen years since I’d last played Magic. Now it’s been fifteen years since that tournament. And funnily enough, this is the longest I’ve ever played Magic without a break, the most seriously I’ve ever taken it and, above all, the most fun I’ve ever had playing it.
 
-Those four copies of {{< cardname "Howling Mine" >}} and four of {{< cardname "Black Vise" >}}, though? I remembered those perfectly.
+I’d tried a few times to piece together the events of that day, without much luck. For starters, I didn’t even remember that the town was Vilanova del Camí. I knew it was near Igualada, I knew we’d played in a restaurant, and I could have sworn it was a Legacy tournament. (Mostly because I now know what “Vintage” means and the thought of me turning up at a Vintage tournament seemed absurd!)
+
+Over the last few days, with a little help from ChatGPT, I’ve been doing some internet archaeology. Following the trail of tournaments held in the area led me to the Lliga Catalana de Vintage and Restaurant Nou. And just as I was trying to work out which years they’d held tournaments there, it occurred to me to check my Google Calendar.
+
+> **Saturday, February 26, 2011**\
+> II torneig LCV 2011 Magic\
+> Carrer Verge de Montserrat, 28, Vilanova del Camí
+
+I couldn’t even remember the town, and it turned out I’d written down the street number!
+
+With the date and venue, I found [the tournament on MTGTop8](https://www.mtgtop8.com/event?e=1150&f=VI). Oscar Merino won it with _Mana Ichorid_. I was more interested in the other end of the standings.
+
+Digging through blogs from back then, I came across [Kebote’s tournament report](https://kebote.blogspot.com/2011/03/report-lcv-6-febrero-titan-dredge-8.html). He finished eighth with _Titan Dredge_. He writes that when his alarm went off at seven that morning, he couldn’t decide whether to drive an hour and a half to play Magic or roll over and go back to sleep.
+
+And over on _Super Secret Tech_, in a post titled [“Novetats”](https://ooh---shiny.blogspot.com/2011/03/novetats.html), Roger Riera, aka _gRR!!_, gave a brief account of how he’d done with _MUD_. He called it the Igualada tournament too!
+
+## The last row of the spreadsheet
+
+After looking for the standings on the _Eternal Català_ forum and trying to dig up a copy on the _Wayback Machine_, I found [Roger Riera on Instagram](https://www.instagram.com/super.secret.tech/) and sent him a message.
+
+Roger was incredibly kind. It turns out he still has records from the tournaments he played in back then, and yesterday he sent me an Excel file with two tabs. The first had the full standings and, sure enough, there I was in the very last row.
+
+| Place | Player      | Points | Deck                   |
+| ----- | ----------- | ------ | ---------------------- |
+| 52nd  | Jordi Nebot | 0      | Underworld Dreams Deck |
+
+I was **the only player out of 52 to finish with zero points**.
+
+The second tab had the decklist you saw above. All 60 cards in the main deck and all 15 in the sideboard.
+
+Thanks so much, Roger, for keeping all of this and for taking the trouble to dig it out and send it to me!
+
+The one thing missing from the spreadsheet is the pairings. And now that I know Roger was playing _MUD_, there’s something I’ve been wondering...
+
+Roger, you weren’t the one with the {{< cardname "Tangle Wire" >}}, were you?
