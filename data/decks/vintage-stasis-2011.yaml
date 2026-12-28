@@ -1,0 +1,47 @@
+title: "Stasis"
+format: "Vintage"
+mainboard:
+  creatures:
+    - name: "Serra Angel"
+      qty: 4
+  instants:
+    - name: "Swords to Plowshares"
+      qty: 4
+    - name: "Counterspell"
+      qty: 4
+  sorceries:
+    - name: "Balance"
+      qty: 1
+    - name: "Braingeyser"
+      qty: 2
+    - name: "Armageddon"
+      qty: 1
+    - name: "Wrath of God"
+      qty: 4
+  artifacts:
+    - name: "Lotus Petal"
+      qty: 1
+    - name: "Black Vise"
+      qty: 4
+    - name: "Ivory Tower"
+      qty: 1
+    - name: "Sol Ring"
+      qty: 1
+    - name: "Howling Mine"
+      qty: 4
+    - name: "Winter Orb"
+      qty: 1
+  enchantments:
+    - name: "Stasis"
+      qty: 4
+    - name: "Kismet"
+      qty: 2
+  lands:
+    - name: "Island"
+      qty: 10
+    - name: "Maze of Ith"
+      qty: 1
+    - name: "Plains"
+      qty: 10
+    - name: "Tolarian Academy"
+      qty: 1

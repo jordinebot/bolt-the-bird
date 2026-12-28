@@ -1,0 +1,62 @@
+title: "Underworld Dreams"
+format: "Vintage"
+mainboard:
+  creatures:
+    - name: "Juggernaut"
+      qty: 4
+    - name: "Darksteel Colossus"
+      qty: 1
+  instants:
+    - name: "Dark Ritual"
+      qty: 4
+    - name: "Spell Pierce"
+      qty: 4
+  sorceries:
+    - name: "Preordain"
+      qty: 4
+    - name: "Demonic Tutor"
+      qty: 1
+    - name: "Prosperity"
+      qty: 3
+    - name: "Tinker"
+      qty: 1
+  artifacts:
+    - name: "Lotus Bloom"
+      qty: 3
+    - name: "Lotus Petal"
+      qty: 1
+    - name: "Black Vise"
+      qty: 4
+    - name: "Sol Ring"
+      qty: 1
+    - name: "Howling Mine"
+      qty: 4
+  enchantments:
+    - name: "Underworld Dreams"
+      qty: 3
+    - name: "Forced Fruition"
+      qty: 3
+  lands:
+    - name: "Glimmervoid"
+      qty: 4
+    - name: "Island"
+      qty: 5
+    - name: "Swamp"
+      qty: 5
+    - name: "Tolarian Academy"
+      qty: 1
+    - name: "Underground River"
+      qty: 4
+sideboard:
+  - name: "Swords to Plowshares"
+    qty: 4
+  - name: "Arcane Denial"
+    qty: 4
+  - name: "Counterspell"
+    qty: 2
+  - name: "Desert"
+    qty: 2
+  - name: "Maze of Ith"
+    qty: 1
+  - name: "Plains"
+    qty: 2
