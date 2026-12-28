@@ -1,0 +1,10 @@
+{{ define "main" }}
+  <article class="article-shell" data-pagefind-body>
+    <header class="post-header">
+      <h1 class="post-header__title">{{ .Title }}</h1>
+    </header>
+    <div class="post-content" style="max-width: none">
+      {{ .Content }}
+    </div>
+  </article>
+{{ end }}
