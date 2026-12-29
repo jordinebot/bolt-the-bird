@@ -50,7 +50,7 @@ I have quite a few cards from {{< set-name "DRK" "The Dark" >}}. For some reason
 
 By the time I started playing Magic, you couldn’t get packs of {{< set-name "DRK" "The Dark" >}} at [2 de Piques](https://www.2depiques.com/) anymore. And I know I didn’t buy the cards I have from that set. So I must have traded for them.
 
-I do have a {{< cardname "Maze of Ith|DRK" >}}, which is pretty good. The rest are pretty bad.
+I do have a {{< cardname "Maze of Ith|DRK" >}}, which is pretty good. The rest are mediocre.
 
 {{< card "Maze of Ith|DRK" >}}
 
