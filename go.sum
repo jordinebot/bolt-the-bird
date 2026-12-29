@@ -236,3 +236,5 @@ github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261217113737-3e097c90cfee h1:
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261217113737-3e097c90cfee/go.mod h1:S7/H4mcsv3kTDqC/uooGv0mvct9pkP/ItA9gyPIhPls=
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261228084937-67a98c46a7e1 h1:7hFUyNiUrK0AUF+WSYb1V2EmasCrB3qptnpUxNNSpTs=
 github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261228084937-67a98c46a7e1/go.mod h1:S7/H4mcsv3kTDqC/uooGv0mvct9pkP/ItA9gyPIhPls=
+github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261229171827-06662555fd03 h1:Z3fVveSornPGMDNf4l7kYv4T1Kk+1palLJNzpbfzoQA=
+github.com/jordinebot/hugo-mtg-shortcodes v0.0.0-20261229171827-06662555fd03/go.mod h1:S7/H4mcsv3kTDqC/uooGv0mvct9pkP/ItA9gyPIhPls=
