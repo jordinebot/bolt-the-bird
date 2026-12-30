@@ -3,7 +3,7 @@ title: "Un Orcish Bowmasters fals: la importància de verificar les cartes que c
 date: 2026-12-30T13:12:00+01:00
 author: "Jordi Nebot"
 description: "Una experiència personal amb una presumpta falsificació a Cardmarket i una guia pràctica per verificar l'autenticitat de les cartes de Magic."
-tags: [paper, col·leccionisme, proxy, counterfeit]
+tags: [col·leccionisme, proxy, counterfeit]
 credit: ["Maxim Kostin"]
 creditLink: [https://maxkostin.artstation.com/]
 coverAiGenerated: true

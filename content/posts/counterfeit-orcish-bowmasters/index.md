@@ -3,7 +3,7 @@ title: "A counterfeit Orcish Bowmasters: why we should check the cards we buy"
 date: 2026-12-30T13:12:00+01:00
 author: "Jordi Nebot"
 description: "My experience with a suspected counterfeit on Cardmarket and a practical guide to checking whether your Magic cards are genuine."
-tags: [paper, collecting, proxy, counterfeit]
+tags: [collecting, proxy, counterfeit]
 credit: ["Maxim Kostin"]
 creditLink: [https://maxkostin.artstation.com/]
 coverAiGenerated: true
