@@ -5,6 +5,7 @@
   "scripts": {
     "build": "hugo --minify --gc && pagefind --site public",
     "serve": "hugo server",
+    "serve:dev": "hugo server --buildDrafts --buildFuture",
     "index": "pagefind --site public",
     "prepare:scryfall": "python3 ../hugo-mtg-shortcodes/scripts/prepare-scryfall.py --output data/scryfall.json",
     "prebuild": "npm run prepare:scryfall",
