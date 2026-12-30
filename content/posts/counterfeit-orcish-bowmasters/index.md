@@ -83,3 +83,5 @@ When buying Magic cards, it's easy to spend ages comparing prices, printings and
 The first thing I do when a card arrives is check that it's from the set I chose and, above all, in the language I ordered. I've occasionally received cards in the wrong language. As for the set, more than once I've been sent a reprint from _The List_ when I'd specifically ordered the original printing.
 
 Then I turn the card over and check the `T` and the green dot with my loupe. If everything looks good, I scan it with ManaBox and add it to my collection.
+
+I think it's a habit worth keeping up. Otherwise, this one would've fooled me!

@@ -83,3 +83,5 @@ Quan comprem cartes de Magic, és fàcil dedicar molt de temps a comparar preus,
 Quan rebo una carta, el primer que faig és comprovar que sigui de l'expansió que havia triat i, sobretot, que estigui en l'idioma que havia demanat. En alguna ocasió m'han enviat cartes en un altre idioma. I pel que fa a l'expansió, el que m'ha passat més d'una vegada és que m'han enviat una reimpressió de _The List_ quan jo havia demanat la carta de l'edició original.
 
 Un cop comprovat això, giro la carta i examino la `T` i el punt verd amb la lupa. Si tot quadra, l'escanejo amb ManaBox i l'afegeixo a la meva col·lecció.
+
+Crec que val la pena mantenir aquest costum perquè, si no, aquesta vegada me l'haurien colat!
