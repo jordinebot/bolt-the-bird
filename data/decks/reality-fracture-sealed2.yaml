@@ -4,51 +4,74 @@ mainboard:
   creatures:
     - qty: 1
       name: Enlightened Confidant
+      set: FRA
     - qty: 2
       name: Semester Foreseer
+      set: FRA
     - qty: 1
       name: Undulating Witness
+      set: FRA
     - qty: 1
       name: Rank Rat
+      set: FRA
     - qty: 1
       name: Lyra, Archangel of Dawn
+      set: FRA
     - qty: 1
       name: Arni, Humble Scribe
+      set: FRA
     - qty: 2
       name: Lyra, Tolarian Archangel
+      set: FRA
     - qty: 1
       name: Proft, Sinister Mastermind
+      set: FRA
   instants:
     - qty: 1
       name: Extended Absence
+      set: FRA
     - qty: 1
       name: Last Gasp
+      set: FRA
     - qty: 1
       name: Multiply by Zero
+      set: FRA
     - qty: 2
       name: Fatehold Charm
+      set: FRA
     - qty: 1
       name: Vindictive Triumph
+      set: FRA
   sorceries:
     - qty: 1
       name: Hexhaven Battalion
+      set: FRA
     - qty: 1
       name: Surgical Precision
+      set: FRA
     - qty: 3
       name: Recursive Recruitment
+      set: FRA
   planeswalkers:
     - qty: 1
       name: Ajani Resolute
+      set: FRA
     - qty: 1
       name: Garruk, Veiled Butcher
+      set: FRA
   lands:
     - qty: 6
       name: Plains
+      set: FRA
     - qty: 3
       name: Island
+      set: FRA
     - qty: 6
       name: Swamp
+      set: FRA
     - qty: 1
       name: Room of Refuge
+      set: FRA
     - qty: 1
       name: Theorix Annex
+      set: FRA

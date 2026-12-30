@@ -2,7 +2,7 @@
 title: "Un inici complicat a Marvel Limited"
 date: 2026-06-27T13:53:07+02:00
 author: "Jordi Nebot"
-tags: [arena, limited, draft, MSH]
+tags: [arena, limited, draft, MSH, marvel]
 description: "El meu primer Draft de Marvel Super Heroes acaba amb una baralla Azorius i un 1-3; repasso les tries i les partides que van marcar el resultat."
 ---
 

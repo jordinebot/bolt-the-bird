@@ -1,0 +1,40 @@
+featured:
+  - tag: arena
+  - tag: limited
+  - tag: draft
+  - tag: modern
+
+# Newest releases first. MH4 is discussed as a possible future set.
+collection:
+  title: expansions
+  items:
+    - { tag: trk, name: Star Trek }
+    - { tag: fra, name: Reality Fracture }
+    - { tag: hob, name: The Hobbit }
+    - { tag: msh, name: Marvel Super Heroes }
+    - { tag: msc, name: Marvel Super Heroes Commander }
+    - { tag: sos, name: Secrets of Strixhaven }
+    - { tag: tla, name: "Avatar: The Last Airbender" }
+    - { tag: eoe, name: Edge of Eternities }
+    - { tag: fin, name: Final Fantasy }
+    - { tag: tdm, name: "Tarkir: Dragonstorm" }
+    - { tag: fdn, name: Magic Foundations }
+    - { tag: mh3, name: Modern Horizons 3 }
+    - { tag: mh2, name: Modern Horizons 2 }
+    - { tag: stx, name: "Strixhaven: School of Mages" }
+    - { tag: mh1, name: Modern Horizons }
+
+groups:
+  - title: formats
+    tags: [limited, draft, modern, vintage, sealed, commander, edh, jump in, phantom]
+  - title: platforms
+    tags: [arena, 17lands]
+  - title: series_events
+    tags: [relicfest, tournaments, tornejos, modern horizons, mh4, marvel, universes beyond]
+
+labels:
+  17lands: 17Lands
+  relicfest: RelicFest
+  història: Història
+  jump in: Jump In!
+  universes beyond: Universes Beyond

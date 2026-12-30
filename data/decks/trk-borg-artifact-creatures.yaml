@@ -15,6 +15,7 @@ mainboard:
     - qty: 1
       name: Primary Unimatrix Adjunct
       set: TRK
+      collector_number: "30"
     - qty: 2
       name: Vexing Drone
       set: TRK
@@ -53,6 +54,7 @@ mainboard:
     - qty: 2
       name: Malfunctioning Holodeck
       set: TRK
+      collector_number: "22"
   enchantments:
     - qty: 2
       name: Marooned
@@ -60,13 +62,13 @@ mainboard:
   lands:
     - qty: 7
       name: Plains
-      set: TRK
+      set: DMU
     - qty: 3
       name: Island
       set: TRK
     - qty: 6
       name: Swamp
-      set: TRK
+      set: DMU
     - qty: 1
       name: Romulus
       set: TRK

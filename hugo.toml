@@ -18,11 +18,20 @@ title = "Bolt the Bird!"
   googleTagID = "G-Q2VCWFH77S"
 
   [params.home]
-    sidebarLogo = "/images/cover-dark-sidebar.webp"
-    postCount = 6
+    sidebarLogo = "/images/bolt-the-bird.webp"
+    postCount = 8
 
   [params.list]
     postCount = 8 # Posts per archive page.
+
+  [params.comments]
+    enabled = true
+    endpoint = "https://comments.bolt-the-bird.com"
+    authorPlaceholder = "Jace Beleren"
+    emailPlaceholder = "jace@ravnica.com"
+    websitePlaceholder = "https://planeswalkers.com"
+    sections = ["posts"]
+    shareTranslations = true
 
 [taxonomies]
   tag = "tags"
@@ -47,7 +56,8 @@ title = "Bolt the Bird!"
     weight = 1
 
     [languages.en.params]
-      description = "Magic: The Gathering draft logs, Arena runs, deck notes, and tournament reports."
+      commentsNote = "We review comments before publishing them. Any name and website you provide will be public. Your email stays private. Isso stores a shortened IP address to prevent abuse."
+      description = "Cardboard, games, and the occasional musings of a Planeswalker."
       [languages.en.params.footer]
         tagline = "always (at) bolt-the-bird (dot) com"
         # Optional legal copy rendered by Leyline in the global footer.
@@ -60,6 +70,10 @@ title = "Bolt the Bird!"
       name = "Posts"
       url  = "/posts/"
       weight = 10
+    [[languages.en.menus.main]]
+      name = "Archive"
+      pageRef = "/archive"
+      weight = 15
     [[languages.en.menus.main]]
       name = "Tags"
       url  = "/tags/"
@@ -102,7 +116,8 @@ title = "Bolt the Bird!"
     weight = 2
 
     [languages.ca.params]
-      description = "Drafts de Magic: The Gathering, partides a Arena, notes de baralles i cròniques de tornejos."
+      commentsNote = "Revisem els comentaris abans de publicar-los. El nom i el web que indiquis seran públics. El correu electrònic és privat. Isso desa una versió escurçada de l’adreça IP per prevenir abusos."
+      description = "Cartronets, partides i altres cabòries d'un Planeswalker."
       blogTitle = "Bolt the Bird!"
       pageTitle = "Bolt the Bird! | Un blog personal sobre Magic: The Gathering"
       [languages.ca.params.footer]
@@ -117,6 +132,10 @@ title = "Bolt the Bird!"
       name = "Entrades"
       url  = "/ca/posts/"
       weight = 10
+    [[languages.ca.menus.main]]
+      name = "Arxiu"
+      pageRef = "/archive"
+      weight = 15
     [[languages.ca.menus.main]]
       name = "Etiquetes"
       url  = "/ca/tags/"

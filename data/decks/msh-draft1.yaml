@@ -5,82 +5,120 @@ mainboard:
   creatures:
     - qty: 1
       name: Stature, Size Shifter
+      set: MSH
     - qty: 1
       name: Agent of Atlas
+      set: MSH
     - qty: 1
       name: Brave Brawler
+      set: MSH
     - qty: 1
       name: Tony Stark
+      set: MSH
     - qty: 1
       name: Hero in Training
+      set: MSH
     - qty: 1
       name: King T'Challa
+      set: MSH
     - qty: 1
       name: Red Guardian, Super-Soldier
+      set: MSH
     - qty: 2
       name: S.H.I.E.L.D. Deployment Drone
+      set: MSH
     - qty: 1
       name: Attuma, Atlantean Warlord
+      set: MSH
     - qty: 1
       name: Okoye, Dora Milaje Leader
+      set: MSH
     - qty: 1
       name: Spider-Woman, Secret Agent
+      set: MSH
     - qty: 1
       name: Captain Mar-Vell, Space-Born
+      set: MSH
     - qty: 1
       name: Falcon, Winged Wonder
+      set: MSH
   instants:
     - qty: 2
       name: Helicarrier Strike
+      set: MSH
     - qty: 1
       name: We Say Thee Nay!
+      set: MSH
   sorceries:
     - qty: 1
       name: Trickster's Stratagem
+      set: MSH
     - qty: 1
       name: Borough Backup
+      set: MSH
   enchantments:
     - qty: 2
       name: Political Triumph
+      set: MSH
     - qty: 2
       name: Web Up
+      set: MSH
   lands:
     - qty: 8
       name: Plains
+      set: MSH
     - qty: 8
       name: Island
+      set: MSH
     - qty: 1
       name: Avengers Hangar
+      set: MSH
 sideboard:
   - qty: 1
     name: Agents of S.H.I.E.L.D.
+    set: MSH
   - qty: 1
     name: Captain Mar-Vell, Space-Born
+    set: MSH
   - qty: 1
     name: Nick Fury, Agent of S.H.I.E.L.D.
+    set: MSH
   - qty: 2
     name: Aerial Doombot
+    set: MSH
   - qty: 1
     name: A.I.M. Scientists
+    set: MSH
   - qty: 1
     name: Atlantean Cavalry
+    set: MSH
   - qty: 1
     name: Giant-Sized Flying Ant
+    set: MSH
   - qty: 1
     name: I Am Iron Man
+    set: MSH
   - qty: 1
     name: Shuri, Wakandan Inventor
+    set: MSH
   - qty: 1
     name: Roxxon Brutes
+    set: MSH
   - qty: 1
     name: Rapid Rescue
+    set: MSH
   - qty: 1
     name: Reptil, Dinomorpher
+    set: MSH
   - qty: 1
     name: Speedball, New Warrior
+    set: MSH
   - qty: 1
     name: Spider-Woman, Secret Agent
+    set: MSH
   - qty: 1
     name: Ultron Drone
+    set: MSH
   - qty: 1
     name: Asgardian Citadel
+    set: MSH

@@ -2,12 +2,10 @@
 title: "2026: A Good Year of Magic"
 date: 2026-12-13
 author: "Jordi Nebot"
-tags: [magic, retrospective, modern, limited, blog]
-description: "A personal look back at a year of Magic: Domain Zoo, Relic Fest, Limited and the first seven months of Bolt the Bird!"
+tags: [retrospective, modern, limited, arena, relicfest, blog]
+description: "A look back at my year in Magic: Domain Zoo, Relic Fest, Limited, the first seven months of Bolt the Bird! and my goals for 2027."
 aiTranslated: true
 ---
-
-## Introduction
 
 It's been about four or five years since I got back into playing Magic fairly regularly, but over the last two years, 2025 and 2026, I've played pretty much every week. I'm talking about paper Magic. Arena is fun, but what I really love about Magic is sitting down at a table and playing with other people, whether it's with friends or with people I meet at tournaments.
 

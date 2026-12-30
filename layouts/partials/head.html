@@ -46,7 +46,7 @@
 <meta name="apple-mobile-web-app-title" content="{{ $blogTitle }}">
 <link rel="manifest" href="{{ "favicon/site.webmanifest" | relURL }}">
 
-{{ if .IsPage }}{{ partial "mtg-styles.html" . }}{{ end }}
+{{ partial "mtg-styles.html" . }}
 
 {{ $opts := dict "outputStyle" "compressed" "targetPath" "css/main.css" }}
 {{ with resources.Get "scss/main.scss" }}

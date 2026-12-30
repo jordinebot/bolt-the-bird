@@ -2,7 +2,7 @@
 title: "Ups and Downs in Marvel Drafts"
 date: 2026-08-07T20:23:40+02:00
 author: "Jordi Nebot"
-tags: [arena, limited, draft, MSH, EOE]
+tags: [arena, limited, draft, MSH, EOE, marvel]
 credit: [Alexander Gering]
 coverAiModified: true
 aiTranslated: true

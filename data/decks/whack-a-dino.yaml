@@ -5,51 +5,74 @@ mainboard:
   creatures:
     - qty: 4
       name: Ancient Imperiosaur
+      set: MOM
     - qty: 4
       name: Burning-Tree Emissary
+      set: GTC
     - qty: 4
       name: Goblin Bushwhacker
+      set: ZEN
     - qty: 4
       name: Memnite
+      set: SOM
     - qty: 4
       name: Ornithopter
+      set: ATQ
     - qty: 4
       name: Reckless Bushwhacker
+      set: OGW
     - qty: 3
       name: Voldaren Epicure
+      set: VOW
   sorceries:
     - qty: 4
       name: Chatterstorm
+      set: MH2
     - qty: 4
       name: Gleeful Demolition
+      set: ONE
     - qty: 4
       name: Kuldotha Rebirth
+      set: SOM
   artifacts:
     - qty: 4
       name: Chromatic Star
+      set: TSR
   lands:
     - qty: 4
       name: Copperline Gorge
+      set: SOM
     - qty: 4
       name: Cragcrown Pathway
+      set: ZNR
     - qty: 2
       name: Karplusan Forest
+      set: ICE
     - qty: 2
       name: Mountain
+      set: LEA
     - qty: 2
       name: Stomping Ground
+      set: GPT
     - qty: 3
       name: Wooded Foothills
+      set: ONS
 sideboard:
   - qty: 1
     name: Gaea's Blessing
+    set: WTH
   - qty: 4
     name: Haywire Mite
+    set: BRO
   - qty: 3
     name: Pithing Needle
+    set: 2X2
   - qty: 3
     name: Tormod's Crypt
+    set: DMR
   - qty: 1
     name: Void Mirror
+    set: MH2
   - qty: 3
     name: Weather the Storm
+    set: MH1

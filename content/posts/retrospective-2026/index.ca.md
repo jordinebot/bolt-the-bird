@@ -2,11 +2,9 @@
 title: "2026: un bon any de Magic"
 date: 2026-12-13
 author: "Jordi Nebot"
-tags: [magic, retrospectiva, modern, limited, blog]
-description: "Esborrany de retrospectiva personal sobre un any de Magic: Domain Zoo, el Relic Fest, Limited i el primer any de Bolt the Bird!"
+tags: [retrospectiva, modern, limited, arena, relicfest, blog]
+description: "Balanç del meu any de Magic: Domain Zoo, el Relic Fest, Limited, els primers set mesos de Bolt the Bird! i els reptes per al 2027."
 ---
-
-## Introducció
 
 Fa uns quatre o cinc anys que torno a jugar a Magic amb força regularitat, però aquests dos últims anys, el 2025 i el 2026, ho he fet pràcticament cada setmana. Em refereixo a jugar en paper. L'Arena m'entreté, però el que realment m'agrada de Magic és seure a taula i jugar amb altres persones, ja sigui amb els amics o amb gent que conec als tornejos.
 

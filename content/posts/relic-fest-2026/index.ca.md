@@ -2,7 +2,7 @@
 title: "Relic Fest 2026: Encara no m'ho crec!"
 date: 2026-11-02
 author: "Jordi Nebot"
-tags: [relicfest, torneig, modern]
+tags: [relicfest, tornejos, modern]
 credit: [Donato Giancola]
 creditLink: [https://donatoarts.com/]
 description: "Torno al Relic Fest de Toulouse per jugar el torneig principal de Modern amb Domain Zoo i explicar el cap de setmana i els resultats."

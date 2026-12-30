@@ -2,7 +2,7 @@
 title: "Reality Fracture Sealed: First Impressions"
 date: 2026-10-03T13:36:22+02:00
 author: "Jordi Nebot"
-tags: [FRA, arena, limited, sealed]
+tags: [arena, limited, sealed, FRA]
 description: "I try Reality Fracture Sealed on Arena, sharing how I build my decks, what I learn about the format, and how my first events go."
 ---
 

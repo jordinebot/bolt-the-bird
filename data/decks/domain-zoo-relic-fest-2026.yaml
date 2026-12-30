@@ -4,73 +4,106 @@ mainboard:
   creatures:
     - qty: 3
       name: Phelia, Exuberant Shepherd
+      set: MH3
     - qty: 4
       name: Quantum Riddler
+      set: EOE
     - qty: 4
       name: Ragavan, Nimble Pilferer
+      set: MH2
     - qty: 4
       name: Scion of Draco
+      set: MH2
     - qty: 4
       name: Territorial Kavu
+      set: MH2
   instants:
     - qty: 2
       name: Consign to Memory
+      set: MH3
     - qty: 4
       name: Lightning Bolt
+      set: 3ED
     - qty: 3
       name: Stubborn Denial
+      set: KTK
   sorceries:
     - qty: 1
       name: Prismatic Ending
+      set: SOA
   enchantments:
     - qty: 4
       name: Leyline of the Guildpact
+      set: MKM
     - qty: 4
       name: Leyline Binding
+      set: DMU
   planeswalkers:
     - qty: 1
       name: Teferi, Time Raveler
+      set: WAR
   lands:
     - qty: 1
       name: Arena of Glory
+      set: MH3
     - qty: 4
       name: Arid Mesa
+      set: ZEN
     - qty: 1
       name: Blood Crypt
+      set: DIS
     - qty: 4
       name: Flooded Strand
+      set: ONS
     - qty: 1
       name: Indatha Triome
+      set: IKO
     - qty: 1
       name: Lush Portico
+      set: MKM
     - qty: 1
       name: Mountain
+      set: LEA
     - qty: 1
       name: Plains
+      set: LEA
     - qty: 2
       name: Steam Vents
+      set: GPT
     - qty: 1
       name: Temple Garden
+      set: RAV
     - qty: 1
       name: Thundering Falls
+      set: MKM
     - qty: 4
       name: Wooded Foothills
+      set: ONS
 sideboard:
   - qty: 2
     name: Brotherhood's End
+    set: BRO
   - qty: 1
     name: Clarion Conqueror
+    set: TDM
   - qty: 2
     name: Consign to Memory
+    set: MH3
   - qty: 2
     name: Containment Priest
+    set: C14
   - qty: 2
     name: Mystical Dispute
+    set: ELD
   - qty: 2
     name: Obsidian Charmaw
+    set: MH2
   - qty: 1
     name: Rest in Peace
+    set: BIG
   - qty: 1
     name: Wear // Tear
+    set: DGM
   - qty: 2
     name: Wrath of the Skies
+    set: MH3

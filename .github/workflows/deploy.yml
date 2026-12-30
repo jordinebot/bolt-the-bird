@@ -43,6 +43,9 @@ jobs:
           repository: jordinebot/hugo-mtg-shortcodes
           path: hugo-mtg-shortcodes
 
+      - name: Refresh Keyrune to latest stable release
+        run: bash hugo-mtg-shortcodes/scripts/update-keyrune.sh --latest
+
       - name: Setup Go
         uses: actions/setup-go@v7
         with:
