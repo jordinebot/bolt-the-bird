@@ -68,13 +68,27 @@ If I suspected a counterfeit, I'd contact customer support from the order page a
 
 ## Cardmarket's response
 
-Today, December 30, 20 days after I received the card, Cardmarket got back to me. They've refunded both the price of the card and the shipping costs. All they say in the email is that the _Trustee Service_ is covering what I paid.
+When I first contacted Cardmarket, they marked the order as _Not Arrived_ and asked me to send them everything that was in the envelope by tracked mail. Luckily, the only thing in there was the {{< cardname "Orcish Bowmasters" >}}. They said they'd cover the postage and warned me they'd keep the card whether it was fake or genuine. They told me they'd get back to me once they received it and then promptly marked the ticket as resolved!
+
+On December 30, 20 days after I received the card and the day after Cardmarket received it, I got an email from them. They'd refunded both the price of the card and the shipping costs. All they say in the email is that the _Trustee Service_ is covering what I paid.
 
 If you're unfamiliar with Cardmarket's [_Trustee Service_](https://help.cardmarket.com/en/TrusteeService), it requires tracked shipping. When you buy a card using this service, Cardmarket holds on to your payment until you confirm that the order has arrived. If you open the envelope and find something wrong, you can report it to Cardmarket before the seller gets paid.
 
-I take the refund as an implicit acknowledgment that the card is fake, although they never explicitly say so in the email.
+My first thought was that if they were giving me my money back, they must have checked the card and found it was fake. But reading the email again, all they actually confirm is that they've refunded me. What did they see when they turned the card over?
 
 And to be honest, I'm not entirely happy with how this has been handled. The order is still marked as if it never arrived, and I haven't had a chance to rate the seller. The envelope arrived just fine. The problem was what was inside it. I've written back to Cardmarket to ask whether this is their usual procedure when they identify a counterfeit.
+
+## What do Cardmarket's terms and conditions say?
+
+_Update, December 31, 2026_
+
+After publishing this post, I sat down to read [Cardmarket's general terms and conditions](https://help.cardmarket.com/en/general-terms-and-conditions). One thing I wanted to know was where it said that an order containing a suspected counterfeit had to be marked as _Not Arrived_. I couldn't find it.
+
+What I did find, in section 2.4, is that all items listed for sale must be genuine. Cardmarket expressly prohibits the sale of counterfeits and reserves the right to confiscate and destroy them without compensation and even to take legal action. Section 18 lists measures ranging from removing listings to suspending or closing the seller's account.
+
+What about the buyer? I couldn't find anything about who has to pay to send the card to Cardmarket in cases like this, or any guarantee that we'll always get our money back. What if I'd only noticed something was wrong six months later, after I'd already confirmed arrival and rated the seller?
+
+From what other buyers have said, it sounds like you usually get your money back. Cardmarket either keeps the card or asks you to destroy it. What I'm still unclear about is what happens to the seller.
 
 ## A little routine that's worth the effort
 
