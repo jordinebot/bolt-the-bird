@@ -68,13 +68,27 @@ Si el que sospito és que la carta és falsa, jo contactaria amb el servei d'ate
 
 ## La resposta de Cardmarket
 
-Avui, 30 de desembre, 20 dies després de rebre la carta, Cardmarket m'ha respost. M'han abonat tant el preu de la carta com les despeses d'enviament. Al correu es limiten a dir-me que el _Trustee Service_ es fa càrrec de l'import que vaig pagar.
+Quan vaig contactar amb Cardmarket, van marcar la comanda com a _Not Arrived_ i em van demanar que els enviés tot el contingut del sobre per correu amb seguiment. Per sort, només hi havia l'{{< cardname "Orcish Bowmasters" >}}. Ells es feien càrrec de l'enviament i em van advertir que es quedarien la carta tant si era falsa com si era autèntica. Em van dir que em tornarien a escriure quan la rebessin i, tot seguit, van marcar la incidència com a resolta!
+
+El 30 de desembre, 20 dies després que jo rebés la carta i l'endemà que la rebessin ells, em va arribar el correu de Cardmarket. Em van abonar tant el preu de la carta com les despeses d'enviament. Al correu es limiten a dir-me que el _Trustee Service_ es fa càrrec de l'import que vaig pagar.
 
 Per als qui no el conegueu, el [_Trustee Service_](https://help.cardmarket.com/en/TrusteeService) és un servei de Cardmarket que requereix que l'enviament es faci amb seguiment. Quan comprem una carta amb aquest servei, Cardmarket reté els diners fins que confirmem que hem rebut la comanda. Si en obrir el sobre veiem que hi ha algun problema, podem comunicar-ho a Cardmarket abans que el venedor cobri.
 
-Jo interpreto el reemborsament com un reconeixement implícit que la carta és falsa, tot i que en cap moment m'ho han dit explícitament al correu.
+El primer que vaig pensar va ser que, si em tornaven els diners, devien haver comprovat que la carta era falsa. Ara bé, rellegint el correu, l'únic que em confirmen és que m'han tornat els diners. Què hi van veure, ells, quan van girar la carta?
 
 I, si us he de ser sincer, no acabo d'estar del tot satisfet amb la resolució. La comanda continua marcada com si no m'hagués arribat i no he tingut l'oportunitat de valorar el venedor. El sobre m'ha arribat. El problema és el que hi havia a dins. He tornat a escriure a Cardmarket per preguntar-los si aquest és el procediment habitual quan detecten una falsificació.
+
+## Què en diuen les condicions de Cardmarket?
+
+_Actualització del 31 de desembre de 2026_
+
+Després de publicar l'article m'he entretingut a llegir les [condicions generals de Cardmarket](https://help.cardmarket.com/en/general-terms-and-conditions). Volia saber, entre altres coses, on deia que una comanda amb una presumpta falsificació s'havia de marcar com a no rebuda. No ho he sabut trobar.
+
+El que sí que hi he trobat, a l'apartat 2.4, és que tots els articles que es posen a la venda han de ser autèntics. Cardmarket prohibeix expressament la venda de falsificacions i es reserva el dret de confiscar-les i destruir-les sense compensació, i fins i tot d'emprendre accions legals. L'apartat 18 preveu mesures que van des de retirar anuncis fins a suspendre o tancar el compte del venedor.
+
+I el comprador? No hi he trobat qui ha de pagar l'enviament de la carta a Cardmarket en aquests casos, ni cap garantia que sempre ens tornaran els diners. I si me n'hagués adonat al cap de sis mesos, amb la comanda ja confirmada i valorada?
+
+Pel que expliquen altres compradors, sembla que el més habitual és que et tornin els diners. Cardmarket es queda la carta o et demana que la destrueixis. El que no m'acaba de quedar clar és què passa amb el venedor.
 
 ## Una petita rutina que val la pena
 
