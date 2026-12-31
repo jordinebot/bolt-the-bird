@@ -68,11 +68,13 @@ Si el que sospito és que la carta és falsa, jo contactaria amb el servei d'ate
 
 ## La resposta de Cardmarket
 
-El 30 de desembre, 20 dies després de rebre la carta, Cardmarket em va respondre. Em van abonar tant el preu de la carta com les despeses d'enviament. Al correu es limiten a dir-me que el _Trustee Service_ es fa càrrec de l'import que vaig pagar.
+Quan vaig contactar amb Cardmarket, van marcar la comanda com a _Not Arrived_ i em van demanar que els enviés tot el contingut del sobre per correu amb seguiment. Per sort, només hi havia l'{{< cardname "Orcish Bowmasters" >}}. Ells es feien càrrec de l'enviament i em van advertir que es quedarien la carta tant si era falsa com si era autèntica. Em van dir que em tornarien a escriure quan la rebessin i, tot seguit, van marcar la incidència com a resolta!
+
+El 30 de desembre, 20 dies després que jo rebés la carta i l'endemà que la rebessin ells, em va arribar el correu de Cardmarket. Em van abonar tant el preu de la carta com les despeses d'enviament. Al correu es limiten a dir-me que el _Trustee Service_ es fa càrrec de l'import que vaig pagar.
 
 Per als qui no el conegueu, el [_Trustee Service_](https://help.cardmarket.com/en/TrusteeService) és un servei de Cardmarket que requereix que l'enviament es faci amb seguiment. Quan comprem una carta amb aquest servei, Cardmarket reté els diners fins que confirmem que hem rebut la comanda. Si en obrir el sobre veiem que hi ha algun problema, podem comunicar-ho a Cardmarket abans que el venedor cobri.
 
-Jo interpreto el reemborsament com un reconeixement implícit que la carta és falsa, tot i que en cap moment m'ho han dit explícitament al correu.
+El primer que vaig pensar va ser que, si em tornaven els diners, devien haver comprovat que la carta era falsa. Ara bé, rellegint el correu, l'únic que em confirmen és que m'han tornat els diners. Què hi van veure, ells, quan van girar la carta?
 
 I, si us he de ser sincer, no acabo d'estar del tot satisfet amb la resolució. La comanda continua marcada com si no m'hagués arribat i no he tingut l'oportunitat de valorar el venedor. El sobre m'ha arribat. El problema és el que hi havia a dins. He tornat a escriure a Cardmarket per preguntar-los si aquest és el procediment habitual quan detecten una falsificació.
 
@@ -84,15 +86,19 @@ Després de publicar l'article m'he entretingut a llegir les [condicions general
 
 El que sí que hi he trobat, a l'apartat 2.4, és que tots els articles que es posen a la venda han de ser autèntics. Cardmarket prohibeix expressament la venda de falsificacions i es reserva el dret de confiscar-les i destruir-les sense compensació, i fins i tot d'emprendre accions legals. L'apartat 18 preveu mesures que van des de retirar anuncis fins a suspendre o tancar el compte del venedor.
 
-I el comprador? A mi em van demanar que els enviés tot el contingut del sobre per correu amb seguiment. Per sort, en aquesta comanda només hi havia l'{{< cardname "Orcish Bowmasters" >}}. Cardmarket va pagar les despeses d'aquest segon enviament. Ara bé, a les condicions no hi he trobat cap apartat que expliqui qui assumeix el cost d'aquest enviament en cas de sospita de falsificació, ni que garanteixi que en tots els casos ens tornaran els diners. I si me n'hagués adonat al cap de sis mesos, amb la comanda ja confirmada i valorada?
+I el comprador? No hi he trobat qui ha de pagar l'enviament de la carta a Cardmarket en aquests casos, ni cap garantia que sempre ens tornaran els diners. I si me n'hagués adonat al cap de sis mesos, amb la comanda ja confirmada i valorada?
 
 ## A algú més li ha passat?
 
-Vaig [explicar el cas a Reddit](https://www.reddit.com/r/CardMarket/comments/1yxk2ob/experience_with_counterfeit_in_cardmarket/) i un usuari em va explicar que, en el seu cas, Cardmarket li havia demanat que tallés una carta de Pokémon per la meitat i els enviés una foto. Li van tornar els diners i la comanda també va quedar marcada com a _Not Arrived_. Un altre usuari explicava que, com a mi, li havien tornat els diners sense arribar a dir-li si la carta era falsa.
+Vaig [explicar el cas a Reddit](https://www.reddit.com/r/CardMarket/comments/1yxk2ob/experience_with_counterfeit_in_cardmarket/) i em van respondre dos usuaris que havien tingut dubtes sobre l'autenticitat de cartes de Pokémon. A un li va passar el mateix que a mi. Li van tornar els diners i es va quedar amb el dubte de si la carta era bona o no.
 
-Al fil també hi havia qui es plantejava el problema des del punt de vista del venedor. Si jo envio una carta autèntica i el comprador n'envia una de falsa a Cardmarket, com demostro que la que vaig posar dins del sobre era la bona?
+L'altre havia pagat uns 50 € per una carta i, abans de contactar amb Cardmarket, havia parlat amb el venedor. Segons explicava, el venedor li va venir a dir que de cartes de Pokémon no en tenia ni idea. Sabeu què li van demanar els de Cardmarket? Que tallés la carta per la meitat i els enviés una foto de les dues meitats! No va haver d'enviar-los la carta. Li van tornar els diners i la comanda va quedar marcada com a _Not Arrived_.
 
-El venedor a qui vaig comprar l'{{< cardname "Orcish Bowmasters" >}} tenia unes 300 vendes i una valoració excel·lent. No sé si Cardmarket ha pres cap mesura ni si en guarda constància internament. Però ara, quan miro el perfil d'un venedor i veig que hi ha una comanda que no ha arribat a destí, em pregunto si el sobre es va perdre pel camí o si, com jo, el comprador va haver de treure la lupa.
+Un altre usuari em feia notar que Cardmarket podria haver advertit el venedor sense que jo me n'assabentés. I té raó. No sé què han fet en el meu cas. El que sí que sé és que, quan vaig comprar l'{{< cardname "Orcish Bowmasters" >}}, el venedor tenia unes 300 vendes i una valoració excel·lent. Si a un altre comprador li hagués passat exactament el mateix que a mi, com ho hauria pogut saber jo abans de comprar-li la carta?
+
+També hi va haver qui va girar la truita. Un usuari tenia un parell de cartes cares que volia vendre i li feia por que el comprador canviés la carta bona per una de falsa i enviés aquesta última a Cardmarket. Com podia demostrar quina carta havia posat dins del sobre? Explicava que en una altra plataforma on ven cartes les envia primer a l'empresa, que en comprova l'autenticitat abans de fer-les arribar al comprador.
+
+La veritat és que no vaig saber què respondre-li. Jo, de moment, tinc clar que si mai em decideixo a comprar una carta realment cara, ho faré en persona. I m'enduré la lupa.
 
 ## Una petita rutina que val la pena
 
