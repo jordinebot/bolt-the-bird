@@ -64,7 +64,7 @@ If you bought the card through a platform like Cardmarket, the first thing I'd d
 
 If a card arrives in the wrong language, for instance, [Cardmarket recommends contacting the seller first](https://help.cardmarket.com/en/shipment-has-arrived-but-theres-a-problem), before confirming arrival.
 
-If I suspected a counterfeit, I'd contact customer support from the order page and follow their instructions. If you haven't confirmed arrival yet, I'd hold off while you still have doubts about the card's authenticity. I wouldn't send it back or destroy it until I knew how to proceed, either.
+If I suspected a counterfeit, I'd contact customer support from the order page and follow their instructions. If you haven't confirmed arrival yet, I'd hold off while you still have doubts about the card's authenticity.
 
 ## Cardmarket's response
 

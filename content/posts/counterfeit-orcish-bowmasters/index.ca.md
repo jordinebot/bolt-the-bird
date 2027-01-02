@@ -64,7 +64,7 @@ Si comprem a través d'una plataforma com Cardmarket, documentaria el problema a
 
 Si ens arriba una carta en un idioma equivocat, per exemple, [Cardmarket recomana parlar primer amb el venedor](https://help.cardmarket.com/en/shipment-has-arrived-but-theres-a-problem) abans de confirmar la recepció de la comanda.
 
-Si el que sospito és que la carta és falsa, jo contactaria amb el servei d'atenció al client des de la pàgina de la comanda i seguiria les seves instruccions. Si encara no hem confirmat la recepció satisfactòria de la comanda, convé no fer-ho mentre hi hagi dubtes sobre l'autenticitat. Tampoc retornaria ni destruiria la carta pel meu compte abans de saber com cal procedir.
+Si el que sospito és que la carta és falsa, jo contactaria amb el servei d'atenció al client des de la pàgina de la comanda i seguiria les seves instruccions. Si encara no hem confirmat la recepció satisfactòria de la comanda, convé no fer-ho mentre hi hagi dubtes sobre l'autenticitat.
 
 ## La resposta de Cardmarket
 
